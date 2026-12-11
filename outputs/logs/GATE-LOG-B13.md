@@ -276,3 +276,8 @@ Every line below was written by phy_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: open line added
 - pack: PHY-VAULT-B13-20261211-1354-34845r.json
+
+## 2026-12-11T13:56:29Z | checkpoint | Instructor I-1 done
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-1356-34845r.json
