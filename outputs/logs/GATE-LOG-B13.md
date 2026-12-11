@@ -168,3 +168,10 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T11:34:33Z | checkpoint | optional list: SQP 2024-25 scheme found; SQP 2025-26 paper needed (Q-010)
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-1134-34632r.json
+
+## 2026-12-11T11:40:12Z | FIX-18 | OTHER | GATE PASS
+- part files: ERRATA 7
+- merged 7 row(s) into l1/ERRATA.csv · now 1839
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-1140-34639r.json
