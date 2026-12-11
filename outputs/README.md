@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T12:20:12Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T12:41:24Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1220-34829r.json](vault/PHY-VAULT-B13-20261211-1220-34829r.json) · 34829 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1241-34829r.json](vault/PHY-VAULT-B13-20261211-1241-34829r.json) · 34829 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027
@@ -17,7 +17,6 @@ Done
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
-- Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 
 Optional (yours)
 - Nothing needed right now.
@@ -155,6 +154,8 @@ Optional (yours)
 - [PHY-YEARCHECK-2023.md](reports/PHY-YEARCHECK-2023.md)
 - [PHY-YEARCHECK-2024-2024-5531.md](reports/PHY-YEARCHECK-2024-2024-5531.md)
 - [PHY-YEARCHECK-2024.md](reports/PHY-YEARCHECK-2024.md)
+- [PHY-YEARCHECK-2025-2025C-55BS.md](reports/PHY-YEARCHECK-2025-2025C-55BS.md)
+- [PHY-YEARCHECK-2025.md](reports/PHY-YEARCHECK-2025.md)
 
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)

@@ -1,0 +1,72 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+2025C-55BS-Q01,,1,,"A) The magnitude of the electric field due to a point charge is proportional to 1/r^2, where r is the distance of the point from the charge. | B) The magnitude of the electric field is zero at all points in a region where the potential is zero. | C) Electric field is a vector quantity. | D) The magnitude of the electric field at a point is a measure of the force experienced by a unit charge at that point.",,MCQ; no marks printed beside it; 1 mark from the instructions page
+2025C-55BS-Q02,,1,6.0 V | 0.40 ohm | 11.6 ohm,A) 1.45 W | B) 2.9 W | C) 5.8 W | D) 11.6 W,,no marks printed beside it
+2025C-55BS-Q03,,1,,A) qB/(vm) | B) qBv/m | C) qv/(Bm) | D) Bqvm,,no marks printed beside it
+2025C-55BS-Q04,,1,5.0 A | 10 ms | 9.0 V,A) 18 mH | B) 1.8 mH | C) 0.18 mH | D) 0.18 H,,no marks printed beside it
+2025C-55BS-Q05,,1,,"A) For ideal transformers, the output power is equal to the input power. | B) A transformer can work for both alternating and direct voltages. | C) For a step-up transformer, the voltage across the secondary coil is higher but the current in it is lower. | D) For an ideal transformer, the magnetic flux linked with the secondary is equal to that linked with the primary.",,no marks printed beside it
+2025C-55BS-Q06,,1,,A) Rotating the coil rapidly | B) Changing the material of the coil | C) Increasing the area of coil | D) Increasing the magnetic field through the coil,,no marks printed beside it
+2025C-55BS-Q07,,1,,A) Speed | B) Frequency | C) Amplitude | D) Wavelength,,no marks printed beside it
+2025C-55BS-Q08,,1,4/3 (refractive index of water) | 1 m,A) 0.25 m | B) 0.75 m | C) 0.95 m | D) 1.0 m,,no marks printed beside it
+2025C-55BS-Q09,,1,,A) Red light beam has higher number of photons than that in blue light beam. | B) Blue light beam has higher number of photons than that in red light beam. | C) Both beams contain the same number of photons. | D) The momentum of a photon of red light beam is more than that of a photon of blue light beam.,,no marks printed beside it
+2025C-55BS-Q10,,1,1.0 milligram,A) 9e16 J | B) 3e12 J | C) 9e10 J | D) 3e8 J,,"exponents read on the 180 dpi band (16, 12, 10, 8); no marks printed beside it"
+2025C-55BS-Q11,,1,,A) Arsenic | B) Aluminium | C) Boron | D) Indium,,no marks printed beside it
+2025C-55BS-Q12,,1,,"A) Initially the diffusion current is small and the drift current is large. | B) Initially the diffusion current and the drift current are equal to each other. | C) Finally, the diffusion current and the drift current are equal to each other. | D) Electrons move from p-region to n-region.",,no marks printed beside it
+2025C-55BS-Q13,,1,,"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Both Assertion (A) and Reason (R) are false.",,A: Nuclear forces are always attractive in nature. R: Nuclear forces are charge-dependent forces. Options printed once above Q13 for Q13-16.
+2025C-55BS-Q14,,1,3/4 (work function = 3/4 hc/lambda),"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Both Assertion (A) and Reason (R) are false.",,A: max KE is one-fourth (printed in words) the energy of a photon of wavelength lambda; work function is (3/4)(hc/lambda). R: Photoelectric emission can be explained by Einstein's photoelectric equation.
+2025C-55BS-Q15,,1,,"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Both Assertion (A) and Reason (R) are false.",,"A: YDSE, yellow light replaced by red, fringe width increases. R: Fringe width is inversely proportional to the distance of the screen from the slits."
+2025C-55BS-Q16,,1,1 (X_L = 1/(omega*L)),"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Both Assertion (A) and Reason (R) are false.",,A: reactance of an inductor decreases with increase in frequency. R: X_L = 1/(omega*L) as printed.
+2025C-55BS-Q17,2,2,0.48 angstrom,,,
+2025C-55BS-Q18,2,2,50 pF | 100 V | 50 pF,,,
+2025C-55BS-Q19,2,2,4.0 A | 6.0 V | 4 m | 8e-6 m^2,,,exponent -6 confirmed on a 400 dpi crop
+2025C-55BS-Q20A,2,2,n = 3 | n = 2 | n = 2 | n = 1,,,OR with Q20B
+2025C-55BS-Q20B,2,2,"125 (mass number, I) | 53 (atomic number, I) | 27 (mass number, Al) | 13 (atomic number, Al)",,,printed as ^125_53 I and ^27_13 Al; confirmed on a 400 dpi crop
+2025C-55BS-Q21,2,2,2.25e15 cm^-3 | 1.5e10 cm^-3,,,exponents confirmed on a 400 dpi crop
+2025C-55BS-Q22A-i,,3,,,,no mark beside (i); 3 printed once at the end of (a)(ii) for the whole of (a)
+2025C-55BS-Q22A-ii,,3,2 (length 2L),,,"the 3 printed beside this part's last line is the total of (a)(i)+(a)(ii), not a mark for (ii) alone"
+2025C-55BS-Q22B-i-d1,,3,,,,(b)(i) first demand: meaning of internal resistance of a cell; no mark beside (i); 3 printed at end of (b)(ii) for the whole of (b)
+2025C-55BS-Q22B-i-d2,,3,,,,(b)(i) second demand: name any two factors (two in words)
+2025C-55BS-Q22B-ii,,3,,,,"n cells, emf E, internal resistance r, resistor R, current I (symbols only); the 3 beside it is the total of (b)"
+2025C-55BS-Q23-a,,3,,,,no mark beside (a); 3 printed at end of (b) for the question
+2025C-55BS-Q23-b-d1,,3,,,,"area A, N turns, omega, vec(B) perpendicular to the plane of the coil (symbols only); obtain instantaneous emf"
+2025C-55BS-Q23-b-d2,,3,,,,When will the induced emf be maximum; the 3 beside it is the question total
+2025C-55BS-Q24-d1,,3,,,,How are EM waves produced; 3 printed once at end of (b) for the question
+2025C-55BS-Q24-d2,,3,,,,Write any two characteristics (two in words)
+2025C-55BS-Q24-d3-a,,3,,,,Give one use each of: (a) radio waves
+2025C-55BS-Q24-d3-b,,3,,,,(b) microwaves; the 3 beside it is the question total
+2025C-55BS-Q25-a,,3,,,,no mark beside (a); 3 printed at end of (b) for the question
+2025C-55BS-Q25-b,,3,540 nm | 0.09 cm | 1.5 cm,,,the 3 beside it is the question total
+2025C-55BS-Q26-a,,3,,,,isobars and isotones; no mark beside (a)
+2025C-55BS-Q26-b,,3,,,,nuclear density independent of mass number A; the 3 beside it is the question total
+2025C-55BS-Q27-a,,3,,,,no mark beside (a); 3 printed at end of (b) for the question
+2025C-55BS-Q27-b,,3,450 nm | 3.2 eV | 2.7 eV | 1.75 eV,,,"metals A, B and C respectively; the 3 beside it is the question total"
+2025C-55BS-Q28-a,,3,,,,two types of extrinsic semiconductors (two in words); no mark beside (a)
+2025C-55BS-Q28-b,,3,,,,'valance band' (sic) as printed; the 3 beside it is the question total
+2025C-55BS-Q29-i,1,4,,A) mu_0*I_1/r | B) mu_0*I_1/(2r) | C) mu_0*I_1/(4*pi*r) | D) mu_0*I_1/(2*pi*r),,"case passage has no numbers (wire X along east-west, Y parallel at distance r above X); question total 4 = 1+1+1+1 printed per sub-part"
+2025C-55BS-Q29-ii,1,4,,"A) mu_0*I_1*I_2/(2r), pointing vertically downward. | B) mu_0*I_1*I_2/(2*pi*r), pointing vertically downward. | C) mu_0*I_1*I_2/(2r), pointing vertically upward. | D) mu_0*I_1*I_2/(2*pi*r), pointing vertically upward.",,currents in X and Y west to east
+2025C-55BS-Q29-iii,1,4,I_1 = 10 A | r = 2 mm | 5 g/cm,A) I_2 = 10 A flows from west to east direction. | B) I_2 = 50 A flows from west to east direction. | C) I_2 = 25 A flows from east to west direction. | D) I_2 = 10 A flows from east to west direction.,,I_1 in X flows east to west
+2025C-55BS-Q29A-iv,1,4,,"A) I_1*r/(I_1 + I_2), I_1 and I_2 flow in the same direction. | B) I_1*r/(I_1 + I_2), I_1 and I_2 flow in the opposite direction. | C) I_1*r/(I_1 - I_2), I_1 and I_2 flow in the same direction. | D) I_1*r/(I_1 - I_2), I_1 and I_2 flow in the opposite direction.",,(iv)(a); OR with (iv)(b); distance d from wire X
+2025C-55BS-Q29B-iv,1,4,,A) mu_0*I/(2r) | B) mu_0*I/(pi*r) | C) zero | D) mu_0*I/(2*pi*r),,"(iv)(b); OR with (iv)(a); X perpendicular to Y in horizontal plane, centres coinciding; X carries I west to east, Y carries I south to north; point equidistant (distance r) from both"
+2025C-55BS-Q30-i,1,4,,"A) decreases, decreases | B) decreases, increases | C) increases, increases | D) increases, decreases",,case passage has no numbers (laser through two slits in a water-filled container; water replaced by fluid of greater refractive index); question total 4 = 1 per sub-part
+2025C-55BS-Q30-ii,1,4,,A) increase | B) decrease | C) remain the same | D) may increase or decrease depending upon the refractive index of liquid,,
+2025C-55BS-Q30A-iii,1,4,,A) doubled | B) quadrupled | C) halved | D) unchanged,,"(iii)(a); OR with (iii)(b); slit separation halved, slit-screen distance doubled (words); 'screen in doubled' (sic) as printed"
+2025C-55BS-Q30-iv,1,4,,"A) same frequency, same intensity and stable phase difference pi. | B) same frequency, same intensity and stable phase difference zero. | C) different frequency, different intensity and stable phase difference pi. | D) different frequency, different intensity and stable phase difference zero.",,
+2025C-55BS-Q30B-iii,1,4,1 mm | 1 m | 500 nm | mu = 4/3,A) 0.375 mm | B) 0.5 mm | C) 0.75 mm | D) 1.0 mm,,"(iii)(b); OR with (iii)(a); printed at the top of page 23, before (iv)"
+2025C-55BS-Q31A-i,,5,,,,"dipole in uniform vec(E), axis at angle theta; show no translatory motion, derive torque and its direction; no mark beside (i); 5 printed once at end of (a)(ii) for the whole of (a)"
+2025C-55BS-Q31A-ii-I,,5,180 deg,,,"lead-in of (ii): dipole aligned parallel to the field, work done in rotating it (no numbers in the lead-in)"
+2025C-55BS-Q31A-ii-II,,5,90 deg,,,the 5 beside this line is the total of (a)
+2025C-55BS-Q31B-i-d1,,5,,,,capacitor of capacitance C connected to a battery; explain how plates acquire equal and opposite charges
+2025C-55BS-Q31B-i-d2,,5,,,,Hence obtain expression for the energy stored in the capacitor
+2025C-55BS-Q31B-ii,,5,+4.0 microC | -4.0 microC | 1600 V/mm,,,micro sign confirmed on a 400 dpi crop (text layer drops it: '+ 4.0 C'); the 5 beside it is the total of (b)
+2025C-55BS-Q32A-i,,5,,,,difference between an electric field and a magnetic field; no mark beside (i); 5 printed once at end of (a)(iii) for the whole of (a)
+2025C-55BS-Q32A-ii-I,,5,,,,"lead-in of (ii): particle (charge q, mass m) moving through vec(B) with velocity vec(v), condition for (I) a circular path; no numbers"
+2025C-55BS-Q32A-ii-II,,5,,,,(II) describes a helical path
+2025C-55BS-Q32A-ii-III,,5,,,,(III) moves undeviated in a straight linear path
+2025C-55BS-Q32A-iii,,5,I = 10 A | 1.0 m | Delta x = 0.5 cm,,,"element Delta vec(l) = Delta x i^ at the origin, current along i^, field at 1.0 m on the y-axis; the 5 beside it is the total of (a)"
+2025C-55BS-Q32B-i,,5,,,,"moving coil galvanometer: principle, construction and working; no mark beside (i); 5 printed at end of (b)(ii) for the whole of (b)"
+2025C-55BS-Q32B-ii,,5,100 ohm | 10 mA | 0 - 10 V,,,voltmeter range printed as (0 - 10 V); the 5 beside it is the total of (b)
+2025C-55BS-Q33A-i-d1,,5,sqrt(2) (refractive index),,,equilateral triangular prism (60 deg not printed); find angle of minimum deviation; sqrt(2) confirmed on a 400 dpi crop (text layer shows '2'); no mark beside (i); 5 printed at end of (a)(ii) for the whole of (a)
+2025C-55BS-Q33A-i-d2,,5,,,,How will this value be affected when the prism is immersed in water (no refractive index of water printed)
+2025C-55BS-Q33A-ii,,5,,,,ray incident normally on one face of this prism; minimum angle of incidence on the adjacent face for TIR; no numbers in its own text; the 5 beside it is the total of (a)
+2025C-55BS-Q33B-i-I,,5,400 nm | 500 nm | 1.5 mm | 1.5 m | 500 nm,,,"lead-in of (b) numbers first (two wavelengths 400 nm and 500 nm, slit separation 1.5 mm, screen distance 1.5 m), then 500 nm of (i)(I); 'fifth' bright fringe in words"
+2025C-55BS-Q33B-i-II,,5,400 nm | 500 nm | 1.5 mm | 1.5 m | 3rd | 400 nm,,,"lead-in numbers, then 3rd dark fringe and 400 nm of (i)(II)"
+2025C-55BS-Q33B-ii,,5,400 nm | 500 nm | 1.5 mm | 1.5 m,,,lead-in numbers only; least distance where bright fringes of both wavelengths coincide; the 5 printed on page 27 beside (ii) is the total of (b)

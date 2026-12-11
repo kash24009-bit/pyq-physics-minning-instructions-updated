@@ -1,9 +1,36 @@
 instance_id,step_marks,key,numbers,note
-SQP2627-042-Q25-II,1,,,"p7; Q25 prints only two marks: 1 beside ""For diamond, refractive index mu=2.42"" and 1 printed between the last line of part I (""Hence, the ray will undergo Total Internal Reflection (TIR) inside the diamond."") and the start of II, slightly nearer the TIR line; no mark printed beside II's own text; scheme total 2 against the paper's 2+1; critical angle printed only as ""theta_c < 30 deg"" (exact 24.4 deg)"
-SQP2627-042-Q22-d1,1 | 1,,,"p6; 1 beside ""Metals: Overlapping bands ... Insulators: Large band gap ... poor conductivity""; 1 beside ""Semiconductors: Moderate band gap ...""; the third 1 is beside ""Diamond vs tin"" (part II, ~5.4 eV); no separate line or mark printed for part I (""Conclusion"" line has no mark)"
-SQP2627-042-Q18-b,1,,,"p4; 1 beside ""b. In the absence of an electric field"" block (random motion, no net drift)"
-SQP2627-042-Q01,1,C,,"p1; ""C. remain the same""; Phi = Q/eps0, flux unchanged"
-SQP2627-042-Q15,1,C,,"p3; ""C. Assertion is true but Reason is false"""
-SQP2627-042-Q32A-II,,,"50 (magnifying power, no unit)","p11-p12; no mark printed beside any line of 32(A); only ""2+2+1"" at the head of 32(A) on p11; II heading on p11, working on p12: M = (22/2.2)(25/5) = 10 x 5 = 50, D = 25 cm, v_o = 22 cm from part I; checked: 50"
-SQP2627-042-Q09-VI,,B,,"p2; VI answer ""B. R"", R_eq = (2R x 2R)/(2R+2R) = R; no mark of its own (Q9's single 1 is printed beside the main answer ""B. 5 A""); scheme text says ""the resistance R of the galvanometer is ineffective"" while the paper gives the galvanometer arm as 2R"
-SQP2627-042-Q18-a,1,,,"p4; 1 beside ""a. In the presence of an electric field"" block (drift opposite to field, zigzag with net drift)"
+2026-5511-Q05,1,C,,p4 row 5: '(C) wavelength is halved and frequency remains unchanged.'
+2026-5511-Q04,1,A,,p4 row 4: '(A) Straight'
+2026-5511-Q29A-III,1,D,0.25 Nm,p12: '(III) (D) 0.25 Nm'; the OR alternative printed below it: '(B) 3985 ohm'
+2026-5511-Q32A-a,1 | 0.5 | 0.5 | 0.5 | 0.5,,,p15-16 lens maker derivation: 1 beside ray diagram; 0.5 beside eq (1) first surface ABC; 0.5 beside eq (2) second surface ADC; 0.5 beside '-n1/u + n1/v = (n2-n1)[1/R1 - 1/R2]' (after adding (1) and (2)); 0.5 beside '1/f = (n2/n1 - 1)(1/R1 - 1/R2)' (top of p16). Box: (a) 3.
+2026-5511-Q30-II,1,A,,p12: '(II) (A) greater for metal A because it has a smaller work function.'
+2026-5511-Q29-II,1,A,,p12: '(II) (A) increasing number of turns of the coil'
+2026-5521-Q32B-a,1 | 1 | 1,,,"p16 OR (a): 1 beside 'S = 1/2 a t^2 ... so t is constant' (time-independence of average velocity); 1 beside 'q = -neA|v_d|dt'; 1 beside 'I = neA|v_d|'. Box: explanation 1, relation 2."
+2026-5521-Q31A-a-d2,1,,,"p13 (a) second bullet: 1 beside 'If the sources are incoherent, interference pattern will change with time...' (necessity for stable pattern; 'Alternatively' text follows without its own mark)."
+2026-5521-Q32A-a,1 | 1 | 1,,,p15 parallel-plate capacitance: 1 beside 'E = q/(A eps0)'; 1 beside 'V = qd/(A eps0)'; 1 beside 'C = A eps0/d'. Box: (a) 3.
+2026-5521-Q31A-b-ii,0.5 | 0.5,,I_0,p13-14 (b)(ii) path difference lambda/3: 0.5 beside 'phi = 2pi/3'; 0.5 beside 'I = 4I0 cos^2(pi/3) = I0'. Note printed after it: 'Award (1/2) mark if the student writes I = 4I0 cos^2(phi/2)'.
+2026-5521-Q33A-b-i,1,,,"p17 (b)(i): 1 beside 'At resonance i.e., X_C = X_L'."
+2026-5521-Q06,1,B,,p4 row 6: '(B) Al'
+2026-5521-Q32B-b-i,1,,,"p16 (b)(i): 1 beside 'Electric field is established throughout the circuit, almost instantly ... current is established instantaneously.'"
+2026-5531-Q31B-ii-III-2,0.5,,,p11 (b)(ii)(III)(2): 0.5 beside 'sigma = -(Q+2q)/(4 pi r_2^2)'.
+2026-5531-Q30A-iv,1,A,1 s,p9: '(iv) (a) (A) 1s'; OR '(b) (B) p_1 = p_2'; one mark 1 printed beside (iv).
+2026-5531-Q33B-ii-III,1,,,"p15 (OR side (b), confirmed from p14 box '(b) ... (ii)(III) Effect on immersion in water 1'): 1 beside '(III) Fringe width decreases'; '(Alternatively) beta' = beta/n' has no separate mark."
+2026-5531-Q10,1,B,,p4 row 10: '(B) 4/3'
+2026-5531-Q09,1,C,,"p4 row 9: '(C) 4, 1'"
+2026-5531-Q31A-ii,0.5 | 0.5 | 0.5 | 0.5,,8.85 J,p10 (a)(ii): 0.5 beside 'V(r) = -int E dx = -int A/x^2 dx'; 0.5 beside 'U = q1 V(x1) + q2 V(x2) + q1q2/(4 pi eps0 x12)'; 0.5 beside the substitution line; 0.5 beside '= 8.85 J' (line above it: '(-6 + 15 - 0.15) J'). Box: (ii) 2.
+2026-5531-Q23A-d1,0.5 | 0.5 | 0.5 | 0.5,,3.13 Nm,p6 Q23(a) torque: 0.5 beside 'tau = NIBA sin(theta)'; 0.5 beside '= 30 x 6 x 1 x 3.14 x (8 x 10^-2)^2 x sin 60 deg'; 0.5 beside '= 90 x 64 x 3.14 x 1.73 x 10^-4'; 0.5 beside '= 3.13 Nm'. Box: calculating torque 2. Next line 'Torque will remain the same' 1 belongs to the second item.
+2026-5541-Q30-i,1,B,,"p13: '(i) (B) real, virtual'"
+2026-5541-Q25,1 | 1 | 0.5 | 0.5,,,"p9-10: 1 beside definition 'Infrared waves are the waves produced by hot bodies and molecules' (Alternatively: wavelength between 1mm to 700nm); 1 beside heat-wave reason; '1/2 + 1/2' printed on one line beside 'Uses' list (any two), written here as 0.5 | 0.5. Box: 1, 1, 1/2 + 1/2."
+2026-5541-Q33A-i-III,1,,,"p19 (a)(i)(III): 1 beside 'Potential difference (V) = Q/C, V = Qd/(A eps0), V proportional to d'."
+2026-5541-Q19,0.5 | 0.5 | 0.5 | 0.5,,3.14 m^2,p5: 0.5 beside 'r = h x tan i [as i = i_c]'; 0.5 beside 'sin i_c = 1/mu = 1/sqrt(2) => i_c = 45 deg'; 0.5 beside 'r = h' / 'Area = pi r^2'; 0.5 beside 'Area = 3.14 m^2' (line above: '= 3.14 x (1)^2').
+2026-5541-Q33B-i-II,1,,,p20 OR (b)(i)(II): 1 beside 'I = eps/(R+r) ... maximum current ... for R=0 and it is I_max = eps/r'.
+2026-5541-Q18B-ii,1,,,"p5 (OR side (b), confirmed from p4 box '(b) (i) Depicting the variation of intensity 1, (ii) Effect on linear width 1'): 1 beside '(ii) The linear width of the central maximum will decrease.' Note printed: 'Award 1/2 mark if the student gives only the formula.'"
+2026-5541-Q14,1,C,,"p3 row 14: '(C) Assertion (A) is true, but Reason (R) is false.'"
+SQP2526-042-Q32B-C,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q26,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q31A-C,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q11,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q29-IV,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q16,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q22,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."
+SQP2526-042-Q06-VI,,,,"UNAVAILABLE: file_id FL-b7c5b759a5 (Physics-MS.pdf) not on disk; no file anywhere has sha256 prefix b7c5b759a5. The kit resolves this file_id by name to a different Physics-MS.pdf whose header reads 'Academic Session 2024 - 25' (sha256 prefix cab79baad0, vault/work/_intake/sqp2425ms). Not read."

@@ -1,0 +1,92 @@
+instance_id,step_marks,key,numbers,note
+2025-5511-Q26-c,1,,,1 beside 'c) when lambda increases ... Emission of photoelectrons stop at lambda > lambda_0' (box: c) Stopping of emission at a certain wavelength 1); p12
+2025-5511-Q24-a,0.5 | 0.5 | 0.5,,,"box a) 1.5; 0.5 beside '|e| = L dI/dt', 0.5 beside 'dW/dt = |e| I', 0.5 beside 'W = 1/2 L I^2' (W = integral L I dI has no mark of its own); p10"
+2025-5511-Q14,1,(A),,A-R key printed: (A) Both A and R true and R is the correct explanation of A; p3
+2025-5511-Q33A-i-2,1,,,1 beside '2) Two independent sources will never be coherent because phase difference between them will not be constant' (box: 2) Explanation 1); p18
+2025-5511-Q33B-ii,1 | 0.5 | 0.5 | 0.5 | 0.5,,v = 45 cm (first surface) | v = 7.5 cm (final image),"box: ii) Drawing the ray diagram 1, Obtaining the position of final image 2; 1 beside ray diagram (sphere mu = 1.5, P_1 C P_2 I I_1); 0.5 beside n_2/v - n_1/u = (n_2-n_1)/R; 0.5 beside 1.5/v - 1/inf = (1.5-1)/15 (v = 45 cm); 0.5 beside n_1/v - n_2/u = (n_1-n_2)/R; 0.5 beside v = 7.5 cm (total 5 printed); p19 (header p18). Physics check: 45 cm and 7.5 cm correct"
+2025-5511-Q27-a-d2,0.5,,,"0.5 beside 'In Fission process a heavy nucleus splits into lighter nuclei and energy is released. As a result the Binding Energy per nucleon increases' (box: Describing Fission Process 1/2). Mapping assumed d1 = definitions of mass defect (0.5) and binding energy (0.5), d2 = fission; if d2 is instead the binding-energy definition its line is the 0.5 beside 'Binding Energy is the energy required to separate the nucleons from the nucleus'; p12"
+2025-5511-Q26-a,1,,,1 beside 'a) When monochromatic light is incident ... So all the photoelectrons do not eject with same kinetic energy' (box a) 1); p11
+2025-5512-Q23-b,0.5 | 0.5 | 0.5,,B = 13/18 T,"0.5 beside 'tau_1 = 0.12 = 60x2x1.5e-3 x B sin(theta), B sin(theta) = 2/3'; 0.5 beside 'tau_2 = 0.05 = 60x2x1.5e-3 x B cos(theta), B cos(theta) = 5/18'; 0.5 beside B = sqrt((2/3)^2+(5/18)^2) = 13/18 T (tau = NIAB sin(theta) line has no mark of its own); total 3 printed; 13/18 checked correct; p27"
+2025-5512-Q01,1,(C),,key printed: (C) C; p22
+2025-5513-Q26-a,0.5 | 0.5 | 0.5,,,"box a) Mentioning three features 1.5; 0.5 beside i) existence of threshold frequency (nu_0), 0.5 beside ii) max KE independent of intensity, 0.5 beside iii) instantaneous nature; p47"
+2025-5513-Q04,1,(D),0.1 A,key printed: (D) 0.1 A; p40
+2025-5521-Q26-a,1,,,"1 beside '(a) Width of the parallel beam of light increases in water'; Alternatively: if a student explains using diagram, full credit (no mark of its own); p10"
+2025-5521-Q25-a,1,,,1 beside '(a) Magnetic field oscillates in the east-west direction as it is mutually perpendicular to the direction of electric field'; p10
+2025-5521-Q01,1,(D),,key printed: (D) CM; p3
+2025-5521-Q32B-i,1,,,box (b)(i) Explanation 1; 1 beside 'The two faces of a current carrying loop behave like two poles of a magnet therefore can be considered as a magnetic dipole placed along its axis'; p16
+2025-5521-Q17B-i,1,,VP - VQ = -4V/3,"box (i) between P and Q 1; working: 2V - V = i(2R+R), i = V/3R, VP - VQ = -V - iR = -V - V/3; 1 beside VP - VQ = -4V/3; p4. Physics check: -V - V/3 = -4V/3 correct"
+2025-5521-Q11,1,(D),5,key printed: (D) 5; p3
+2025-5521-Q23A-ii,0.5 | 0.5,,,"box (ii) Naming forces acting on the charged particle 1; 0.5 beside 'Electric force', 0.5 beside 'Magnetic force'; Alternatively F_E = eE, F_B = evB (no mark of its own). The next 0.5, printed between 'F_B = evB' and '(iii) ev_oB = eE' at the band split, belongs to (iii) by the box ((iii) 1 = that 0.5 + 0.5 beside v_o = (2 pi d)E/(mu_o I)); p8"
+2025-5521-Q24-b-iv,0.5 | 0.5,,,0.5 + 0.5 printed in one cell beside '(iv) (Any two)' list: increasing number of turns in the armature coil / speed of rotation / strength of magnetic field B (box (iv) 1/2 + 1/2); p9
+2025-5522-Q04,1,(D),,key printed: (D) repelled by north pole as well as by south pole; p22
+2025-5522-Q22-a-d2,0.5,,,"0.5 beside 'On increasing the temperature of a conductor, the resistivity increases' (box: Discussing its dependence on temperature 1/2). Part (a) lines on p26: 1 (defining resistivity) | 0.5 (dependence) | 0.5 (graph of resistivity vs temperature for copper; Note: full credit if values not shown). Mapping assumed d1 = definition, d2 = dependence; if d2 includes the graph its lines are 0.5 | 0.5; p26"
+2025-5523-Q09,1,(D),,key printed: (D) R/(2(n-1)); p42
+2025-5523-Q05,1,(B),,key printed: (B) anticlockwise current; p42
+2025-5541-Q33A-i,0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5,,f_2 = -20 cm,"box (i) Calculation of focal length of concave lens 3; 0.5 beside 1/f_1 = 1/v_1 - 1/u_1; 0.5 beside v_1 = 15 cm; 0.5 beside 1/f_3 = 1/(15+45) + 1/30; 0.5 printed between 'f_3 = 20cm' and 'Let the focal length of concave lens is f_2'; 0.5 beside 1/f_3 = 1/f_1 + 1/f_2 (1/f_2 = 1/20 - 1/10); 0.5 beside f_2 = -20cm (p19); p18-19. Physics check: v_1 = 15, f_3 = 20, f_2 = -20 cm correct"
+2025-5541-Q12,1,(C),,key printed: (C) Concentric horizontal circles around the wire; p3
+2025-5541-Q30-i,1,(C),,key printed: (i) (C) sqrt(Ke^2/(mr)); p11
+2025-5541-Q21-a-i,0.5,,,0.5 beside '(a) (i) Trivalent' (box (i) Identifying the type of dopant 1/2); p5
+2025-5541-Q29B-iv,,(D),,"key printed: (iv)(b) (D) Zero; the 1 for (iv) is printed once beside (a) (C) d/2K, none beside the OR alternative (takes the sub-part's 1, card C5); p11"
+2025-5541-Q31A-ii,0.5 | 0.5 | 0.5 | 0.5,,U_1 = -5.85e-7 J | U_2 = -11.7e-7 J | W = U_2 - U_1 = -5.85e-7 J,"0.5 beside U_1 = (1/(4 pi eps0))(q_A q_B/AB + q_C q_A/AC + q_C q_B/BC); 0.5 printed between '= 9e9/0.2 [(-2x-1)+(-2x5)+(-1x5)] x 1e-18' and 'U_1 = -5.85e-7 J'; 0.5 beside U_2 = (1/(4 pi eps0))(q_A1 q_B1/A_1B_1 + ...); 0.5 printed between 'U_2 = -11.7e-7 J' and 'W = U_2 - U_1 = -5.85e-7 J'; figure: triangle A -2 nC, B -1 nC, C 5 nC with midpoints A_1, B_1, C_1; p13. Physics check: values correct"
+2025-5541-Q29A-iv,1,(C),,key printed: (iv)(a) (C) d/(2K); 1 beside it; p11
+2025-5542-Q06,1,(C),3 mH,key printed: (C) 3mH; p23
+2025-5542-Q18,0.5 | 0.5 | 0.5 | 0.5,,x = 1.2e-3 m,"0.5 beside n lambda_1 = (n+1) lambda_2; 0.5 beside n x 600 = (n+1) x 400 (n = 2); 0.5 beside x = 2 lambda_1 D/d = 2x600e-9x1.5/1.5e-3; 0.5 beside x = 1.2e-3 m; total 2; p24. Physics check: n = 2, x = 1.2e-3 m correct"
+2025-5543-Q03,1,(D),,key printed: (D) Negative Z axis; p45
+2025-5543-Q24-b,1,,,"1 beside '(b) Coil 1; Slope of line 1, |e|/(dI/dt) = L is more for coil 1 than coil 2' (box (b) Identification ... with reason 1); p49"
+2025-5561-Q20,1 | 1,,,"box: Tracing the path of ray MN 2; 1 beside first diagram (ray MN normal at N on face AB, 45 deg at face AC), 1 beside second diagram (ray onto BC, 60 deg angles at B and C, exit at D); Note: deduct 1/2 mark for not showing arrows with the rays; p5"
+2025-5561-Q32A-i,1.5 | 0.5 | 0.5 | 0.5,,,"box (i) Drawing ray diagram of compound microscope 1.5, Obtaining an expression for total magnification 1.5; 1.5 beside ray diagram (Note: deduct 1/2 mark for not showing arrows); 0.5 beside m_0 = h'/h = L/f_o; 0.5 beside m_e = D/f_e (final image at infinity; m_e = 1 + D/f_e line has no mark); 0.5 beside m = (L/f_o)(D/f_e); p14"
+2025-5561-Q31A-ii-d1,0.5 | 0.5 | 0.5,,(V_rms)_R = 56 sqrt(2) V | (V_rms)_L = 70 sqrt(2) V | (V_rms)_C = 28 sqrt(2) V,"box (ii) Finding rms voltages across three circuit elements 1.5; working printed under label '(i)' (sic, box says (ii)): Z = sqrt((400)^2 + (100 pi x 5/pi - 1/(100 pi x 50/pi x 1e-6))^2) = 500 ohm, I_rms = 140/(sqrt(2) x 500) = 0.28/sqrt(2) A (no marks of their own); 0.5 beside 112/sqrt(2) = 56 sqrt(2) V; 0.5 beside 140/sqrt(2) = 70 sqrt(2) V; 0.5 beside 56/sqrt(2) = 28 sqrt(2) V; p12. Physics check: all three correct"
+2025-5561-Q30B-iv,,(C),100 Hz,"key printed: (iv)(b) (C) 100 Hz; the 1 for (iv) is printed once beside (a), none beside the OR alternative (takes the sub-part's 1, card C5); p11"
+2025-5561-Q08,1,(A),10 V,key printed: (A) 10 V; p3
+2025-5561-Q29B-iv,,(B),,"key printed: (iv)(b) (B) 2K/(K+1); the 1 for (iv) is printed once beside (a) (D) 6, none beside the OR alternative (takes the sub-part's 1, card C5); p11"
+2025-5561-Q31A-ii-d2,0.5,,,"0.5 beside 'The algebraic sum of voltages is more than the rms voltage of source because voltages across R, L and C are not in phase' (box 1/2); p12"
+2025-5562-Q19,0.5 | 0.5 | 0.5 | 0.5,,F = 3.33e-11 N,box: Finding force exerted by laser beam 2; 0.5 beside No. of photons per second = P/E = P/(hc/lambda); 0.5 beside p = h/lambda; 0.5 beside F = 2 x P/(hc/lambda) x h/lambda; 0.5 beside F = 2P/c = 2x5e-3/3e8 = 3.33e-11 N; p22. Physics check: 3.33e-11 N correct
+2025-5562-Q10,1,(D),0.55 nm,key printed: (D) 0.55 nm; p21
+2025-5563-Q26-d2,0.5 | 0.5 | 0.5 | 0.5,,I_1 = -35/8 A (arm AF) | I_2 = 25/4 A (arm BE) | I_1 + I_2 = -15/8 A (arm CD),"box: Finding the values of current in all the three branches 2 (d1 Kirchhoff's laws 0.5 + 0.5 on p42); 0.5 beside loop ABCDEFA 4I_1 + 2I_2 = -5 (loop BCDEB 2I_1 + 3I_2 = 10 has no mark of its own); 0.5 beside I_1; 0.5 beside I_2; 0.5 beside I_1 + I_2. Figure: 5 V cell and 2 ohm in AF, 10 V cell and 1 ohm in BE, 2 ohm in CD. Physics check: I_1 = -35/8 and I_2 = 25/4 solve both equations, so I_1 + I_2 = +15/8 A; the printed -15/8 A looks like a sign slip (sic); p43"
+2025-5563-Q27-i,0.5 | 0.5,,L = 2.11e-34 kg m^2 s^-1,box (i) Angular momentum of electron 1; 0.5 beside L = nh/(2 pi); 0.5 beside L = 2x6.63e-34/(2x3.14) = 2.11e-34 kg m^2 s^-1 (n = 2); p43. Physics check: correct
+2025-5551-Q33B-ii,0.5 | 0.5 | 0.5 | 0.5,,P = (2n_2 - n_1 - 1)/R (symbolic),"p16: OR (b)(ii) ""Obtaining power of combined lens 2""; 0.5 beside P_1 = -(n_1-1)/R (plano concave), 0.5 beside P_2 = (n_2-1)(2/R) (convex), 0.5 beside P = P_1 + P_2, 0.5 beside = (2n_2 - n_1 - 1)/R; physics checks"
+2025-5551-Q12,1,(C),1/4,p3: Q12 (C) 1/4; 1
+2025-5551-Q32B-ii,0.5 | 0.5 | 0.5 | 0.5,,L = 0.1 H | phi = 0.05 Wb,"p14-15: OR alternative (scheme prints it as ""OR (a)"") box ""(ii) Finding flux linked with the inductor 2""; p14: 0.5 beside |e| = L dI/dt, 0.5 beside L = 5e-3/(2/40) = 0.1 H; p15: 0.5 beside phi = LI, 0.5 beside = 0.1 x 2/40 x 10 = 0.05 Wb; checked in Python"
+2025-5551-Q30A-iv,1,(C),,"p10: Q30 (iv)(a) (C) K_B > K_Y > K_R; 1 (OR (b) printed on next page, not read)"
+2025-5551-Q14,1,(C),,"p3: Q14 (C) Assertion (A) is true, but Reason (R) is false; 1"
+2025-5551-Q05,1,(C),0.196 A m^2,p3 (55/5/1 Q5): (C) 0.196 Am^2; 1
+2025-5552-Q24-c,0.5 | 0.5,,W = (1/2) C V^2 (symbolic),"p24 (55/5/2 Q24): mapped c = scheme (iii); 0.5 beside W = U' - U, 0.5 beside = (1/2)CV^2 (after 1/2 x C/2 x (2V)^2 - 1/2 CV^2); physics checks"
+2025-5552-Q20-b,1,,,"p21 (55/5/2 Q20): box ""(b) Explanation 1""; 1 printed just above ""(b) By very strong attraction due to nuclear forces"" (between (a) and (b) text); assigned to (b) by the box"
+2025-5553-Q22-a,1,,,"p37 (55/5/3 Q22): box ""(a) Explanation 1""; 1 beside the explanation (charge leaks away when field ionises surrounding medium)"
+2025-5553-Q24-a-ii,0.5 | 0.5 | 0.5,,W = 4 J,"p38 (55/5/3 Q24): box ""(ii) Work done in turning the magnet by 180o 1 1/2""; three halves stacked beside W = MB(Cos theta_2 - Cos theta_1) and = -5 x 0.4(-1-1), the third just above = 4 J; printed formula sign order (cos theta_2 - cos theta_1) with the leading minus in -5 x 0.4 is internally inconsistent but the result 4 J is right (MB(cos0 - cos180) = 5 x 0.4 x 2)"
+2025-5571-Q22,0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5,,I = 5/7 A | I_1 = 9/35 A | I - I_1 = 16/35 A,"p6: box ""Calculating the current through cells A, B and C 3""; 0.5 beside circuit figure, 0.5 loop ABEFA (2 = 5I_1 + I), 0.5 loop CBEDC (-1 = 10I_1 - 5I), 0.5 each beside I (arm AF, 5V cell A), I_1 (arm BE, 3V cell B), I - I_1 (arm CD, 2V cell C); values check out (Python)"
+2025-5571-Q29-i,1,(D),1,p11: Q29 (i) (D) 1; 1
+2025-5571-Q31B-ii,0.5 | 0.5 | 0.5 | 0.5,,tau = 1e-22 N m | alpha = 53 deg,"p13: OR (b)(ii) ""Calculating the torque 2""; 0.5 beside tau = p x E / (0.8i^+0.6j^)e-29 x (1e7)k^, 0.5 beside [0.8(-j^)+0.6i^]e-22, 0.5 beside tau = 1e-22 Nm, 0.5 beside alpha = tan^-1(4/3); alpha printed 53^0 (=53 deg); checked: |tau| = 1e-22, alpha = 53.13 deg"
+2025-5571-Q25-b,1,,,"p9: (b) explanation of em wave in free space, 1 beside ""time-dependent electric and magnetic fields give rise to each other""; Note printed: ""Please award 1/2 mark of this part if a child writes the expression only"" (closed integral B.dl = mu0 I_c + mu0 eps0 dPhi_e/dt)"
+2025-5571-Q32B-i-III,1,,,"p15: (b)(i)(III) reason irregular loop becomes circular in uniform field: 1 beside ""For a given perimeter, a circle encloses greater area than any other shape, which maximizes the flux"""
+2025-5571-Q32A-i-d2-i,0.5,,,"p14: mapped to ""Use of (i) Radial magnetic field 1/2"" (box); 0.5 beside ""(i) Radial magnetic field makes the scale linear""; Alternatively: radial field provides maximum torque. Mapping assumed d1 = diagram + principle, d2 = uses (i) radial field, (ii) soft iron core; question paper not opened"
+2025-5571-Q14,1,(C),,55/7/1 p3: Q14 (C) Assertion(A) is true and Reason(R) is false; 1
+2025-5572-Q17-i,0.5 | 0.5,,,"p20 (55/7/2 Q17): (i) Series: 0.5 beside I = neAv_d, 0.5 beside v_d1/v_d2 = A_2/A_1 (symbolic, no number printed)"
+2025-5572-Q28-b,0.5 | 0.5 | 0.5 | 0.5,,"U = -8.24 J (sic; -10 + 2.67 - 0.9 = -8.23 J, exact -8.233 J)","p27 (55/7/2 Q28): box ""(b) Calculating electrostatic potential energy 2""; 0.5 beside E = -dV/dr / dV = -A/r^2 dr, 0.5 beside U = q_1V_1 + q_2V_2 + kq_1q_2/r, 0.5 beside substitution (-5e-6)(8e4/4e-2) + (2e-6)(8e4/6e-2) - 0.9, 0.5 beside = -10 + 2.67 - 0.9 = -8.24 J; printed result -8.24 J does not follow from its own line (Python: -8.2333)"
+2025-5573-Q19-d1,0.5,,,"p37 (55/7/3 Q19): box ""Defining distance of closest approach 1/2""; 0.5 beside definition; Alternatively: distance at which alpha particle stops momentarily and retraces its path"
+2025-5573-Q01,1,(C),30 microC,p36 (55/7/3 Q1): (C) 30 microC; 1
+2025-55B-Q25-a,0.5 | 0.5 | 0.5 | 0.5,,,"p7-8: box (a) capacitor 1, inductor 1; p7: 0.5 beside X_c = 1/omegaC = 1/(2 pi nu C), 0.5 beside ""If frequency increases X_c decreases"", 0.5 beside X_L = omega L = 2 pi nu L; p8: 0.5 beside ""If frequency increases X_L increases and vice-versa"" (last mark printed on p8)"
+2025-55B-Q24-a,0.5 | 0.5,,,"p7: box ""(a) Stating conditions for TIR 1/2 + 1/2""; 0.5 beside ""denser to rarer medium"", 0.5 beside ""angle of incidence greater than critical angle""; scheme margin prints these two lines as ""a) (i)"" and ""b) (ii)"" (list lettering, not parts)"
+2025-55B-Q30A-iv,1,(D),0.55e-19 J,p9: Q30 (iv)(a) (D) 0.55e-19 J; 1
+2025-55B-Q31B-B-ii,0.5 | 0.5,,q = 2.5e-14 C,p10-11: OR (b) (B)(ii) magnitude of charge 1; p10: 0.5 beside mg = qE = qV/l; p11: 0.5 beside q = 4e-11 x 10 x 3e-2 / 480 = 2.5e-14 C; checked in Python
+2025-55B-Q13,1,(B),,"p3: Q13 (B) Both A and R true, R not the correct explanation; 1"
+2025-55B-Q03,1,(C),,p3 (55/B Q3): (C) F; 1
+2025-55B-Q32B-A-v,0.5,,,"p12: OR (b)(A)(v) magnetic field switched off: 0.5 beside ""The charge particle will fly off tangentially along the direction of velocity"""
+2025C-55BS-Q30B-iii,1,(A),0.375 mm,p9. after OR: '(b) (A) 0.375 mm'.
+2025C-55BS-Q04,1,A,18 mH,
+2025C-55BS-Q10,1,C,9e10 J,400 dpi crop: 9x10^10 J
+2025C-55BS-Q32A-ii-I,0.5 | 0.5,,,"p11. First ½ is beside the shared line '(ii) Force on a moving charged particle F = q(vec(v) x vec(B))' printed above (I); second ½ beside '(I) When v perpendicular to B i.e angle between v and B is 90 deg'. Box: (ii) explanation of condition for (I),(II) and (III) 2 (the shared ½ placed here by order; adjudicate)."
+2025C-55BS-Q31A-ii-I,0.5 | 0.5,,2pE,"p10. Lines: 'W = U_2 - U_1 = -pE cos 180 deg - (-pE cos 0 deg)' then '= pE + pE = 2pE'. HALVES OFFSET: the four halves of (ii) are printed one line low: ½ beside '= 2pE', ½ beside 'W = -pE cos 90 deg ...', ½ beside '= 0 + pE = pE', ½ beside the 'OR' line. By strict position this part has one ½ (beside '= 2pE'); written here as the first two of the four, by the box split 'Finding the work done 1+1'. Mapped by order: I = 180 deg case."
+2025C-55BS-Q21,0.5 | 0.5 | 0.5 | 0.5,,1e5 cm^-3,"p5: second line printed ""= 2x1.5e-2x540e-9/0.09e-2"" (sic), apparently Q25(b)'s expression, sits beside the 2nd 0.5; next line (1.5e10 x 1.5e10)/2.25e15; 400 dpi crop"
+2025C-55BS-Q25-a,1,,,p7: 1 beside explanation of diffraction
+2025C-55S1-Q07,1,C,12 ohm,"scheme p3: ""(C) In parallel a resistance of 12 ohm"""
+2025C-55S1-Q31A-i-I,0.5 | 0.5 | 0.5 | 0.5,,,scheme p11 top: 0.5 beside phasor diagram; 0.5 beside E = sqrt(I^2[R^2+(X_L-X_c)^2]); 0.5 beside Z = E/I; 0.5 beside Z = sqrt(R^2+(X_L-X_C)^2). Box (p10): impedance using phase diagram 2
+2025C-55S1-Q01,1,C,,"scheme p3: ""(C) It will oscillate about its original position"""
+2025C-55S1-Q26-d1,1,,,"scheme p9: 1 beside definition of binding energy (two alternative wordings). Rest of Q26 (calculation, not this row): 0.5 | 0.5 | 0.5 | 0.5, result 216 MeV; box: defining 1, calculating 2; total 3"
+2025C-55S1-Q31A-ii-d2-I,0.5,,phi = 0,"scheme p11: 0.5 beside ""(i) Power factor is maximum when phi = 0 purely resistive circuit (... omega = 1/sqrt(LC) at resonance)""; scheme labels it (i), box labels it (I) Maximum 0.5"
+2025C-55S1-Q31A-i-II,0.5,,,"scheme p11: 0.5 beside ""(II) I_m = (V_m/Z) sin(omega t - phi)""; box (II) 0.5"
+2025C-55S1-Q30-iv,1,C,,"scheme p10: ""(iv) (C) Increases and the depletion layer width also increases."""
+2025C-55S2-Q26-d2,,,,no scheme printed for this paper; nothing to read
+2025C-55S2-Q02,,,,no scheme printed for this paper; nothing to read
+2025C-55S3-Q09,,,,no scheme printed for this paper; nothing to read
+2025C-55S3-Q06,,,,no scheme printed for this paper; nothing to read

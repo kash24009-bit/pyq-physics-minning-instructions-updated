@@ -234,3 +234,8 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T12:20:11Z | checkpoint | Audit: YC-2027 blind check saved; compare 7 to settle
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-1220-34829r.json
+
+## 2026-12-11T12:41:24Z | checkpoint | Y2025 year check done: 55/S/1 and 55(B)/S scheme parts re-read on her uploads, compare exits 0
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-1241-34829r.json

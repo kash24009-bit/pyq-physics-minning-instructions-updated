@@ -1,0 +1,71 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2425-042-Q19-I,figure_values,0.5 1,1,only in the checker's reading: -; only in the vault: ['0.5'],vault right
+SQP2425-042-Q27-I,numbers,1 45,,only in the checker's reading: -; only in the vault: ['1'],vault right
+SQP2425-042-Q31B-b,figure_values,10 12 60 8,10 60 8,only in the checker's reading: -; only in the vault: ['12'],vault right
+2025-5562-Q26,numbers,1 10 12 19.9924 2 20 4 4.0026 6 931,1 12 19.9924 20 4 4.0026 931,"only in the checker's reading: -; only in the vault: ['10', '2', '6']",vault right
+2025-5522-Q22-a-d1,marks_part,,3,marks differ,vault right
+2025-5553-Q25-a,figure_values,2 400 45 60 90,60 90,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5542-Q26-b,marks_part,,3,marks differ,vault right
+2025-5542-Q28A-ii,marks_part,,3,marks differ,vault right
+2025-5542-Q32A-ii,marks_part,,5,marks differ,vault right
+2025-5542-Q33A-ii,marks_part,,5,marks differ,vault right
+2025-5542-Q33B-ii,marks_part,,5,marks differ,vault right
+2025-5543-Q23-b,marks_part,,3,marks differ,vault right
+2025-5543-Q24-b,marks_part,,3,marks differ,vault right
+2025-5543-Q24-b,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2025-5543-Q27A-ii,marks_part,,3,marks differ,vault right
+2025-5543-Q32A-ii,marks_part,,5,marks differ,vault right
+2025-5543-Q32B-ii,marks_part,,5,marks differ,vault right
+2025-5513-Q01,options,"A) a falls steeply from a large value near the a axis, then ever more slowly, approaching the r axis | B) a nearly constant at small r, then a steep fall at mid-range to a low, nearly flat tail | C) a straight line falling from a high value at small r to zero at the right end of the r axis | D) a rises from zero at the origin to a single peak at mid-range, then falls to a low tail","A) graph: a vs r, falls steeply then levels off (inverse-square-like) | B) graph: a vs r, nearly flat then sharp drop then low tail | C) graph: a vs r, straight line falling | D) graph: a vs r, rises from 0 to a peak then falls","options differ at A, B, C, D",vault right
+2025-5513-Q26-a,marks_part,,3,marks differ,vault right
+2025-5541-Q22A-ii,marks_part,,3,marks differ,vault right
+2025-5541-Q23-b,marks_part,,3,marks differ,vault right
+2025-5541-Q24-a,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2025-5541-Q24-b,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2025-5541-Q29-i,options,A) eps0*K*L^2/d | B) eps0*K*L^2/(2*d) | C) 2*eps0*K*L^2/d | D) 2*eps0*K*d/L^2,A) epsilon_0*K*L^2/d | B) epsilon_0*K*L^2/(2d) | C) 2*epsilon_0*K*L^2/d | D) 2*epsilon_0*K*d/L^2,"options differ at A, B, C, D",vault right
+2025-5541-Q29-ii,options,A) eps0*V*K*L^2/(2*d) | B) eps0*V*K*L^2/d | C) 2*eps0*V*K*L^2/d | D) eps0*V*K*L^2/(4*d),A) epsilon_0*V*K*L^2/(2d) | B) epsilon_0*V*K*L^2/d | C) 2*epsilon_0*V*K*L^2/d | D) epsilon_0*V*K*L^2/(4d),"options differ at A, B, C, D",vault right
+2025-5541-Q29B-iv,options,A) eps0*V*K*L^2/(4*d) | B) eps0*V*K*L^2/(2*d) | C) eps0*V*K*L^2/d | D) Zero,A) epsilon_0*V*K*L^2/(4d) | B) epsilon_0*V*K*L^2/(2d) | C) epsilon_0*V*K*L^2/d | D) Zero,"options differ at A, B, C",vault right
+2025-5541-Q31A-ii,marks_part,,5,marks differ,vault right
+2025-5541-Q31B-ii,marks_part,,5,marks differ,vault right
+2025-5541-Q32A-ii-II,marks_part,,5,marks differ,vault right
+2025-5541-Q32B-ii-II,marks_part,,5,marks differ,vault right
+2025-5521-Q06,options,"A) triangle like the current: linear rise from 0 to a peak at T/2, linear fall to 0 at T | B) triangle wave: positive peak near T/4, zero at T/2, negative minimum near 3T/4, zero at T | C) square wave: constant positive from 0 to T/2, constant negative of equal size from T/2 to T | D) sine wave: positive half-cycle from 0 to T/2, negative half-cycle from T/2 to T","A) graph: V triangle 0 to peak at T/2 to 0 at T, all positive | B) graph: V rises to a peak before T/2, crosses zero at T/2, negative trough, back to 0 at T | C) graph: V square wave, positive constant 0 to T/2, negative constant T/2 to T | D) graph: V sine-like, positive half 0 to T/2, negative half T/2 to T","options differ at A, B, C, D",vault right
+2025-5521-Q29-i,marks_part,1,,marks differ,vault right
+2025-5521-Q29-ii,marks_part,1,,marks differ,vault right
+2025-5521-Q29-ii,options,"A) curve rising steeply from the origin and levelling off | B) straight line falling from a point on the V axis to a point on the d axis | C) curve rising from the origin, slowly at first, then more and more steeply | D) straight line rising from the origin","A) graph: V vs d, rising curve flattening (concave down) | B) graph: V vs d, straight line falling from the V axis to the d axis | C) graph: V vs d, rising curve getting steeper (concave up) | D) graph: V vs d, straight line rising from the origin","options differ at A, B, C, D",vault right
+2025-5521-Q29-iii,marks_part,1,,marks differ,vault right
+2025-5521-Q29-iii,options,"A) arch rising from zero at M to a maximum near the middle and falling to zero at N | B) trapezium: straight rise from zero at M, flat top, straight fall to zero at N | C) horizontal line: E constant from M to N | D) trough: straight fall from a high value near M to a flat minimum in the middle, straight rise towards N (both upper ends dashed)","A) graph: E vs MN, hump from 0 at M up and back to 0 at N | B) graph: E vs MN, trapezium: rise from 0 at M, flat top, fall to 0 at N | C) graph: E vs MN, horizontal constant line | D) graph: E vs MN, high at ends (dashed), linear fall to a flat minimum, linear rise","options differ at A, B, C, D",vault right
+2025-5521-Q29B-iv,marks_part,1,,marks differ,vault right
+2025-5521-Q30-i,marks_part,1,,marks differ,vault right
+2025-5521-Q30-i,options,A) coincide each other. | B) are parallel to each other. | C) are not parallel to each other and cross at a point on nu-axis. | D) are not parallel to each other and do not cross at a point on nu-axis.,A) coincide each other. | B) are parallel to each other. | C) are not parallel to each other and cross at a point on v-axis. | D) are not parallel to each other and do not cross at a point on v-axis.,"options differ at C, D",vault right
+2025-5521-Q33B-i-2,numbers,1 2 480 600,1 480 600,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-55B-Q22B-d2,marks_part,,3,marks differ,vault right
+2025-5511-Q11,options,"A) steep rise from small A to a broad maximum near A = 56, then a slow fall | B) steep rise to a sharp corner at A = 56, then almost flat | C) a symmetric hump peaking at A = 80, flat-bottomed on both sides | D) steep rise to a peak at A = 80, a fall to a minimum, then a small rise","A) graph B.E./A vs A, dashed line at 56 | B) graph B.E./A vs A, dashed line at 56 | C) graph B.E./A vs A, dashed line at 80 | D) graph B.E./A vs A, dashed line at 80","options differ at A, B, C, D",vault right
+2025-5511-Q28-a,marks_part,,3,marks differ,vault right
+2025-5511-Q29-i,marks_part,1,,marks differ,vault right
+2025-5511-Q29-i,numbers,10 20 500,1 10 20 500,only in the checker's reading: ['1']; only in the vault: -,vault right
+2025-5511-Q29-ii,marks_part,1,,marks differ,vault right
+2025-5511-Q29A-iv,marks_part,1,,marks differ,vault right
+2025-5511-Q30-i,marks_part,1,,marks differ,vault right
+2025-5511-Q30-i,options,"A) arrow pointing up; line rising slightly to the right, ball at its right end | B) arrow pointing up; line rising steeply to the right, ball at its lower left end | C) arrow pointing down; line rising slightly to the right, ball at its left end | D) arrow pointing down; line rising steeply to the right, ball at its upper right end","A) figure: arrow up, line with ball at right end | B) figure: arrow up, ball at lower-left end of line | C) figure: arrow down, ball at left end of line | D) figure: arrow down, ball at upper-right end of line","options differ at A, B, C, D",vault right
+2025-5511-Q31A-ii-2,numbers,-80 16 2 3 80,-80 16 3 80,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5511-Q32A-i,marks_part,,5,marks differ,vault right
+2025-5511-Q33A-i-2,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5511-Q33A-ii-1,numbers,0.1 1 1.2 600,0.1 1.2 600,only in the checker's reading: -; only in the vault: ['1'],vault right
+2025-5511-Q33A-ii-2,numbers,0.1 1.2 2 600,0.1 1.2 600,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5561-Q03,options,A) mu0*I/(2*pi*R) | B) mu0*I/(pi*R) | C) mu0*I/(4*R) | D) mu0*I/R,A) mu_0*I/(2*pi*R) | B) mu_0*I/(pi*R) | C) mu_0*I/(4*R) | D) mu_0*I/R,"options differ at A, B, C, D",vault right
+2025-5561-Q28-a,numbers,0 1 1.00866 2 2.0141 3 3.01605 4 4.0026 931,1 1.00866 2 2.0141 3 3.01605 4 4.0026 931,only in the checker's reading: -; only in the vault: ['0'],vault right
+2025-5572-Q03,options,A) mu0*I/R | B) zero | C) mu0*I/(2*R) | D) mu0*I/(4*R),A) mu_0*I/R | B) zero | C) mu_0*I/(2*R) | D) mu_0*I/(4*R),"options differ at A, C, D",vault right
+2025-5572-Q21,numbers,1 1.00782 1.00866 2 4 4.0026 931.5,1 1.00782 1.00866 4 4.0026 931.5,only in the checker's reading: -; only in the vault: ['2'],vault right
+2025-5551-Q30-i,options,A) straight line falling from a point high near the I axis to a point on the intensity axis | B) horizontal line: I constant | C) straight line rising from the origin | D) curve rising steeply from the origin and levelling off,"A) graph: straight line, I decreasing with intensity | B) graph: horizontal line, I constant with intensity | C) graph: straight line from origin, I increasing with intensity | D) graph: curve from origin rising then levelling off","options differ at A, B, C, D",vault right
+2025-5522-Q22-a-d2,step_marks,0.5 | 0.5,0.5,scoring-line marks differ,vault right
+2025-5541-Q29B-iv,step_marks,1,,scoring-line marks differ,vault right
+2025-5561-Q30B-iv,step_marks,1,,scoring-line marks differ,vault right
+2025-5561-Q29B-iv,step_marks,1,,scoring-line marks differ,vault right
+2025C-55S2-Q26-d2,step_marks,1 | 1,,scoring-line marks differ,vault right
+2025C-55S2-Q02,step_marks,1,,scoring-line marks differ,vault right
+2025C-55S2-Q02,key,D,,answer keys differ,vault right
+2025C-55S3-Q09,step_marks,1,,scoring-line marks differ,vault right
+2025C-55S3-Q09,key,D,,answer keys differ,vault right
+2025C-55S3-Q06,step_marks,1,,scoring-line marks differ,vault right
+2025C-55S3-Q06,key,B,,answer keys differ,vault right
