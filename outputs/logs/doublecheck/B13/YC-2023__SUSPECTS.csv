@@ -1,0 +1,144 @@
+instance_id,paper_id,file_id,source_page,check,detail
+2023-5511-Q06,2023-5511,FL-5f6fcc41c3,7,text-layer,numbers not found in the page text: 0.03
+2023-5511-Q19,2023-5511,FL-5f6fcc41c3,13,text-layer,numbers not found in the page text: 300000 4.8e+07
+2023-5511-Q23,2023-5511,FL-5f6fcc41c3,15,text-layer,numbers not found in the page text: -13.6
+2023-5511-Q32A-ii,2023-5511,FL-5f6fcc41c3,21,text-layer,numbers not found in the page text: 1e-10
+2023-5511-Q34-a,2023-5511,FL-5f6fcc41c3,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5511-Q34-b,2023-5511,FL-5f6fcc41c3,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5511-Q34A-c,2023-5511,FL-5f6fcc41c3,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5511-Q34B-c,2023-5511,FL-5f6fcc41c3,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5511-Q35-a,2023-5511,FL-5f6fcc41c3,27,text-layer,numbers not found in the page text: 60
+2023-5531-Q01,2023-5531,FL-4773e3db84,5,text-layer,numbers not found in the page text: 0.001 1.6e-16
+2023-5531-Q11,2023-5531,FL-4773e3db84,9,text-layer,numbers not found in the page text: 6.4e+14
+2023-5531-Q13,2023-5531,FL-4773e3db84,11,text-layer,numbers not found in the page text: 1.5e+16 3e+06 4.5e+22 5e+07 5e+09 6.75e+38
+2023-5531-Q33B-ii,2023-5531,FL-4773e3db84,21,text-layer,numbers not found in the page text: -5
+2023-5531-Q34-a,2023-5531,FL-4773e3db84,23,text-layer,numbers not found in the page text: 3e+07
+2023-5531-Q34A-c,2023-5531,FL-4773e3db84,23,text-layer,numbers not found in the page text: 3e+07
+2023-5531-Q34B-c,2023-5531,FL-4773e3db84,23,text-layer,numbers not found in the page text: 3e+07
+2023-5541-Q13,2023-5541,FL-c0acc95ec1,9,text-layer,numbers not found in the page text: -1.51 -3.02 -3.4 -6.8
+2023-5541-Q25A,2023-5541,FL-c0acc95ec1,15,text-layer,numbers not found in the page text: -3
+2023-5541-Q31A-iii,2023-5541,FL-c0acc95ec1,19,text-layer,numbers not found in the page text: 10 14 6
+2023-5541-Q31B-iii,2023-5541,FL-c0acc95ec1,21,text-layer,numbers not found in the page text: 10 3 6
+2023-5541-Q34-b,2023-5541,FL-c0acc95ec1,25,text-layer,numbers not found in the page text: 30 60
+2023-5541-Q34A-c,2023-5541,FL-c0acc95ec1,27,text-layer,numbers not found in the page text: 6e-07
+2023C-55C1-Q21,2023C-55C1,FL-aac4a8b6b1,13,text-layer,numbers not found in the page text: 1.6e-19 1.9 3e+08 4.2 6.63e-34
+2023C-55C1-Q25B,2023C-55C1,FL-aac4a8b6b1,15,text-layer,numbers not found in the page text: -1
+2023C-55C1-Q29A-ii-i,2023C-55C1,FL-aac4a8b6b1,19,text-layer,numbers not found in the page text: 0.0001
+2023C-55C1-Q29A-ii-ii,2023C-55C1,FL-aac4a8b6b1,19,text-layer,numbers not found in the page text: 0.0001
+2023C-55C1-Q29B-ii,2023C-55C1,FL-aac4a8b6b1,19,text-layer,numbers not found in the page text: 0.3 1.8
+2023C-55C1-Q32A-ii,2023C-55C1,FL-aac4a8b6b1,21,text-layer,numbers not found in the page text: 1.5
+2023C-55C1-Q32B-ii,2023C-55C1,FL-aac4a8b6b1,23,text-layer,numbers not found in the page text: 4 8
+2023C-55C1-Q33A-ii,2023C-55C1,FL-aac4a8b6b1,23,text-layer,numbers not found in the page text: 0.2 0.3
+2023C-55C1-Q33B-ii,2023C-55C1,FL-aac4a8b6b1,23,text-layer,numbers not found in the page text: 0.6 0.7
+2023-5512-Q09,2023-5512,FL-5faa7a8c1c,7,text-layer,numbers not found in the page text: 0.03
+2023-5512-Q21,2023-5512,FL-5faa7a8c1c,13,text-layer,numbers not found in the page text: 300000 4.8e+07
+2023-5512-Q25,2023-5512,FL-5faa7a8c1c,15,text-layer,numbers not found in the page text: 1.1e+07
+2023-5512-Q31A-ii,2023-5512,FL-5faa7a8c1c,19,text-layer,numbers not found in the page text: 1e-10
+2023-5512-Q34-a,2023-5512,FL-5faa7a8c1c,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5512-Q34-b,2023-5512,FL-5faa7a8c1c,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5512-Q34A-c,2023-5512,FL-5faa7a8c1c,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5512-Q34B-c,2023-5512,FL-5faa7a8c1c,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5512-Q35-a,2023-5512,FL-5faa7a8c1c,27,text-layer,numbers not found in the page text: 60
+2023-5513-Q07,2023-5513,FL-6d4acf63e0,7,text-layer,numbers not found in the page text: 0.03
+2023-5513-Q21,2023-5513,FL-6d4acf63e0,13,text-layer,numbers not found in the page text: 300000 4.8e+07
+2023-5513-Q33A-ii,2023-5513,FL-6d4acf63e0,23,text-layer,numbers not found in the page text: 1e-10
+2023-5513-Q34-a,2023-5513,FL-6d4acf63e0,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5513-Q34-b,2023-5513,FL-6d4acf63e0,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5513-Q34A-c,2023-5513,FL-6d4acf63e0,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5513-Q34B-c,2023-5513,FL-6d4acf63e0,25,text-layer,numbers not found in the page text: 10 5 6
+2023-5513-Q35-a,2023-5513,FL-6d4acf63e0,27,text-layer,numbers not found in the page text: 60
+2023-5513-Q06,2023-5513,FL-6d4acf63e0,7,text-layer,numbers not found in the page text: -4.5
+2023-5513-Q10,2023-5513,FL-6d4acf63e0,9,text-layer,numbers not found in the page text: 3.3e+19
+2023-5513-Q22,2023-5513,FL-6d4acf63e0,13,text-layer,numbers not found in the page text: -1.51 -13.6 -3.4
+2023-5513-Q28,2023-5513,FL-6d4acf63e0,17,text-layer,numbers not found in the page text: -15
+2023-5532-Q03,2023-5532,FL-b8f6f57292,5,text-layer,numbers not found in the page text: 1.5e+16 3e+06 4.5e+22 5e+07 5e+09 6.75e+38
+2023-5532-Q04,2023-5532,FL-b8f6f57292,7,text-layer,numbers not found in the page text: 1.12e-14 180000 1e-07 1e-09 3.08e-15
+2023-5532-Q06,2023-5532,FL-b8f6f57292,7,text-layer,numbers not found in the page text: 6.4e+14
+2023-5532-Q32B-ii,2023-5532,FL-b8f6f57292,19,text-layer,numbers not found in the page text: -5
+2023-5532-Q35-a,2023-5532,FL-b8f6f57292,23,text-layer,numbers not found in the page text: 3e+07
+2023-5532-Q35A-c,2023-5532,FL-b8f6f57292,23,text-layer,numbers not found in the page text: 3e+07
+2023-5532-Q35B-c,2023-5532,FL-b8f6f57292,23,text-layer,numbers not found in the page text: 3e+07
+2023-5533-Q09,2023-5533,FL-e59bee9d66,7,text-layer,numbers not found in the page text: 6.4e+14
+2023-5533-Q11,2023-5533,FL-e59bee9d66,9,text-layer,numbers not found in the page text: 1.5e+16 3e+06 4.5e+22 5e+07 5e+09 6.75e+38
+2023-5533-Q31B-ii,2023-5533,FL-e59bee9d66,19,text-layer,numbers not found in the page text: -5
+2023-5533-Q34-a,2023-5533,FL-e59bee9d66,23,text-layer,numbers not found in the page text: 3e+07
+2023-5533-Q34A-c,2023-5533,FL-e59bee9d66,23,text-layer,numbers not found in the page text: 3e+07
+2023-5533-Q34B-c,2023-5533,FL-e59bee9d66,23,text-layer,numbers not found in the page text: 3e+07
+2023-5542-Q10,2023-5542,FL-54b35cb4e6,7,text-layer,numbers not found in the page text: 100
+2023-5542-Q15,2023-5542,FL-54b35cb4e6,9,text-layer,numbers not found in the page text: -1.51 -3.02 -3.4 -6.8
+2023-5542-Q19A,2023-5542,FL-54b35cb4e6,11,text-layer,numbers not found in the page text: -3
+2023-5542-Q33A-iii,2023-5542,FL-54b35cb4e6,23,text-layer,numbers not found in the page text: 10 14 30 6
+2023-5542-Q33B-iii,2023-5542,FL-54b35cb4e6,23,text-layer,numbers not found in the page text: 10 6
+2023-5542-Q35-b,2023-5542,FL-54b35cb4e6,27,text-layer,numbers not found in the page text: 30 60
+2023-5542-Q35A-c,2023-5542,FL-54b35cb4e6,27,text-layer,numbers not found in the page text: 6e-07
+2023-5542-Q07,2023-5542,FL-54b35cb4e6,7,text-layer,numbers not found in the page text: 6.6e-12 8.8e+10 9.27e-24
+2023-5542-Q30-b,2023-5542,FL-54b35cb4e6,19,text-layer,numbers not found in the page text: 10 40
+2023-5543-Q13,2023-5543,FL-10fc9daae1,9,text-layer,numbers not found in the page text: 0.5
+2023-5543-Q14,2023-5543,FL-10fc9daae1,9,text-layer,numbers not found in the page text: -1.51 -3.02 -3.4 -6.8
+2023-5543-Q24A,2023-5543,FL-10fc9daae1,13,text-layer,numbers not found in the page text: -3
+2023-5543-Q27,2023-5543,FL-10fc9daae1,15,text-layer,numbers not found in the page text: 1 12
+2023-5543-Q32A-iii,2023-5543,FL-10fc9daae1,21,text-layer,numbers not found in the page text: 10 14 30 6
+2023-5543-Q32B-iii,2023-5543,FL-10fc9daae1,23,text-layer,numbers not found in the page text: 10 6
+2023-5543-Q34-b,2023-5543,FL-10fc9daae1,25,text-layer,numbers not found in the page text: 30 60
+2023-5543-Q34A-c,2023-5543,FL-10fc9daae1,27,text-layer,numbers not found in the page text: 6e-07
+2023C-55C2-Q08,2023C-55C2,FL-e99c7ed0df,7,text-layer,numbers not found in the page text: 0.42 3.64 4.23 7.75 7.86 7.97
+2023C-55C2-Q22,2023C-55C2,FL-e99c7ed0df,13,text-layer,numbers not found in the page text: 1.6e-19 1.9 3e+08 4.2 6.63e-34
+2023C-55C2-Q23B,2023C-55C2,FL-e99c7ed0df,15,text-layer,numbers not found in the page text: -1
+2023C-55C2-Q26-a,2023C-55C2,FL-e99c7ed0df,15,text-layer,numbers not found in the page text: 3e-05
+2023C-55C2-Q26-b,2023C-55C2,FL-e99c7ed0df,15,text-layer,numbers not found in the page text: 3e-05
+2023C-55C2-Q26-c,2023C-55C2,FL-e99c7ed0df,15,text-layer,numbers not found in the page text: 3e-05
+2023C-55C2-Q29A-ii-i,2023C-55C2,FL-e99c7ed0df,19,text-layer,numbers not found in the page text: 0.0001
+2023C-55C2-Q29A-ii-ii,2023C-55C2,FL-e99c7ed0df,19,text-layer,numbers not found in the page text: 0.0001
+2023C-55C2-Q29B-ii,2023C-55C2,FL-e99c7ed0df,19,text-layer,numbers not found in the page text: 0.3 1.8
+2023C-55C2-Q31B-b-i,2023C-55C2,FL-e99c7ed0df,21,text-layer,numbers not found in the page text: 30 40 70
+2023C-55C2-Q31B-b-ii,2023C-55C2,FL-e99c7ed0df,21,text-layer,numbers not found in the page text: 30 40 70
+2023C-55C2-Q32A-ii,2023C-55C2,FL-e99c7ed0df,21,text-layer,numbers not found in the page text: 0.2 0.3
+2023C-55C2-Q32B-ii,2023C-55C2,FL-e99c7ed0df,23,text-layer,numbers not found in the page text: 0.6 0.7
+2023C-55C2-Q33A-ii,2023C-55C2,FL-e99c7ed0df,23,text-layer,numbers not found in the page text: 1.5
+2023C-55C2-Q33B-ii,2023C-55C2,FL-e99c7ed0df,23,text-layer,numbers not found in the page text: 4 8
+2023C-55C3-Q21,2023C-55C3,FL-d24a9aca59,13,text-layer,numbers not found in the page text: 1.6e-19 1.9 3e+08 4.2 6.63e-34
+2023C-55C3-Q22-a,2023C-55C3,FL-d24a9aca59,15,text-layer,numbers not found in the page text: 3000
+2023C-55C3-Q22-b,2023C-55C3,FL-d24a9aca59,15,text-layer,numbers not found in the page text: 3000
+2023C-55C3-Q24B,2023C-55C3,FL-d24a9aca59,15,text-layer,numbers not found in the page text: -1
+2023C-55C3-Q28A-ii-i,2023C-55C3,FL-d24a9aca59,19,text-layer,numbers not found in the page text: 0.0001
+2023C-55C3-Q28A-ii-ii,2023C-55C3,FL-d24a9aca59,19,text-layer,numbers not found in the page text: 0.0001
+2023C-55C3-Q28B-ii,2023C-55C3,FL-d24a9aca59,19,text-layer,numbers not found in the page text: 0.3 1.8
+2023C-55C3-Q31A-ii,2023C-55C3,FL-d24a9aca59,21,text-layer,numbers not found in the page text: 0.2 0.3
+2023C-55C3-Q31B-ii,2023C-55C3,FL-d24a9aca59,21,text-layer,numbers not found in the page text: 0.6 0.7
+2023C-55C3-Q32A-ii,2023C-55C3,FL-d24a9aca59,21,text-layer,numbers not found in the page text: 1.5
+2023C-55C3-Q32B-ii,2023C-55C3,FL-d24a9aca59,23,text-layer,numbers not found in the page text: 4 8
+2023-55B-Q01,2023-55B,FL-d471237356,5,text-layer,numbers not found in the page text: 2e+08 4e+10 5e+07 8e-12
+2023-55B-Q09,2023-55B,FL-d471237356,9,text-layer,numbers not found in the page text: 2.4e-08 3e+08 3e+10
+2023-55B-Q11,2023-55B,FL-d471237356,9,text-layer,numbers not found in the page text: 2.19e-19 3e+08 3e-19 4.42e-19 4e-19 6.63e-34 6.6e-07
+2023-55B-Q12,2023-55B,FL-d471237356,9,text-layer,numbers not found in the page text: -0.54 -0.97
+2023-55B-Q21,2023-55B,FL-d471237356,13,text-layer,numbers not found in the page text: 3e+08
+2023-55B-Q31A-i-d2,2023-55B,FL-d471237356,19,text-layer,numbers not found in the page text: 2
+2023-55B-Q31A-ii,2023-55B,FL-d471237356,19,text-layer,numbers not found in the page text: 40000 6e-09
+2023-55B-Q31B-ii,2023-55B,FL-d471237356,19,text-layer,numbers not found in the page text: 8.854e-12
+2023-55B-Q32A-ii-d1,2023-55B,FL-d471237356,21,text-layer,numbers not found in the page text: 1e-07
+2023-55B-Q32A-ii-d2,2023-55B,FL-d471237356,21,text-layer,numbers not found in the page text: 1e-07
+2023-55B-Q32B-ii,2023-55B,FL-d471237356,21,text-layer,numbers not found in the page text: 1e-07
+2023-55B-Q33A-ii,2023-55B,FL-d471237356,23,text-layer,numbers not found in the page text: -15
+2023-55B-Q34-i,2023-55B,FL-d471237356,25,text-layer,numbers not found in the page text: -8 0.00081
+2023-55B-Q34-ii,2023-55B,FL-d471237356,25,text-layer,numbers not found in the page text: -8 0.00081
+2023-55B-Q34A-iii,2023-55B,FL-d471237356,25,text-layer,numbers not found in the page text: -8 0.00081 9e+09
+2023-55B-Q34B-iii,2023-55B,FL-d471237356,25,text-layer,numbers not found in the page text: -8 0.00081 9e+09
+2023C-55B-Q02,2023C-55B,FL-bd77cccc22,5,text-layer,numbers not found in the page text: -1.6e-09 -3.2e-10 1.6e-19 3.2e-10
+2023C-55B-Q11,2023C-55B,FL-bd77cccc22,9,text-layer,numbers not found in the page text: -3.4 -6.8
+2023C-55B-Q19,2023C-55B,FL-bd77cccc22,13,text-layer,numbers not found in the page text: 1e-05 1e-07 4
+2023C-55B-Q29-a,2023C-55B,FL-bd77cccc22,17,text-layer,numbers not found in the page text: 1.6e-19 3e+08
+2023C-55B-Q29-b,2023C-55B,FL-bd77cccc22,17,text-layer,numbers not found in the page text: 1.6e-19 3e+08
+2023C-55B-Q31A-iii,2023C-55B,FL-bd77cccc22,19,text-layer,numbers not found in the page text: -16 -2.5 2.5 9e+09
+2023C-55B-Q32A-ii-d1,2023C-55B,FL-bd77cccc22,21,text-layer,numbers not found in the page text: 0.0006 1.6e-19 3e+06 9.1e-31
+2023C-55B-Q32A-ii-d2,2023C-55B,FL-bd77cccc22,21,text-layer,numbers not found in the page text: 0.0006 1.6e-19 3e+06 9.1e-31
+2023C-55B-Q32B-ii,2023C-55B,FL-bd77cccc22,23,text-layer,numbers not found in the page text: 1e-07 4
+2023C-55B-Q34-i,2023C-55B,FL-bd77cccc22,25,text-layer,numbers not found in the page text: 1.85e-13 1240
+2023C-55B-Q34-ii,2023C-55B,FL-bd77cccc22,25,text-layer,numbers not found in the page text: 1.85e-13 1240
+2023C-55B-Q34A-iii,2023C-55B,FL-bd77cccc22,25,text-layer,numbers not found in the page text: 1.85e-13 1240
+2023C-55B-Q34B-iii,2023C-55B,FL-bd77cccc22,25,text-layer,numbers not found in the page text: 1.85e-13 1240
+2023-5521-Q34B,2023-5521,FL-45c31cf452,21,scheme,"lines add up to 2, printed 4"
+2023-5521-Q35B,2023-5521,FL-45c31cf452,23,scheme,"lines add up to 2, printed 4"
+2023C-55B-Q21A,2023C-55B,FL-bd77cccc22,15,scheme,"lines add up to 0, printed 2"
+2023-5511-Q26-b,2023-5511,FL-5f6fcc41c3,15,lint-scheme-result,a NUM row with scoring lines but no FORMULAE result row: add one if the scheme prints a final value (card C11)
+2023-5521-Q34B,2023-5521,FL-45c31cf452,21,lint-scheme-sum,"lines add up to 2, printed 4"
+2023-5521-Q35B,2023-5521,FL-45c31cf452,23,lint-scheme-sum,"lines add up to 2, printed 4"

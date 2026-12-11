@@ -1,0 +1,25 @@
+instance_id,field,part_value,check_value,detail,resolved
+2023-5543-Q04,options,A) (1/(4*pi*eps0*m))*(q/v) | B) (1/(4*pi*eps0*m))*(q/v)^2 | C) (m/(4*pi*eps0))*(q/v) | D) (m/(4*pi*eps0))*(q/v)^2,A) (1/(4*pi*epsilon_0*m))*(q/v) | B) (1/(4*pi*epsilon_0*m))*(q/v)^2 | C) (m/(4*pi*epsilon_0))*(q/v) | D) (m/(4*pi*epsilon_0))*(q/v)^2,"options differ at A, B, C, D",vault right
+2023-5542-Q06,options,A) Zero | B) q*lambda/(2*pi*eps0*r) | C) q*lambda/(4*pi*eps0*r) | D) q*lambda/(eps0*r),A) Zero | B) q*lambda/(2*pi*epsilon_0*r) | C) q*lambda/(4*pi*epsilon_0*r) | D) q*lambda/(epsilon_0*r),"options differ at B, C, D",vault right
+2023-5542-Q30-b,marks_part,,3,marks differ,vault right
+2023-5511-Q04,options,"A) curve falling with A, concave upward (hyperbola-like) | B) straight line falling to the A axis | C) horizontal line (v_d constant) | D) straight line rising from near the origin","A) graph: v_d decreasing curve, steep then flattening (concave up) | B) graph: v_d decreasing straight line reaching the A axis | C) graph: v_d constant (horizontal line) | D) graph: v_d increasing straight line from origin","options differ at A, B, C, D",vault right
+2023-5511-Q13,options,"A) full sine wave, positive and negative half cycles | B) only positive half cycles, one after another with no gap | C) positive half cycles separated by zero intervals | D) constant (horizontal line)","A) graph: full sine wave, positive and negative halves | B) graph: positive half-cycles only, contiguous humps (full-wave rectified) | C) graph: positive humps separated by zero gaps (half-wave rectified) | D) graph: constant positive horizontal line","options differ at A, B, C, D",vault right
+2023-5511-Q26-a,numbers,,12,only in the checker's reading: ['12']; only in the vault: -,vault right
+2023-5511-Q33A-i-2,numbers,2,,only in the checker's reading: -; only in the vault: ['2'],vault right
+2023-5551-Q11,options,"A) graph: p rises linearly with lambda, line not through the origin | B) graph: p rises ever more steeply with lambda (concave up) | C) graph: p falls linearly with lambda | D) graph: p falls with lambda, a curve flattening towards the lambda axis","A) p vs lambda: straight line rising (starts above axis, positive slope) | B) p vs lambda: curve rising, concave up | C) p vs lambda: straight line falling | D) p vs lambda: curve falling, concave up (hyperbola-like)","options differ at A, B, C, D",vault right
+2023-5513-Q10,numbers,3.3 3.3e+19,3.3e+19,only in the checker's reading: -; only in the vault: ['3.3'],vault right
+2023C-55C1-Q15,options,"A) C in series in the top wire before the diode; load on the right arm | B) C across the source, before the diode; load on the right arm | C) C across the load, after the diode | D) C in series with the load on the right arm, after the diode",A) C in series in the top wire between source and diode; load resistor in the right branch | B) C connected across the source (between top and bottom wires) before the diode; load resistor in the right branch | C) C connected in parallel with the load resistor after the diode | D) C in series with the load resistor in the right branch after the diode,"options differ at A, B, C, D",vault right
+2023C-55C1-Q29A-ii-ii,numbers,0.0001 1.5 6000,0.0001 6000,only in the checker's reading: -; only in the vault: ['1.5'],vault right
+2023C-55B-Q05,options,"A) mu0*I_1*I_2/(4*pi*d), attractive | B) mu0*I_1*I_2/(4*pi*d), repulsive | C) mu0*I_1*I_2/(2*pi*d), attractive | D) mu0*I_1*I_2/(2*pi*d), repulsive","A) mu_0 I_1 I_2/(4 pi d), attractive | B) mu_0 I_1 I_2/(4 pi d), repulsive | C) mu_0 I_1 I_2/(2 pi d), attractive | D) mu_0 I_1 I_2/(2 pi d), repulsive","options differ at A, B, C, D",vault right
+2023C-55B-Q31A-iii,numbers,-16 -2.5 0 1 2.5 24 36 4 40 9e+09,-16 -2.5 0 24 36 40,only in the checker's reading: -; only in the vault: ['2.5'],vault right
+2023C-55C3-Q17,q_marks_printed,1,,marks differ,vault right
+2023C-55C3-Q28A-ii-ii,numbers,0.0001 1.5 6000,0.0001 6000,only in the checker's reading: -; only in the vault: ['1.5'],vault right
+2023-5533-Q03,options,"A) mu0 I/(2r), attractive | B) mu0 I^2/(2 pi r), repulsive | C) mu0 I^2/(2 pi r), attractive | D) mu0 I/(2 pi r), repulsive","A) mu_0 I/(2r), attractive | B) mu_0 I^2/(2 pi r), repulsive | C) mu_0 I^2/(2 pi r), attractive | D) mu_0 I/(2 pi r), repulsive","options differ at A, B, C, D",vault right
+2023C-55C2-Q05,q_marks_printed,1,,marks differ,vault right
+2023C-55C2-Q08,q_marks_printed,1,,marks differ,vault right
+2023C-55C2-Q08,numbers,16 17 7.75 7.97 8,16 17 7.75 7.97,only in the checker's reading: -; only in the vault: ['8'],vault right
+2023C-55C2-Q29A-ii-ii,numbers,0.0001 1.5 6000,0.0001 6000,only in the checker's reading: -; only in the vault: ['1.5'],vault right
+2023C-55B-Q21A,step_marks,0,2,scoring-line marks differ,vault right
+2023-5543-Q23-a,numbers,0,0 180,results the checker read that are in no scoring line: ['180'],vault right
+2023C-55C1-Q34A-c,step_marks,0.5 | 0.5 | 0.5 | 0 | 0.5,0.5 | 0.5 | 0.5 | 0.5 | 0.5,scoring-line marks differ,vault right
+2023C-55C2-Q31A-b,step_marks,0.5 | 0 | 0.5 | 0.5 | 0.5,0.5 | 0.5 | 0.5 | 0.5 | 0.5,scoring-line marks differ,vault right

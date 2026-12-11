@@ -1,0 +1,106 @@
+# Gate log - batch B13
+Every line below was written by phy_gate.py from the data, never typed.
+
+## 2026-12-11T07:30:40Z | checkpoint | kit 2026-12-11 (Q-250: workbook text cells starting with = kept as text); S7 derive and workbooks
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0730-33897r.json
+
+## 2026-12-11T07:30:46Z | checkpoint | Y2025 S7 derive and workbook
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0730-33897r.json
+
+## 2026-12-11T07:30:47Z | checkpoint | Y2024 S7 derive and workbook
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0730-33897r.json
+
+## 2026-12-11T07:30:49Z | checkpoint | Y2023 S7 derive and workbook
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0730-33897r.json
+
+## 2026-12-11T07:30:51Z | checkpoint | Y2022 S7 derive and workbook
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0730-33897r.json
+
+## 2026-12-11T07:40:19Z | TR-2026C-5571 | OTHER | GATE PASS
+- part files: STEP-AWARDS 138
+- merged 138 row(s) into l1/STEP-AWARDS.csv · now 7110
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0740-34035r.json
+
+## 2026-12-11T07:42:54Z | TR-2026C-5572 | OTHER | GATE PASS
+- part files: STEP-AWARDS 52
+- merged 52 row(s) into l1/STEP-AWARDS.csv · now 7162
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0742-34087r.json
+
+## 2026-12-11T07:47:47Z | TR-2026C-5573 | OTHER | GATE PASS
+- part files: STEP-AWARDS 36
+- merged 36 row(s) into l1/STEP-AWARDS.csv · now 7198
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0747-34123r.json
+
+## 2026-12-11T07:50:08Z | FIX-11 | OTHER | GATE PASS
+- part files: ERRATA 39
+- merged 39 row(s) into l1/ERRATA.csv · now 1743
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0750-34162r.json
+
+## 2026-12-11T07:55:44Z | TR-2026C-55B7 | OTHER | GATE PASS
+- part files: STEP-AWARDS 141
+- merged 141 row(s) into l1/STEP-AWARDS.csv · now 7339
+- validate after merge: 16/16 checks pass
+- PROGRESS: line updated (2025-2022 still to do)
+- pack: PHY-VAULT-B13-20261211-0755-34303r.json
+
+## 2026-12-11T07:55:52Z | checkpoint | Y2026 S5 compartment lines (TRANSFERRED/INFERRED) done
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0755-34303r.json
+
+## 2026-12-11T07:57:50Z | TR-2025C-55S2 | OTHER | GATE PASS
+- part files: STEP-AWARDS 32
+- merged 32 row(s) into l1/STEP-AWARDS.csv · now 7371
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0757-34335r.json
+
+## 2026-12-11T07:59:56Z | TR-2025C-55S3 | OTHER | GATE PASS
+- part files: STEP-AWARDS 36
+- merged 36 row(s) into l1/STEP-AWARDS.csv · now 7407
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0759-34371r.json
+
+## 2026-12-11T08:00:01Z | checkpoint | Y2025 S5 no-scheme lines done (TR-2025C-55S2, -55S3)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0800-34371r.json
+
+## 2026-12-11T09:02:44Z | FIX-12 | OTHER | GATE PASS
+- part files: ERRATA 1
+- merged 1 row(s) into l1/ERRATA.csv · now 1744
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-0902-34372r.json
+
+## 2026-12-11T09:07:03Z | checkpoint | YC-2025: blind re-reading and adjudication done except 14 scheme parts whose files (FL-3a62c78c8a, FL-19c4c948a9) are not in any repository; 55BS second round question rows clean
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261211-0907-34372r.json
+
+## 2026-12-11T09:11:32Z | checkpoint | YC-2025 step 6: FIX-13 vault right (Q-073, Q-085, Q-088); 2025 single-reading items closed; scheme items re-addressed; Q-254 two missing schemes; addendum B13-2..4. YC line stays open until the two schemes are uploaded
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261211-0911-34372r.json
+
+## 2026-12-11T10:06:23Z | checkpoint | Y2023 year check done: 272 question rows and 88 scheme parts re-read blind, 24 mismatches all vault right on crops; Q-210 settled by FIX-14 (vault right); addendum B13-5
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-1006-34372r.json
