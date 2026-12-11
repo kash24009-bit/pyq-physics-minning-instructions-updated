@@ -50,8 +50,17 @@ def main():
     for f in fo:
         fos.setdefault(f['instance_id'], []).append(f)
 
+    nparts = {}
+    for r in inst:
+        if r['paper_id'] == a.pid:
+            k = (r['q_no'], r['side'])
+            nparts[k] = nparts.get(k, 0) + 1
+
     def marks_of(r):
-        return num(r['marks_part']) if num(r['marks_part']) is not None else num(r['q_marks_printed'])
+        # B13: a part with no printed marks has no known share (Q-252)
+        if num(r['marks_part']) is not None:
+            return num(r['marks_part'])
+        return num(r['q_marks_printed']) if nparts.get((r['q_no'], r['side']), 1) == 1 else None
 
     need = [r for r in inst if r['paper_id'] == a.pid and r['rel'] == 'origin'
             and r['instance_id'] not in lines and r.get('vi_alt') != 'y']
@@ -64,7 +73,8 @@ def main():
         m = marks_of(r)
         code = cls.get(iid, '')
         g = reg.get(code, {})
-        out.append(f'## {iid}  · q_no {r["q_no"]} part {r["part"] or "-"} · section {r["section"]} · {r["q_type"]} · marks {m:g}' if m is not None else f'## {iid} · marks UNK')
+        ms = f'marks {m:g}' if m is not None else f'marks of this part not printed (question {r["q_marks_printed"]}): split it'
+        out.append(f'## {iid}  · q_no {r["q_no"]} part {r["part"] or "-"} · section {r["section"]} · {r["q_type"]} · {ms}')
         out.append(f'- code {code or "NONE"}: {g.get("name","")} | skeleton: {g.get("skeleton","")}')
         for f in ('command_verb', 'choice_pair_id', 'case_id', 'givens', 'unknown', 'options', 'stem'):
             if r.get(f):
@@ -85,7 +95,7 @@ def main():
             if not cr:
                 continue
             tot = sum(num(s['marks']) or 0 for s in lines[c])
-            score = (tot == m, cr['q_type'] == r['q_type'],
+            score = (m is not None and tot == m, cr['q_type'] == r['q_type'],
                      cr['paper_id'].startswith(series) and cr['q_no'] == r['q_no'], cr['year'])
             cands.append((score, c, tot))
         cands.sort(reverse=True)
