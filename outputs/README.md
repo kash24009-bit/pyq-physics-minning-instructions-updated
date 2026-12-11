@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:55:53Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:57:50Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-0755-34303r.json](vault/PHY-VAULT-B13-20261211-0755-34303r.json) · 34303 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-0757-34335r.json](vault/PHY-VAULT-B13-20261211-0757-34335r.json) · 34335 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
@@ -93,7 +93,7 @@ Optional (yours)
 | 2025-55B | 55/B | MAIN | 73 | 73 | 0 | 0 | 91 | 137 |
 | 2025C-55BS | 55/B/S | COMPT | 71 | 71 | 0 | 0 | 73 | 140 |
 | 2025C-55S1 | 55/S/1 | COMPT | 73 | 73 | 0 | 13 | 84 | 141 |
-| 2025C-55S2 | 55/S/2 | COMPT | 73 | 17 | 56 | 13 | 66 | 0 |
+| 2025C-55S2 | 55/S/2 | COMPT | 73 | 17 | 56 | 13 | 66 | 32 |
 | 2025C-55S3 | 55/S/3 | COMPT | 71 | 15 | 56 | 12 | 65 | 0 |
 | 2026-5511 | 55/1/1 | MAIN | 64 | 64 | 0 | 14 | 51 | 145 |
 | 2026-5512 | 55/1/2 | MAIN | 64 | 16 | 48 | 15 | 42 | 29 |
