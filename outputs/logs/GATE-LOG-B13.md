@@ -146,3 +146,7 @@ Every line below was written by phy_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: PHY-VAULT-B13-20261211-1122-34462r.json
+
+## 2026-12-11T11:23:13Z | checkpoint | B13 queue: FIX-17 and S6-FIX17 items closed (Q-227..Q-249); Q-256 added; addendum B13-6, B13-7
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261211-1123-34462r.json
