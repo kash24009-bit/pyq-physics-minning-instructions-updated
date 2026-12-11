@@ -1,9 +1,9 @@
 # YEAR REPORT 2024 (computed)
-pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
+pyqkit 2026-12-11 · 2026-12-11T13:05:27Z
 
 - files: 32 · papers with rows: 21 · rows: 1505 · classified: 1505
 - scoring lines: PRINTED 1549
-- archetypes first seen this year: 200 · repeats of older questions: 0
+- archetypes first seen this year: 199 · repeats of older questions: 0
 
 ## Files
 | file_id | kind | exam | paper_code | status | name |
@@ -14,28 +14,28 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | FL-6c28a1cbf7 | MS | MAIN | 55/4/1 | DONE | 55-4 -1,2,3 English Version.pdf |
 | FL-3557248b25 | MS | MAIN | 55/5/1 | DONE | 55-5-1,2,3 English Version Updated.pdf |
 | FL-79dbfdc2ca | MS | MAIN | 55/B | DONE | 55-B English Version.pdf |
-| FL-5dca0b4482 | QP | MAIN | 55/1/1 | IN-PROGRESS | 55_1_1_Physics.pdf |
-| FL-d88a90d5cb | QP | MAIN | 55/1/2 | IN-PROGRESS | 55_1_2_Physics.pdf |
-| FL-da588f0a8e | QP | MAIN | 55/1/3 | IN-PROGRESS | 55_1_3_Physics.pdf |
-| FL-ede5ac4403 | QP | MAIN | 55/2/1 | IN-PROGRESS | 55_2_1_Physics.pdf |
-| FL-6683842a4e | QP | MAIN | 55/2/2 | IN-PROGRESS | 55_2_2_Physics.pdf |
-| FL-91d599a2ac | QP | MAIN | 55/2/3 | IN-PROGRESS | 55_2_3_Physics.pdf |
-| FL-4b190b2b9d | QP | MAIN | 55/3/1 | IN-PROGRESS | 55_3_1_Physics.pdf |
-| FL-5cb65db99a | QP | MAIN | 55/3/2 | IN-PROGRESS | 55_3_2_Physics.pdf |
-| FL-eaaf0369bd | QP | MAIN | 55/3/3 | IN-PROGRESS | 55_3_3_Physics.pdf |
-| FL-def025d4e6 | QP | MAIN | 55/4/1 | IN-PROGRESS | 55_4_1_Physics.pdf |
-| FL-3363e0a044 | QP | MAIN | 55/4/2 | IN-PROGRESS | 55_4_2_Physics.pdf |
-| FL-e98964162d | QP | MAIN | 55/4/3 | IN-PROGRESS | 55_4_3_Physics.pdf |
-| FL-c4b92578cf | QP | MAIN | 55/5/1 | IN-PROGRESS | 55_5_1_Physics.pdf |
-| FL-3c0ebabedb | QP | MAIN | 55/5/2 | IN-PROGRESS | 55_5_2_Physics.pdf |
-| FL-20527c4695 | QP | MAIN | 55/5/3 | IN-PROGRESS | 55_5_3_Physics.pdf |
-| FL-729e0480ef | QP | MAIN | 55/B | IN-PROGRESS | 55_B_Physics for VI candidates.pdf |
+| FL-5dca0b4482 | QP | MAIN | 55/1/1 | DONE | 55_1_1_Physics.pdf |
+| FL-d88a90d5cb | QP | MAIN | 55/1/2 | DONE | 55_1_2_Physics.pdf |
+| FL-da588f0a8e | QP | MAIN | 55/1/3 | DONE | 55_1_3_Physics.pdf |
+| FL-ede5ac4403 | QP | MAIN | 55/2/1 | DONE | 55_2_1_Physics.pdf |
+| FL-6683842a4e | QP | MAIN | 55/2/2 | DONE | 55_2_2_Physics.pdf |
+| FL-91d599a2ac | QP | MAIN | 55/2/3 | DONE | 55_2_3_Physics.pdf |
+| FL-4b190b2b9d | QP | MAIN | 55/3/1 | DONE | 55_3_1_Physics.pdf |
+| FL-5cb65db99a | QP | MAIN | 55/3/2 | DONE | 55_3_2_Physics.pdf |
+| FL-eaaf0369bd | QP | MAIN | 55/3/3 | DONE | 55_3_3_Physics.pdf |
+| FL-def025d4e6 | QP | MAIN | 55/4/1 | DONE | 55_4_1_Physics.pdf |
+| FL-3363e0a044 | QP | MAIN | 55/4/2 | DONE | 55_4_2_Physics.pdf |
+| FL-e98964162d | QP | MAIN | 55/4/3 | DONE | 55_4_3_Physics.pdf |
+| FL-c4b92578cf | QP | MAIN | 55/5/1 | DONE | 55_5_1_Physics.pdf |
+| FL-3c0ebabedb | QP | MAIN | 55/5/2 | DONE | 55_5_2_Physics.pdf |
+| FL-20527c4695 | QP | MAIN | 55/5/3 | DONE | 55_5_3_Physics.pdf |
+| FL-729e0480ef | QP | MAIN | 55/B | DONE | 55_B_Physics for VI candidates.pdf |
 | FL-83870e6cce | SQP-MS | SQP |  | DONE | Physics-MS (1).pdf |
-| FL-2a095ebb9d | SQP | SQP |  | IN-PROGRESS | Physics-SQP (1).pdf |
-| FL-9ba5fc8f01 | QP | COMPT | 55/B/S | IN-PROGRESS | 55(B)-S Physics.pdf |
-| FL-c502afa1f4 | QP | COMPT | 55/S/1 | IN-PROGRESS | 55-S-1 Physics.pdf |
-| FL-cfc0440c1d | QP | COMPT | 55/S/2 | IN-PROGRESS | 55-S-2 PHYSICS.pdf |
-| FL-f108191f3b | QP | COMPT | 55/S/3 | IN-PROGRESS | 55-S-3 PHYSICS.pdf |
+| FL-2a095ebb9d | SQP | SQP |  | DONE | Physics-SQP (1).pdf |
+| FL-9ba5fc8f01 | QP | COMPT | 55/B/S | DONE | 55(B)-S Physics.pdf |
+| FL-c502afa1f4 | QP | COMPT | 55/S/1 | DONE | 55-S-1 Physics.pdf |
+| FL-cfc0440c1d | QP | COMPT | 55/S/2 | DONE | 55-S-2 PHYSICS.pdf |
+| FL-f108191f3b | QP | COMPT | 55/S/3 | DONE | 55-S-3 PHYSICS.pdf |
 | FL-84f07ece5d | MS | COMPT | 55/B/S | DONE | 55(B)_S (1).pdf |
 | FL-2b1627a071 | MS | COMPT | 55/B/S | DONE | 55(B)_S.pdf |
 | FL-772d5d829b | MS | COMPT | 55/S/1 | DONE | 55-S-1 hindi_merged.pdf |
@@ -384,7 +384,6 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-04-013 | Explain current and voltage sensitivity of a galvanometer | CON | 04 |
 | PH-04-035 | State Ampere's circuital law and explain its terms | DEF | 04 |
 | PH-03-036 | Find how drift speed changes with voltage or length (MCQ) | MCQ | 03 |
-| PH-07-013 | Use the peak emf relation of an ac generator (MCQ) | MCQ | 07 |
 | PH-01-069 | Add the dipole moments of two dipoles (MCQ) | MCQ | 01 |
 | PH-05-027 | Match a magnetic class to its susceptibility or permeability (MCQ) | MCQ | 05 |
 | PH-01-048 | Find the net force on a charge from several forces (MCQ) | MCQ | 01 |

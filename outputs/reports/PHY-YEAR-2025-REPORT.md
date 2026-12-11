@@ -1,33 +1,33 @@
 # YEAR REPORT 2025 (computed)
-pyqkit 2026-12-11 · 2026-12-11T08:00:08Z
+pyqkit 2026-12-11 · 2026-12-11T13:05:27Z
 
 - files: 34 · papers with rows: 24 · rows: 1723 · classified: 1712
-- scoring lines: PRINTED 1642, INFERRED 24, TRANSFERRED 44
+- scoring lines: PRINTED 1794, INFERRED 24, TRANSFERRED 44
 - archetypes first seen this year: 144 · repeats of older questions: 0
 
 ## Files
 | file_id | kind | exam | paper_code | status | name |
 |---|---|---|---|---|---|
-| FL-1234670d72 | SQP | SQP |  | IN-PROGRESS | Physics-SQP (1).pdf |
-| FL-a630eb95dd | QP | MAIN | 55/B | IN-PROGRESS | 55 (B)_Physics for Visually Challenged Candidates.pdf |
-| FL-b0ba0c3f0b | QP | MAIN | 55/1/1 | IN-PROGRESS | 55-1-1_Physics.pdf |
-| FL-50e7bacf34 | QP | MAIN | 55/1/2 | IN-PROGRESS | 55-1-2_Physics.pdf |
-| FL-73db1980e8 | QP | MAIN | 55/1/3 | IN-PROGRESS | 55-1-3_Physics.pdf |
-| FL-a3c91303a5 | QP | MAIN | 55/2/1 | IN-PROGRESS | 55-2-1_Physics.pdf |
-| FL-27bf089f8e | QP | MAIN | 55/2/2 | IN-PROGRESS | 55-2-2_Physics.pdf |
-| FL-54604a4a8e | QP | MAIN | 55/2/3 | IN-PROGRESS | 55-2-3_Physics.pdf |
-| FL-928351c9f6 | QP | MAIN | 55/4/1 | IN-PROGRESS | 55-4-1_Physics.pdf |
-| FL-38c2735284 | QP | MAIN | 55/4/2 | IN-PROGRESS | 55-4-2_Physics.pdf |
-| FL-4aa90012a7 | QP | MAIN | 55/4/3 | IN-PROGRESS | 55-4-3_Physics.pdf |
-| FL-f43ac0981f | QP | MAIN | 55/5/1 | IN-PROGRESS | 55-5-1_Physics.pdf |
-| FL-f6a4eeb30a | QP | MAIN | 55/5/2 | IN-PROGRESS | 55-5-2_Physics.pdf |
-| FL-33c84298c6 | QP | MAIN | 55/5/3 | IN-PROGRESS | 55-5-3_Physics.pdf |
-| FL-db4d9413e8 | QP | MAIN | 55/6/1 | IN-PROGRESS | 55-6-1_Physics.pdf |
-| FL-194b5d2f00 | QP | MAIN | 55/6/2 | IN-PROGRESS | 55-6-2_Physics.pdf |
-| FL-748f76971c | QP | MAIN | 55/6/3 | IN-PROGRESS | 55-6-3_Physics.pdf |
-| FL-3fc3220bc7 | QP | MAIN | 55/7/1 | IN-PROGRESS | 55-7-1_Physics.pdf |
-| FL-ed41594a6e | QP | MAIN | 55/7/2 | IN-PROGRESS | 55-7-2_Physics.pdf |
-| FL-e2d457cf9e | QP | MAIN | 55/7/3 | IN-PROGRESS | 55-7-3_Physics.pdf |
+| FL-1234670d72 | SQP | SQP |  | DONE | Physics-SQP (1).pdf |
+| FL-a630eb95dd | QP | MAIN | 55/B | DONE | 55 (B)_Physics for Visually Challenged Candidates.pdf |
+| FL-b0ba0c3f0b | QP | MAIN | 55/1/1 | DONE | 55-1-1_Physics.pdf |
+| FL-50e7bacf34 | QP | MAIN | 55/1/2 | DONE | 55-1-2_Physics.pdf |
+| FL-73db1980e8 | QP | MAIN | 55/1/3 | DONE | 55-1-3_Physics.pdf |
+| FL-a3c91303a5 | QP | MAIN | 55/2/1 | DONE | 55-2-1_Physics.pdf |
+| FL-27bf089f8e | QP | MAIN | 55/2/2 | DONE | 55-2-2_Physics.pdf |
+| FL-54604a4a8e | QP | MAIN | 55/2/3 | DONE | 55-2-3_Physics.pdf |
+| FL-928351c9f6 | QP | MAIN | 55/4/1 | DONE | 55-4-1_Physics.pdf |
+| FL-38c2735284 | QP | MAIN | 55/4/2 | DONE | 55-4-2_Physics.pdf |
+| FL-4aa90012a7 | QP | MAIN | 55/4/3 | DONE | 55-4-3_Physics.pdf |
+| FL-f43ac0981f | QP | MAIN | 55/5/1 | DONE | 55-5-1_Physics.pdf |
+| FL-f6a4eeb30a | QP | MAIN | 55/5/2 | DONE | 55-5-2_Physics.pdf |
+| FL-33c84298c6 | QP | MAIN | 55/5/3 | DONE | 55-5-3_Physics.pdf |
+| FL-db4d9413e8 | QP | MAIN | 55/6/1 | DONE | 55-6-1_Physics.pdf |
+| FL-194b5d2f00 | QP | MAIN | 55/6/2 | DONE | 55-6-2_Physics.pdf |
+| FL-748f76971c | QP | MAIN | 55/6/3 | DONE | 55-6-3_Physics.pdf |
+| FL-3fc3220bc7 | QP | MAIN | 55/7/1 | DONE | 55-7-1_Physics.pdf |
+| FL-ed41594a6e | QP | MAIN | 55/7/2 | DONE | 55-7-2_Physics.pdf |
+| FL-e2d457cf9e | QP | MAIN | 55/7/3 | DONE | 55-7-3_Physics.pdf |
 | FL-17a9d66bda | MS | MAIN | 55/1/1 | DONE | XII_042_Physics_MS_55_1_1,2,3.pdf |
 | FL-bd7bc04950 | MS | MAIN | 55/2/1 | DONE | XII_042_Physics_MS_55_2_1,2,3.pdf |
 | FL-5dd0b3b635 | MS | MAIN | 55/4/1 | DONE | XII_042_Physics_MS_55_4_1,2,3-compressed.pdf |
@@ -35,11 +35,11 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:08Z
 | FL-2c61a5c858 | MS | MAIN | 55/6/1 | DONE | XII_042_Physics_MS_55_6_1,2,3_.pdf |
 | FL-f96f273a7b | MS | MAIN | 55/7/1 | DONE | XII_042_Physics_MS_55_7_1,2,3.pdf |
 | FL-62265140b3 | MS | MAIN | 55/B | DONE | XII_042_Physics_MS_55_blind.pdf |
-| FL-f99731bb34 | QP | COMPT | 55/B/S | IN-PROGRESS | 55(B)-S_Physics Blind.pdf |
-| FL-d8a450c993 | QP | COMPT | 55/S/1 | IN-PROGRESS | 55-S-1-Physics.pdf |
-| FL-5f009256ef | QP | COMPT | 55/S/2 | IN-PROGRESS | 55-S-2_Physics.pdf |
-| FL-8df1c7375a | QP | COMPT | 55/S/3 | IN-PROGRESS | 55-S-3-physics.pdf |
-| FL-cab79baad0 | SQP-MS | SQP |  | NEW | Physics-MS (SQP 2024-25 chat upload).pdf |
+| FL-f99731bb34 | QP | COMPT | 55/B/S | DONE | 55(B)-S_Physics Blind.pdf |
+| FL-d8a450c993 | QP | COMPT | 55/S/1 | DONE | 55-S-1-Physics.pdf |
+| FL-5f009256ef | QP | COMPT | 55/S/2 | DONE | 55-S-2_Physics.pdf |
+| FL-8df1c7375a | QP | COMPT | 55/S/3 | DONE | 55-S-3-physics.pdf |
+| FL-cab79baad0 | SQP-MS | SQP |  | DONE | Physics-MS (SQP 2024-25 chat upload).pdf |
 | FL-3a62c78c8a | MS | COMPT | 55/B/S | DONE | XII_042_MS55-B-S_.pdf |
 | FL-19c4c948a9 | MS | COMPT | 55/S/1 | DONE | XII_042_MS55-S-1_.pdf |
 
@@ -411,7 +411,6 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:08Z
 | PH-07-016 | Distinguish the peak and rms values of an alternating current | CMP | 07 |
 | PH-04-090 | Find the net force on a loop near a long straight wire | NUM | 04 |
 | PH-03-081 | Use the temperature coefficient to find resistance or temperature (MCQ) | MCQ | 03 |
-| PH-02-062 | Find the field and potential inside a charged conductor (MCQ) | MCQ | 02 |
 | PH-03-005 | Explain how resistivity changes with temperature | CON | 03 |
 | PH-05-003 | Identify a magnet's stable and unstable positions in a uniform field | CON | 05 |
 | PH-06-032 | Find the induced charge or flux change in a coil (MCQ) | MCQ | 06 |
@@ -501,6 +500,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:08Z
 | PH-11-024 | Find the force a light beam exerts on a reflecting surface | NUM | 11 |
 | PH-09-037 | Derive the lateral shift of a ray through a glass slab | DRV | 09 |
 | PH-12-022 | Describe the scattering experiment with its graph and conclusion | EXP | 12 |
+| PH-12-078 | Explain why particles through one voltage share a closest approach | CON | 12 |
 | PH-12-063 | Identify the ionisation energy of hydrogen (MCQ) | MCQ | 12 |
 
 ## Repeats
@@ -591,4 +591,9 @@ _none yet_
 - Q22-d2-i: E = 9e7 N/C with the printed 1/(4*pi*eps0) = 9e9 (8.99e7 N/C with eps0 = 8.854e-12). Q01 likewise 45 microJ with 9e9 (44.9 microJ with eps0).
 - Q26-d2: same D-T reaction and masses as 2025-5561-Q28-a, but this paper gives 1 u = 930 MeV/c^2 (the source line uses 931): Q = 0.018883 x 930 = 17.56 MeV.
 - Q27: the paper prints no symbols; the lines use the row's givens (E_1, r_1), (E_2, r_2). No diagram is demanded, so the candidate without a diagram line (2026-5511-Q31B-a) was followed.
+
+## SQP2425-042 S5 (B13)
+- SQP2425-042 S5 (2024-25 sample-paper scheme, FL-cab79baad0 pp1-18, opened by full path; one set, no examiner-instructions page; p5 is a 213 ppi scan, read at 210 dpi): 152 STEP-AWARDS lines over 72 rows, every question adding up except SQP2425-042-Q21 (1 of 2: the (I) graph answer is printed with no mark) and the VI side of Q31(II) (SQP2425-042-Q31B-VI-a prints only "question is same", 0 marks; -VI-b 2 marks); no lines for SQP2425-042-Q20-VI-i and -VI-ii (no VI answer printed). MS result rows EQ-SQP2425-042-073 to -089. Calibration 12/12.
+- Slips kept with (sic): SQP2425-042-Q17 uses lambda = hc/K (photon) for the electron and prints 1.6e15 for 1.6e-19 in the denominator (de Broglie answer 1.23e-9 m, not 12.4e-7 m); SQP2425-042-Q18A takes D/d = 100 not given in the paper and its "LCM" point 6e-5 m is not dark for 6000 angstrom (no common dark point exists); SQP2425-042-Q20-ii says Z has B.E./A "more then Y and X" (it has the least, 5.0 MeV); SQP2425-042-Q26 unit m/s^2 for m/s; SQP2425-042-Q33B-b sign of 1/u_0; SQP2425-042-Q25-VI-i layers of electrons/holes for immobile ions; SQP2425-042-Q24-VI R_1/f_1 for R_2/f_2.
+- SQP2425-042-Q31A-a: the scheme's Ans.31 (I)(a) states Kirchhoff's two laws (1 + 1), while the paper asks two limitations of Ohm's law with I-V plots; the lines are kept as printed with (sic). SQP2425-042-Q28B-a prints only "Definition of electric flux and its SI unit 1M", no definition. SQP2425-042-Q32A-d3 (source of energy) is printed with no mark.
 

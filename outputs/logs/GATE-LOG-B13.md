@@ -253,3 +253,7 @@ Every line below was written by phy_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: PHY-VAULT-B13-20261211-1305-34836r.json
+
+## 2026-12-11T13:07:05Z | checkpoint | Final audit B13: 2026 and 2027 blind tier settled (FIX-19, FIX-20), derive, workbooks, year-closes, audit report
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261211-1307-34836r.json

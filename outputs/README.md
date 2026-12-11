@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:05:17Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:07:06Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1305-34836r.json](vault/PHY-VAULT-B13-20261211-1305-34836r.json) · 34836 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1307-34836r.json](vault/PHY-VAULT-B13-20261211-1307-34836r.json) · 34836 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027
@@ -135,6 +135,7 @@ Optional (yours)
 | T2-2022C-55B6 | 55/B/6 | COMPT | 32 | 32 | 0 | 0 | 30 | 65 |
 
 ## Reports
+- [PHY-AUDIT-2026-12-11.md](reports/PHY-AUDIT-2026-12-11.md)
 - [PHY-CLAUDE-CODE-TRIAL.md](reports/PHY-CLAUDE-CODE-TRIAL.md)
 - [PHY-OPTIONAL-LIST.md](reports/PHY-OPTIONAL-LIST.md)
 - [PHY-USAGE-B11.md](reports/PHY-USAGE-B11.md)

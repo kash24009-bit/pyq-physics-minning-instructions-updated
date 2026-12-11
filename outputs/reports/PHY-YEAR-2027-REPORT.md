@@ -1,5 +1,5 @@
 # YEAR REPORT 2027 (computed)
-pyqkit 2026-12-11 · 2026-12-11T08:00:08Z
+pyqkit 2026-12-11 · 2026-12-11T13:05:28Z
 
 - files: 4 · papers with rows: 1 · rows: 71 · classified: 70
 - scoring lines: PRINTED 115
@@ -11,7 +11,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:08Z
 | FL-e3930283e9 | SYLLABUS | UNK |  | DONE | Physics_SecP2_2026-27.pdf |
 | FL-9e32271cf5 | SYLLABUS | UNK |  | DONE | Physics_SecP2_2026-27.pdf |
 | FL-7aec844a3c | SQP-MS | SQP |  | DONE | Physics-MS.pdf |
-| FL-ab406f5a98 | SQP | SQP |  | IN-PROGRESS | Physics-SQP.pdf |
+| FL-ab406f5a98 | SQP | SQP |  | DONE | Physics-SQP.pdf |
 
 ## Chapter marks per paper
 | paper_id | chapter | mark_group | marks |

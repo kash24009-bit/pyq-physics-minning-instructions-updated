@@ -1,5 +1,5 @@
 # YEAR REPORT 2022 (computed)
-pyqkit 2026-12-11 · 2026-12-11T08:00:06Z
+pyqkit 2026-12-11 · 2026-12-11T13:05:26Z
 
 - files: 34 · papers with rows: 22 · rows: 757 · classified: 757
 - scoring lines: PRINTED 867
@@ -16,32 +16,32 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:06Z
 | FL-fd73829f43 | MS | T2 | 55/B/5 | DONE | XII_042_MS__55_B_5.pdf |
 | FL-93e7d77cea | SQP-MS | SQP |  | DONE | Physics-MS 20022.pdf |
 | FL-a20b92c2ac | SQP-MS | SQP |  | DONE | Physics-MS_Term2.pdf |
-| FL-167eab3851 | SQP | SQP |  | IN-PROGRESS | Physics-SQP 2022.pdf |
-| FL-cfdace8e23 | SQP | SQP |  | IN-PROGRESS | Physics-SQP_Term2.pdf |
-| FL-16c1b3b701 | QP | COMPT | 55/6/1 | IN-PROGRESS | 55-6-1 PHYSICS.pdf |
-| FL-7e3b33ab90 | QP | COMPT | 55/6/2 | IN-PROGRESS | 55-6-2 PHYSICS.pdf |
-| FL-501395c1b7 | QP | COMPT | 55/6/3 | IN-PROGRESS | 55-6-3 PHYSICS.pdf |
-| FL-3cb1857d9b | QP | COMPT | 55/B/6 | IN-PROGRESS | 55-B-6 Physics Blind.pdf |
+| FL-167eab3851 | SQP | SQP |  | DONE | Physics-SQP 2022.pdf |
+| FL-cfdace8e23 | SQP | SQP |  | DONE | Physics-SQP_Term2.pdf |
+| FL-16c1b3b701 | QP | COMPT | 55/6/1 | DONE | 55-6-1 PHYSICS.pdf |
+| FL-7e3b33ab90 | QP | COMPT | 55/6/2 | DONE | 55-6-2 PHYSICS.pdf |
+| FL-501395c1b7 | QP | COMPT | 55/6/3 | DONE | 55-6-3 PHYSICS.pdf |
+| FL-3cb1857d9b | QP | COMPT | 55/B/6 | DONE | 55-B-6 Physics Blind.pdf |
 | FL-c339e5b196 | MS | COMPT | 55/6/1 | DONE | 55-6-1.pdf |
 | FL-bfb06fe91d | MS | COMPT | 55/6/2 | DONE | 55-6-2.pdf |
 | FL-541a1ec852 | MS | COMPT | 55/6/3 | DONE | 55-6-3.pdf |
 | FL-f73b13a308 | MS | COMPT | 55/B/6 | DONE | 55-B-6.pdf |
-| FL-29dac55462 | QP | T2 | 55/1/1 | IN-PROGRESS | 55-1-1 Physics.pdf |
-| FL-fae56981f3 | QP | T2 | 55/1/2 | IN-PROGRESS | 55-1-2 Physics.pdf |
-| FL-9b64a6a942 | QP | T2 | 55/1/3 | IN-PROGRESS | 55-1-3 Physics.pdf |
-| FL-93d41847ca | QP | T2 | 55/2/1 | IN-PROGRESS | 55-2-1 Physics.pdf |
-| FL-9e22a681fa | QP | T2 | 55/2/2 | IN-PROGRESS | 55-2-2 Physics.pdf |
-| FL-7a258fe7ad | QP | T2 | 55/2/3 | IN-PROGRESS | 55-2-3 Physics.pdf |
-| FL-9890ecf78d | QP | T2 | 55/3/1 | IN-PROGRESS | 55-3-1 Physics.pdf |
-| FL-da7ba9333b | QP | T2 | 55/3/2 | IN-PROGRESS | 55-3-2 Physics.pdf |
-| FL-7c8c7b6852 | QP | T2 | 55/3/3 | IN-PROGRESS | 55-3-3 Physics.pdf |
-| FL-adbc0bd765 | QP | T2 | 55/4/1 | IN-PROGRESS | 55-4-1 Physics.pdf |
-| FL-caedfc3a3c | QP | T2 | 55/4/2 | IN-PROGRESS | 55-4-2 Physics.pdf |
-| FL-6a3f374c95 | QP | T2 | 55/4/3 | IN-PROGRESS | 55-4-3 Physics.pdf |
-| FL-470c79c9d2 | QP | T2 | 55/5/1 | IN-PROGRESS | 55-5-1 Physics.pdf |
-| FL-370a0f6e2c | QP | T2 | 55/5/2 | IN-PROGRESS | 55-5-2 Physics.pdf |
-| FL-22b44aad37 | QP | T2 | 55/5/3 | IN-PROGRESS | 55-5-3 Physics.pdf |
-| FL-72aca43868 | QP | T2 | 55/B/5 | IN-PROGRESS | 55-B-5 Physics for VI candidates.pdf |
+| FL-29dac55462 | QP | T2 | 55/1/1 | DONE | 55-1-1 Physics.pdf |
+| FL-fae56981f3 | QP | T2 | 55/1/2 | DONE | 55-1-2 Physics.pdf |
+| FL-9b64a6a942 | QP | T2 | 55/1/3 | DONE | 55-1-3 Physics.pdf |
+| FL-93d41847ca | QP | T2 | 55/2/1 | DONE | 55-2-1 Physics.pdf |
+| FL-9e22a681fa | QP | T2 | 55/2/2 | DONE | 55-2-2 Physics.pdf |
+| FL-7a258fe7ad | QP | T2 | 55/2/3 | DONE | 55-2-3 Physics.pdf |
+| FL-9890ecf78d | QP | T2 | 55/3/1 | DONE | 55-3-1 Physics.pdf |
+| FL-da7ba9333b | QP | T2 | 55/3/2 | DONE | 55-3-2 Physics.pdf |
+| FL-7c8c7b6852 | QP | T2 | 55/3/3 | DONE | 55-3-3 Physics.pdf |
+| FL-adbc0bd765 | QP | T2 | 55/4/1 | DONE | 55-4-1 Physics.pdf |
+| FL-caedfc3a3c | QP | T2 | 55/4/2 | DONE | 55-4-2 Physics.pdf |
+| FL-6a3f374c95 | QP | T2 | 55/4/3 | DONE | 55-4-3 Physics.pdf |
+| FL-470c79c9d2 | QP | T2 | 55/5/1 | DONE | 55-5-1 Physics.pdf |
+| FL-370a0f6e2c | QP | T2 | 55/5/2 | DONE | 55-5-2 Physics.pdf |
+| FL-22b44aad37 | QP | T2 | 55/5/3 | DONE | 55-5-3 Physics.pdf |
+| FL-72aca43868 | QP | T2 | 55/B/5 | DONE | 55-B-5 Physics for VI candidates.pdf |
 
 ## Chapter marks per paper
 | paper_id | chapter | mark_group | marks |
@@ -270,7 +270,6 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:06Z
 | PH-10-023 | Find the maximum to minimum intensity ratio of interfering waves | NUM | 10 |
 | PH-14-024 | Name the dopant or extrinsic type of a doped semiconductor | DEF | 14 |
 | PH-09-055 | Find the circle through which light from under a liquid escapes | NUM | 09 |
-| PH-12-016 | Compare distances of closest approach of two particles | NUM | 12 |
 | PH-09-110 | Draw a reflecting telescope diagram and explain its working | DGM | 09 |
 | PH-11-038 | Explain what matter waves are and de Broglie's relation | DEF | 11 |
 | PH-08-004 | Draw an EM wave showing E, B and direction of travel | DGM | 08 |
@@ -320,6 +319,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:06Z
 | PH-12-020 | Draw the scattering graph and state two conclusions | GRF | 12 |
 | PH-10-044 | Find where fringes of two wavelengths coincide in single-slit diffraction | NUM | 10 |
 | PH-14-052 | Explain forward and reverse biasing of a diode with circuits | CON | 14 |
+| PH-12-016 | Compare distances of closest approach of two particles | NUM | 12 |
 | PH-09-029 | Explain why frequency stays fixed but wavelength changes on refraction | CON | 09 |
 | PH-14-069 | State the uses and advantages of an LED | CON | 14 |
 | PH-14-073 | Explain how a solar cell generates an emf | DEV | 14 |

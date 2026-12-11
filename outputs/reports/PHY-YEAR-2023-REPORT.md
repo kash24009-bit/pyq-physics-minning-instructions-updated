@@ -1,43 +1,43 @@
 # YEAR REPORT 2023 (computed)
-pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
+pyqkit 2026-12-11 · 2026-12-11T13:05:26Z
 
 - files: 30 · papers with rows: 20 · rows: 1501 · classified: 1501
 - scoring lines: PRINTED 1577
-- archetypes first seen this year: 307 · repeats of older questions: 0
+- archetypes first seen this year: 308 · repeats of older questions: 0
 
 ## Files
 | file_id | kind | exam | paper_code | status | name |
 |---|---|---|---|---|---|
-| FL-5f6fcc41c3 | QP | MAIN | 55/1/1 | IN-PROGRESS | 55_1_1_Physics.pdf |
-| FL-5faa7a8c1c | QP | MAIN | 55/1/2 | IN-PROGRESS | 55_1_2_Physics.pdf |
-| FL-6d4acf63e0 | QP | MAIN | 55/1/3 | IN-PROGRESS | 55_1_3_Physics.pdf |
-| FL-45c31cf452 | QP | MAIN | 55/2/1 | IN-PROGRESS | 55_2_1_Physics.pdf |
-| FL-abfb2bc37f | QP | MAIN | 55/2/2 | IN-PROGRESS | 55_2_2_Physics.pdf |
-| FL-11b6f1cd98 | QP | MAIN | 55/2/3 | IN-PROGRESS | 55_2_3_Physics.pdf |
+| FL-5f6fcc41c3 | QP | MAIN | 55/1/1 | DONE | 55_1_1_Physics.pdf |
+| FL-5faa7a8c1c | QP | MAIN | 55/1/2 | DONE | 55_1_2_Physics.pdf |
+| FL-6d4acf63e0 | QP | MAIN | 55/1/3 | DONE | 55_1_3_Physics.pdf |
+| FL-45c31cf452 | QP | MAIN | 55/2/1 | DONE | 55_2_1_Physics.pdf |
+| FL-abfb2bc37f | QP | MAIN | 55/2/2 | DONE | 55_2_2_Physics.pdf |
+| FL-11b6f1cd98 | QP | MAIN | 55/2/3 | DONE | 55_2_3_Physics.pdf |
 | FL-a518ecd1bf | MS | MAIN | 55/2/1 | DONE | Marking Scheme 55-2-1,2,3 merged.pdf |
 | FL-a04a77e4ce | MS | MAIN | 55/3/1 | DONE | Marking Scheme 55-3-1,2,3.pdf |
 | FL-f8d961d2e5 | MS | MAIN | 55/5/1 | DONE | Marking Scheme 55-5-1,2,3 merged.pdf |
 | FL-79749be69f | MS | MAIN | 55/B | DONE | Marking Scheme 55-B Final.pdf |
 | FL-4197231a87 | MS | MAIN | 55/1/1 | DONE | Marking scheme 55-1-1,2,3 meged.pdf |
 | FL-ad3bfc71ba | MS | MAIN | 55/4/1 | DONE | Marking scheme 55-4-1,2,3 merged.pdf |
-| FL-4773e3db84 | QP | MAIN | 55/3/1 | IN-PROGRESS | 55_3_1_Physics.pdf |
-| FL-b8f6f57292 | QP | MAIN | 55/3/2 | IN-PROGRESS | 55_3_2_Physics.pdf |
-| FL-e59bee9d66 | QP | MAIN | 55/3/3 | IN-PROGRESS | 55_3_3_Physics.pdf |
-| FL-c0acc95ec1 | QP | MAIN | 55/4/1 | IN-PROGRESS | 55_4_1_Physics.pdf |
-| FL-54b35cb4e6 | QP | MAIN | 55/4/2 | IN-PROGRESS | 55_4_2_Physics.pdf |
-| FL-10fc9daae1 | QP | MAIN | 55/4/3 | IN-PROGRESS | 55_4_3_Physics.pdf |
-| FL-6c720a3bfa | QP | MAIN | 55/5/1 | IN-PROGRESS | 55_5_1_Physics.pdf |
-| FL-3bf749788a | QP | MAIN | 55/5/2 | IN-PROGRESS | 55_5_2_Physics.pdf |
-| FL-310aa33af2 | QP | MAIN | 55/5/3 | IN-PROGRESS | 55_5_3_Physics.pdf |
-| FL-d471237356 | QP | MAIN | 55/B | IN-PROGRESS | 55_B_5_ Physics for VI candidates.pdf |
+| FL-4773e3db84 | QP | MAIN | 55/3/1 | DONE | 55_3_1_Physics.pdf |
+| FL-b8f6f57292 | QP | MAIN | 55/3/2 | DONE | 55_3_2_Physics.pdf |
+| FL-e59bee9d66 | QP | MAIN | 55/3/3 | DONE | 55_3_3_Physics.pdf |
+| FL-c0acc95ec1 | QP | MAIN | 55/4/1 | DONE | 55_4_1_Physics.pdf |
+| FL-54b35cb4e6 | QP | MAIN | 55/4/2 | DONE | 55_4_2_Physics.pdf |
+| FL-10fc9daae1 | QP | MAIN | 55/4/3 | DONE | 55_4_3_Physics.pdf |
+| FL-6c720a3bfa | QP | MAIN | 55/5/1 | DONE | 55_5_1_Physics.pdf |
+| FL-3bf749788a | QP | MAIN | 55/5/2 | DONE | 55_5_2_Physics.pdf |
+| FL-310aa33af2 | QP | MAIN | 55/5/3 | DONE | 55_5_3_Physics.pdf |
+| FL-d471237356 | QP | MAIN | 55/B | DONE | 55_B_5_ Physics for VI candidates.pdf |
 | FL-d22a8ea785 | MS | COMPT | 55/B | DONE | 042, Blind.pdf |
 | FL-f39cd01075 | MS | COMPT | 55/C/1 | DONE | 042, Set-1.pdf |
 | FL-45675566ec | MS | COMPT | 55/C/2 | DONE | 042, Set-2.pdf |
 | FL-02d6851e1f | MS | COMPT | 55/C/3 | DONE | 042, Set-3.pdf |
-| FL-aac4a8b6b1 | QP | COMPT | 55/C/1 | IN-PROGRESS | 55_C_1 Physics.pdf |
-| FL-e99c7ed0df | QP | COMPT | 55/C/2 | IN-PROGRESS | 55_C_2 Physics.pdf |
-| FL-d24a9aca59 | QP | COMPT | 55/C/3 | IN-PROGRESS | 55_C_3 Physics.pdf |
-| FL-bd77cccc22 | QP | COMPT | 55/B | IN-PROGRESS | 55_C_B Physics.pdf |
+| FL-aac4a8b6b1 | QP | COMPT | 55/C/1 | DONE | 55_C_1 Physics.pdf |
+| FL-e99c7ed0df | QP | COMPT | 55/C/2 | DONE | 55_C_2 Physics.pdf |
+| FL-d24a9aca59 | QP | COMPT | 55/C/3 | DONE | 55_C_3 Physics.pdf |
+| FL-bd77cccc22 | QP | COMPT | 55/B | DONE | 55_C_B Physics.pdf |
 
 ## Chapter marks per paper
 | paper_id | chapter | mark_group | marks |
@@ -47,8 +47,8 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | 2023-5511 | 03 | G1 | 7 |
 | 2023-5511 | 04 | G2 | 7 |
 | 2023-5511 | 05 | G2 | 2 |
-| 2023-5511 | 06 | G2 | 5 |
-| 2023-5511 | 07 | G2 | 3 |
+| 2023-5511 | 06 | G2 | 4 |
+| 2023-5511 | 07 | G2 | 4 |
 | 2023-5511 | 08 | G3 | 3 |
 | 2023-5511 | 09 | G3 | 5 |
 | 2023-5511 | 10 | G3 | 10 |
@@ -61,8 +61,8 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | 2023-5512 | 03 | G1 | 7 |
 | 2023-5512 | 04 | G2 | 7 |
 | 2023-5512 | 05 | G2 | 2 |
-| 2023-5512 | 06 | G2 | 2 |
-| 2023-5512 | 07 | G2 | 6 |
+| 2023-5512 | 06 | G2 | 1 |
+| 2023-5512 | 07 | G2 | 7 |
 | 2023-5512 | 08 | G3 | 3 |
 | 2023-5512 | 09 | G3 | 7 |
 | 2023-5512 | 10 | G3 | 8 |
@@ -75,8 +75,8 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | 2023-5513 | 03 | G1 | 7 |
 | 2023-5513 | 04 | G2 | 7 |
 | 2023-5513 | 05 | G2 | 2 |
-| 2023-5513 | 06 | G2 | 2 |
-| 2023-5513 | 07 | G2 | 6 |
+| 2023-5513 | 06 | G2 | 1 |
+| 2023-5513 | 07 | G2 | 7 |
 | 2023-5513 | 08 | G3 | 3 |
 | 2023-5513 | 09 | G3 | 7 |
 | 2023-5513 | 10 | G3 | 8 |
@@ -162,8 +162,8 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | 2023-5533 | 12 | G4 | 1 |
 | 2023-5533 | 13 | G4 | 6 |
 | 2023-5533 | 14 | G5 | 6 |
-| 2023-5541 | 01 | G1 | 4 |
-| 2023-5541 | 02 | G1 | 5 |
+| 2023-5541 | 01 | G1 | 3 |
+| 2023-5541 | 02 | G1 | 6 |
 | 2023-5541 | 03 | G1 | 8 |
 | 2023-5541 | 04 | G2 | 5 |
 | 2023-5541 | 05 | G2 | 3 |
@@ -261,9 +261,9 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | 2023C-55B | 01 | G1 | 11 |
 | 2023C-55B | 02 | G1 | 1 |
 | 2023C-55B | 03 | G1 | 6 |
-| 2023C-55B | 04 | G2 | 9 |
+| 2023C-55B | 04 | G2 | 7 |
 | 2023C-55B | 05 | G2 | 1 |
-| 2023C-55B | 06 | G2 | 6 |
+| 2023C-55B | 06 | G2 | 8 |
 | 2023C-55B | 08 | G3 | 3 |
 | 2023C-55B | 09 | G3 | 7 |
 | 2023C-55B | 10 | G3 | 8 |
@@ -383,6 +383,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-04-008 | Derive the force between parallel currents and define the ampere | DRV | 04 |
 | PH-07-039 | Explain why element voltages can exceed the source voltage in series | CON | 07 |
 | PH-01-076 | Calculate the torque on a dipole in a uniform field | NUM | 01 |
+| PH-07-013 | Use the peak emf relation of an ac generator (MCQ) | MCQ | 07 |
 | PH-07-034 | Predict how reactance and current change with frequency (MCQ) | MCQ | 07 |
 | PH-01-061 | Find a charge's force or motion in a uniform field (MCQ) | MCQ | 01 |
 | PH-02-001 | Find the potential at a point due to several charges | NUM | 02 |
@@ -478,6 +479,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-02-075 | Find the capacitance with dielectric slabs stacked between the plates | NUM | 02 |
 | PH-03-084 | Distinguish the emf of a cell from its terminal voltage | CMP | 03 |
 | PH-03-089 | Plot terminal voltage and current of a cell against load resistance | GRF | 03 |
+| PH-02-062 | Find the field and potential inside a charged conductor (MCQ) | MCQ | 02 |
 | PH-04-054 | State when the magnetic force on a charge is zero or greatest | CON | 04 |
 | PH-02-084 | Find the stored energy after a charged capacitor shares its charge | NUM | 02 |
 | PH-03-065 | Calculate power or heat from current, voltage and resistance (MCQ) | MCQ | 03 |
@@ -518,6 +520,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-03-029 | Derive the drift velocity of electrons in terms of relaxation time | DRV | 03 |
 | PH-03-028 | Explain why electrons reach a steady drift speed in a field | CON | 03 |
 | PH-07-027 | Derive the quarter-cycle lag of current in a pure inductor | DRV | 07 |
+| PH-07-014 | Find the peak emf or current of a rotating coil | NUM | 07 |
 | PH-12-064 | Find the photon energy or wavelength of a transition (MCQ) | MCQ | 12 |
 | PH-08-040 | Describe a named EM band with its production and uses | DEF | 08 |
 | PH-09-010 | Derive the prism formula for minimum deviation | DRV | 09 |
@@ -538,7 +541,6 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-06-033 | Find the force or power to move a rod in a field | NUM | 06 |
 | PH-04-113 | Find the magnetic moment of an orbiting electron (MCQ) | MCQ | 04 |
 | PH-13-008 | Compare the densities of nuclei of different mass numbers (MCQ) | MCQ | 13 |
-| PH-06-042 | Find the peak emf of a coil rotating in a field (MCQ) | MCQ | 06 |
 | PH-06-029 | Identify what the induced emf does not depend on (MCQ) | MCQ | 06 |
 | PH-05-022 | Judge claims on field lines inside a magnetic material (A-R) | AR | 05 |
 | PH-01-041 | State Coulomb's law and write it in vector form | DEF | 01 |
@@ -555,7 +557,6 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-01-089 | Plot a circling charge's kinetic energy against a wire's charge density | GRF | 01 |
 | PH-02-053 | Decide whether two charges' potential can be zero on their line | CON | 02 |
 | PH-02-056 | Explain what a negative potential energy of a system means | CON | 02 |
-| PH-07-014 | Find the peak emf or current of a rotating coil | NUM | 07 |
 | PH-01-065 | Recall basic properties of the electric field (MCQ) | MCQ | 01 |
 | PH-03-037 | Identify the expression for current density in terms of drift (MCQ) | MCQ | 03 |
 | PH-03-083 | Judge whether a cell's internal resistance stays constant (A-R) | AR | 03 |
@@ -566,7 +567,6 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-05-004 | Distinguish dia-, para- and ferromagnetic substances | CMP | 05 |
 | PH-01-062 | Find the motion of an electron crossing the field between plates | NUM | 01 |
 | PH-01-063 | Explain the path of a charge crossing a uniform field | CON | 01 |
-| PH-01-096 | Recognise that a conducting shell shields a charge inside it (MCQ) | MCQ | 01 |
 | PH-04-067 | Decide that a magnetic field leaves a charge's speed unchanged (MCQ) | MCQ | 04 |
 | PH-07-023 | Identify an alternating current from current-time graphs (MCQ) | MCQ | 07 |
 | PH-07-041 | Find the phase angle of a series RL or RC circuit (MCQ) | MCQ | 07 |
@@ -622,6 +622,7 @@ pyqkit 2026-12-11 · 2026-12-11T08:00:07Z
 | PH-08-034 | Show that electric and magnetic energy densities of a wave are equal | NUM | 08 |
 | PH-09-092 | Derive the emergence or total reflection condition at a prism face | DRV | 09 |
 | PH-08-019 | Identify the charge motion that produces EM waves (MCQ) | MCQ | 08 |
+| PH-12-077 | Find a work function from a hydrogen transition photon | NUM | 12 |
 | PH-11-019 | Explain all photoelectric observations using Einstein's equation | CON | 11 |
 | PH-09-108 | Compare the roles of a microscope and a telescope | CON | 09 |
 
