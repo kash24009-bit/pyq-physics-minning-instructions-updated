@@ -1,0 +1,54 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+2026-5511-Q08,1,1,,A) d/2 | B) 2d | C) d/4 | D) 4d,,no numbers in the text (velocity v halved)
+2026-5511-Q11,1,1,V/2,A) (P_1 + P_2) | B) (P_1 + P_2)/2 | C) P_1 P_2/(2(P_1 + P_2)) | D) P_1 P_2/(4(P_1 + P_2)),,printed as V/2 volt (400 dpi crop)
+2026-5511-Q18A,2,2,400 nm | 600 nm | 1 mm | 1.5 m,,,"(a) of the OR pair; 2 printed at the end of (a), none beside (b)"
+2026-5511-Q24,3,3,3e7 m/s | 2 cm | 3 cm,,,"figure: electron enters from the left moving right (arrow right); dashed path bends down toward the lower plate and ends at P_2' with arrow pointing down-right; V marked at the middle of the top plate; labels P_1 P_1' P_2 P_2', V, -e, m; no numerical values in figure; exponent 10^7 confirmed at 400 dpi"
+2026-5511-Q28-b,,3,n | 3/4 n | 2/3 n | sin theta >= 2/3,,2/3 n | 3/4 n | n,"3 printed once for Q28 on the (a) line, none beside (b); figure: C (2/3 n) top, B (3/4 n) middle, A (n) bottom; laser ray drawn from bottom left travelling up-right (arrowhead up-right) in A to the A-B interface; theta between ray and dashed vertical normal in A; sign printed as >= (400 dpi crop)"
+2026-5511-Q29A-III,,4,4.0e-3 m^2 | 50 | 0.25 T | 5 A,A) 1.0 N m | B) 2.0 N m | C) 0.50 N m | D) 0.25 N m,,"(III) first alternative (OR follows); 4 printed beside the Q29 passage (p19), no mark beside the sub-part; passage has no numbers; 10^-3 confirmed at 400 dpi"
+2026-5511-Q29-IV,,4,20 ohm | 5 mA | 0 - 10 A,A) 0.05 ohm should be connected in series with it. | B) 0.05 ohm should be connected in parallel with it. | C) 0.01 ohm should be connected in parallel with it. | D) 0.01 ohm should be connected in series with it.,,"4 printed beside the Q29 passage (p19), no mark beside the sub-part"
+2026-5511-Q33B-a,,5,,,,"OR side (a): draw labelled diagram of step-up transformer, principle, ratio of secondary to primary voltage; no numbers; 5 printed once for Q33 beside the first (a) on p29, no mark on p31"
+2026-5512-Q01,1,1,4x N/C | x = 1 m | x = 3 m,A) -16 V | B) 16 V | C) -8 V | D) 8 V,,printed vec(E) = 4 x i^ N/C (400 dpi crop)
+2026-5512-Q05,1,1,40 cm | 20 cm,A) zero | B) 20/3 cm | C) -20/3 cm | D) 40/3 cm,,
+2026-5512-Q07,1,1,,A) X-rays | B) Ultraviolet rays | C) Infrared rays | D) Ultrasonic rays,,no numbers in the text
+2026-5512-Q22,3,3,3e7 m/s | 2 cm | 3 cm,,,"figure: electron enters from the left moving right (arrow right); dashed path bends down toward the lower plate and ends at P_2' with arrow pointing down-right; V marked at the middle of the top plate; labels P_1 P_1' P_2 P_2', V, -e, m; no numerical values in figure; exponent 10^7 confirmed at 400 dpi"
+2026-5512-Q27-a,,3,3e8 m^-3 | 6e10 m^-3,,,"lead-in numbers; 3 printed once beside the lead-in, none beside (a) (400 dpi crop)"
+2026-5512-Q27-b,,3,3e8 m^-3 | 6e10 m^-3,,,"lead-in numbers; 3 printed once beside the lead-in, none beside (b)"
+2026-5512-Q27-c,,3,3e8 m^-3 | 6e10 m^-3,,,"lead-in numbers; 3 printed once beside the lead-in, none beside (c)"
+2026-5512-Q28,3,3,,,,"no numbers in the text (compound microscope ray diagram, final image at least distance of distinct vision)"
+2026-5512-Q30A-III,,4,4.0e-3 m^2 | 50 | 0.25 T | 5 A,A) 1.0 N m | B) 2.0 N m | C) 0.50 N m | D) 0.25 N m,,"(III) first alternative (OR follows on p25); 4 printed beside the Q30 passage (p23), no mark beside the sub-part; passage has no numbers; 10^-3 confirmed at 400 dpi"
+2026-5513-Q06,1,1,1.5 A | 1 m | 1.7e-7 m^2 | rho_Cu = 1.7e-8 ohm m,A) 0.15 V/m | B) 0.30 V/m | C) 1.5 V/m | D) 3.0 V/m,,constant printed as [rho_Cu = 1.7 x 10^-8 ohm m) with mismatched brackets (sic); exponents confirmed at 400 dpi
+2026-5513-Q08,1,1,,A) -1/2 | B) 1/2 | C) 2 | D) -2,,no numbers in the text (n^th orbit)
+2026-5513-Q09,1,1,,A) Infrared rays | B) Ultraviolet rays | C) X-rays | D) Microwaves,,no numbers in the text
+2026-5513-Q10,1,1,,"A) 2*pi*I, along +X-axis | B) 2*pi*I along -X-axis | C) pi*I along +X-axis | D) pi*I along -X-axis",R | 2R,"figure: current I arrow above the loop points right (clockwise as drawn); wire AB horizontal, 2R below the centre, no current arrow drawn on AB; axes X right, Y up, Z toward lower-left (out of the page) (400 dpi crop)"
+2026-5513-Q20,2,2,0.011 nm | e = 1.6e-19 C | m_e = 9e-31 kg | h = 6.6e-34 J.s,,,exponents confirmed at 400 dpi
+2026-5513-Q23,3,3,3e7 m/s | 2 cm | 3 cm,,,"figure: electron enters from the left moving right (arrow right); dashed path bends down toward the lower plate and ends at P_2' with arrow pointing down-right; V marked at the middle of the top plate; labels P_1 P_1' P_2 P_2', V, -e, m; no numerical values in figure; exponent 10^7 confirmed at 400 dpi"
+2026-5513-Q27-a,,3,,,,draw V-I characteristics of silicon diode; no numbers; 3 printed once for Q27 on the (a) line (question total)
+2026-5513-Q28-a,,3,,,,no numbers; 3 printed once for Q28 on the (a) line (question total)
+2026-5513-Q29A-III,,4,4.0e-3 m^2 | 50 | 0.25 T | 5 A,A) 1.0 N m | B) 2.0 N m | C) 0.50 N m | D) 0.25 N m,,"(III) first alternative (OR follows); 4 printed beside the Q29 passage (same page), no mark beside the sub-part; passage has no numbers; 10^-3 confirmed at 400 dpi"
+2026-5521-Q05,1,1,1 A | 50 cm | 0 | 0,A) z-axis | B) -z-axis | C) x-axis | D) -x-axis,,"wire along y-axis, current along -y; point (50 cm, 0, 0)"
+2026-5521-Q07,1,1,27 ohm | 0 - 10 mA | 3 ohm,A) 10 mA | B) 100 mA | C) 1 mA | D) 3 mA,,
+2026-5521-Q09,1,1,1/omega,A) 1/2 | B) 2 | C) sqrt(3) | D) 1/sqrt(3),45 deg | 30 deg,"graph of X_C vs 1/omega; lines C_1 and C_2 from the origin; 45 deg arc from the 1/omega axis to C_1, 30 deg arc from the axis to C_2 (400 dpi crop)"
+2026-5521-Q16,1,1,,"A) Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A). | B) Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A). | C) Assertion (A) is true, but Reason (R) is false. | D) Assertion (A) is false and Reason (R) is also false.",,options printed once in the Note before Q13 on p9; A: heaters P_1 and P_2 (> P_1) in series across dc source V; R: power proportional to resistance; no numbers
+2026-5521-Q20,2,2,220 V | 2.9 A | 2.5 A | 27 deg C | 1.7e-4 deg C^-1,,,exponent -4 confirmed at 400 dpi
+2026-5521-Q24-ii,,3,,,,(ii) physiotherapy; no numbers; 3 printed once beside the lead-in
+2026-5521-Q25A-i,,3,,,,"(i) define mutual inductance and SI unit; no numbers; 3 printed once for Q25 on the (i) line (question total), OR alternative follows (ii)"
+2026-5521-Q27-b,,3,3 ohm,,5 V | 3 ohm | 2 ohm | 3 V | 4 ohm,
+2026-5521-Q29-ii,1,,5e22 m^-3 | n_i = 1.5e16 m^-3,A) 5e22 m^-3 | B) 1.5e6 m^-3 | C) 9e8 m^-3 | D) 4.5e9 m^-3,,1 printed beside the sub-part; no total printed for the case (passage carries no mark); passage has no numbers; exponents confirmed at 400 dpi
+2026-5521-Q30A-iv,1,,15 cms,A) 45 cm | B) 50 cm | C) 55 cm | D) 65 cm,,unit printed cms (sic); 1 printed beside the sub-part; no total printed for the case; passage has no numbers
+2026-5521-Q32A-b-i,,5,,,,"(b)(i) charge on each capacitor (C_1, C_2, K); no numbers; 5 printed once for Q32 beside (a)"
+2026-5522-Q06,1,1,,A) The speed of the falling magnet increases as it approaches the loop and starts decreasing as it crosses the loop. | B) Acceleration of magnet increases as it approaches the loop and starts decreasing as it crosses the loop. | C) Speed of magnet remains uniform as it moves through the loop. | D) Acceleration of the magnet remains uniform as it moves through the loop.,,"figure: bar magnet vertical, S at top, N at bottom; arrow points down (magnet falling) along dashed axis through the loop; horizontal loop with a cut, ends labelled X and Y; no numerical values (400 dpi crop)"
+2026-5522-Q07,1,1,4e-6 T | 0.7e3 x | 1.4e11 t | 2e-7 T | 0.6e3 x | 1.5e11 t | 3e-5 T | 0.5e3 x | 1.5e11 t | 5e-4 T | 0.2e4 x | 4.8e11 t,A) I | B) II | C) III | D) IV,,four printed waves I to IV in order; exponents confirmed at 400 dpi
+2026-5522-Q12,1,1,1/omega,A) 1/2 | B) 2 | C) sqrt(3) | D) 1/sqrt(3),45 deg | 30 deg,"graph of X_C vs 1/omega; lines C_1 and C_2 from the origin; 45 deg arc from the 1/omega axis to C_1, 30 deg arc from the axis to C_2 (400 dpi crop)"
+2026-5522-Q18,2,2,20% | 27 deg C | 2.0e-4 deg C^-1,,,exponent -4 confirmed at 400 dpi
+2026-5522-Q19,2,2,60 deg | sqrt(2),,,
+2026-5522-Q23,3,3,-13.6 eV | m_e = 9e-31 kg | h = 6.6e-34 J.s,,,exponents confirmed at 400 dpi
+2026-5522-Q25-ii,,3,,,,(ii) why vec(E) perpendicular to equipotential surface; no numbers; 3 printed once for Q25 on the (i) line
+2026-5522-Q28-b,,3,3 ohm,,5 V | 3 ohm | 2 ohm | 3 V | 4 ohm,"3 printed once for Q28 on the (a) line; 3 V cell in branch AF: longer plate toward A (top); 5 V cell in BC: longer plate toward C; 3 ohm in BE, 2 ohm in CD, 4 ohm in FE; no current arrows drawn (400 dpi crop)"
+2026-5522-Q30-ii,1,,5e22 m^-3 | n_i = 1.5e16 m^-3,A) 5e22 m^-3 | B) 1.5e6 m^-3 | C) 9e8 m^-3 | D) 4.5e9 m^-3,,1 printed beside the sub-part; no total printed for the case (passage carries no mark); passage has no numbers; exponents confirmed at 400 dpi
+2026-5523-Q01,1,1,1/omega,A) 1/2 | B) 2 | C) sqrt(3) | D) 1/sqrt(3),45 deg | 30 deg,"graph of X_C vs 1/omega; lines C_1 and C_2 from the origin; 45 deg arc from the 1/omega axis to C_1, 30 deg arc from the axis to C_2 (400 dpi crop)"
+2026-5523-Q09,1,1,-3.4 eV,A) 1.05e-34 J s | B) 6.63e-34 J s | C) 3.31e-34 J s | D) 2.1e-34 J s,,exponents confirmed at 400 dpi
+2026-5523-Q11,1,1,100 nm,A) 2.21e-35 kg | B) 6.63e-33 kg | C) 1.11e-35 kg | D) 3.31e-33 kg,,exponents confirmed at 400 dpi
+2026-5523-Q20-a-d1,,2,,,,"read as the first demand of (a): why manganin is used in wire-wound standard resistors (no numbers); the second demand of (a) carries 25% | 27.5 deg C | 0.004 deg C^-1; 2 printed once for Q20 at the end of (a), (b) follows with no mark"
+2026-5523-Q25-b,,3,3 ohm,,5 V | 3 ohm | 2 ohm | 3 V | 4 ohm,"3 printed once for Q25 on the (a) line; 3 V cell in branch AF: longer plate toward A (top); 5 V cell in BC: longer plate toward C; 3 ohm in BE, 2 ohm in CD, 4 ohm in FE; no current arrows drawn (400 dpi crop)"
+2026-5523-Q27-ii,,3,,,,"(ii) used in LASIK eye surgery; no numbers; sub-labels inline in one paragraph, 3 printed once at the end"
+2026-5523-Q29-ii,1,,5e22 m^-3 | n_i = 1.5e16 m^-3,A) 5e22 m^-3 | B) 1.5e6 m^-3 | C) 9e8 m^-3 | D) 4.5e9 m^-3,,1 printed beside the sub-part; no total printed for the case (passage carries no mark); passage has no numbers; exponents confirmed at 400 dpi
