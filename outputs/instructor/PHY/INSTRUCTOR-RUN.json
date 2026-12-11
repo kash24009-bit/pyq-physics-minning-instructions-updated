@@ -1,0 +1,35 @@
+{
+ "edition": "2026-12-01",
+ "inputs": {
+  "j/CLASSIFY.csv": "de3edd37c910534f231d097bdef11290da04264e6b43ba0f0b552647139cb48a",
+  "j/REGISTRY.csv": "42bb206ce57c1ed32de596440acabd1d0e9c1a913ad916253d7c9c6e3940d546",
+  "j/SYLLABUS.csv": "0bbc0ec0e7de8d90cb1fb15891d3039ff9a5cab61ad285152c8a99fd305516b5",
+  "l1/BLUEPRINTS.csv": "61dc3788acf29f6e3b6064cf4204d432ba53c469b3d95d100bfe57c024e3342e",
+  "l1/INSTANCES.csv": "c3703446a75836f5d751d91eb8851100b6c41c93a55db00d1b1779dfa1541f7a",
+  "l1/STEP-AWARDS.csv": "23bf0fe306a3efc3f24ce37e6fdcbf01271e4f16be73600d8ff1472e5f414160"
+ },
+ "outputs": {
+  "INSTRUCTOR-2027-MAP.md": "47adf68b254a9f05a193c5d8c560270a06b5b680c918ca7095aadee1e6840687",
+  "INSTRUCTOR-CALIBRATION.md": "0ba34dac6a5d3e1caa8ac2db9fd0b45beeba953d2da07cb6e7ac0142f0efa50f",
+  "INSTRUCTOR-FAMILIES.csv": "1c34d2c32cb2e777831568aa5d4fb03079a860b51f7245ba11abb25934c6b44d",
+  "INSTRUCTOR-REPORT.md": "2678d29ef5d3824737ce64ef46d8e799120472c6d1f47534528236ecdbfb85a7",
+  "INSTRUCTOR-TIERS.csv": "ee7d378fb5057c51b4aa8498d5ac068f21a84195228ed5407a7eaba6bd223fbd",
+  "chapters/CH01.md": "e7827f514fbcc89614e19f6b19d232f7a3f248b68c9ea7389eea9c37f90f8d5c",
+  "chapters/CH02.md": "fbf51637da17131dfe8b8f80d388225a791c54827b594384d3818620ce0d34c1",
+  "chapters/CH03.md": "b9e2dee32fdc6d3397f4799ddc404201e1cdaa7fc7eff78e941e53aadaf65b7e",
+  "chapters/CH04.md": "d7ee688c78143486156830b5013338ceb84dfad87ddcfe3b05939e11865e24d3",
+  "chapters/CH05.md": "b4da5b1fad5c1efa57d5d711da7dbd3a4722f7ca33b006854f121e685ebaf8ca",
+  "chapters/CH06.md": "0f83ba6ef166b8030eb111067f01ad5bc78256191ce7c86a3c687b3979595fdd",
+  "chapters/CH07.md": "f80b37403847ef800dc6f5e9d3abbc25e93b81d489a3c946bc7d4095513c51e4",
+  "chapters/CH08.md": "dc97d5098684caa01db9de12a5bab39df98368d0f806edf6846d7812e1a6faf3",
+  "chapters/CH09.md": "9ee038157eb368b9b52a39dc5fbdefe72b587e5559a7302bd9869ccc07c5d58a",
+  "chapters/CH10.md": "6d1519079b094cd373f9ba1b98bd1b0a6c6c76fff1e064041968b499ca44435b",
+  "chapters/CH11.md": "dc921d55447c882aa13607d2e746ae56a65e1414908cc3738c13de5a7b66496d",
+  "chapters/CH12.md": "75d52fee56a1f7626bd5273f4f73db7540b54b6e95196b7f429df6245a36e81b",
+  "chapters/CH13.md": "f4f2cd1af81ce743ead971a601fcf8b7246851345c680ea042962fbdd05cb3af",
+  "chapters/CH14.md": "c1764d1a403d28ec03635da4ae1343dbdde85ed878b6057296728c5ad41cdbac"
+ },
+ "preview": false,
+ "subject": "PH",
+ "target": 2027
+}
