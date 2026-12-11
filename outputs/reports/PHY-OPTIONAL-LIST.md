@@ -4,7 +4,6 @@ Nothing here blocks the vault. Each line is something only you can do or decide;
 
 ## Files you could upload
 - The two 2025 compartment marking schemes `XII_042_MS55-B-S_.pdf` (55(B)/S) and `XII_042_MS55-S-1_.pdf` (55/S/1) arrived on 11 Dec and the 2025 year check is closed with them. They are still in no repository, so a later session on a new machine cannot reopen them: adding both to a schemes repository keeps them for future audits (optional).
-- The 2025-26 sample question paper, Physics-SQP.pdf of session 2025-26 (sha256 starts 59232a3aae; Q-010): six of its figure rows and two formula rows wait for its page images. (The 2024-25 scheme was found in this repository's history and is now mined.)
 - The 2026 compartment schemes for 55/7/1 and 55/B/7, if you ever find them: their keys are inferred and marked so (Q-251, Q-253).
 - The 2022 Term 1 board papers and schemes, only if you want Term 1 mined (Q-124).
 

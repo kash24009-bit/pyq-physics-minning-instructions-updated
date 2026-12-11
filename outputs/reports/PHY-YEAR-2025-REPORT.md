@@ -1,5 +1,5 @@
 # YEAR REPORT 2025 (computed)
-pyqkit 2026-12-11 · 2026-12-11T13:05:27Z
+pyqkit 2026-12-11 · 2026-12-11T13:44:20Z
 
 - files: 34 · papers with rows: 24 · rows: 1723 · classified: 1712
 - scoring lines: PRINTED 1794, INFERRED 24, TRANSFERRED 44

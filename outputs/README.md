@@ -1,11 +1,11 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:44:10Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:45:32Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1344-34845r.json](vault/PHY-VAULT-B13-20261211-1344-34845r.json) · 34845 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1345-34845r.json](vault/PHY-VAULT-B13-20261211-1345-34845r.json) · 34845 rows in all
 - Checks: 16/16 pass
 
-Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027
+Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027, 2026
 
 Done
 - 2027: 4 file(s) fully mined
@@ -16,7 +16,7 @@ Done
 - 2022: 34 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
+- Waiting for the next year's files.
 
 Optional (yours)
 - Nothing needed right now.
@@ -148,6 +148,7 @@ Optional (yours)
 - [PHY-YEAR-2024.xlsx](reports/PHY-YEAR-2024.xlsx)
 - [PHY-YEAR-2025-REPORT.md](reports/PHY-YEAR-2025-REPORT.md)
 - [PHY-YEAR-2025.xlsx](reports/PHY-YEAR-2025.xlsx)
+- [PHY-YEAR-2026-REPORT.md](reports/PHY-YEAR-2026-REPORT.md)
 - [PHY-YEAR-2026.xlsx](reports/PHY-YEAR-2026.xlsx)
 - [PHY-YEAR-2027-REPORT.md](reports/PHY-YEAR-2027-REPORT.md)
 - [PHY-YEAR-2027.xlsx](reports/PHY-YEAR-2027.xlsx)
