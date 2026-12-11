@@ -1,11 +1,11 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-11-22T04:22:01Z · batch B12.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:30:40Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B12-20261122-0422-33897r.json](vault/PHY-VAULT-B12-20261122-0422-33897r.json) · 33897 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-0730-33897r.json](vault/PHY-VAULT-B13-20261211-0730-33897r.json) · 33897 rows in all
 - Checks: 16/16 pass
 
-Status - batch 12 · 6978 question rows saved · years closed: none yet · working on 2026
+Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
 
 Done
 - 2027: 3 file(s) fully mined
@@ -17,13 +17,13 @@ Done
 
 Next (my work, in order)
 - Y2026 S5 compartment 55/7 and 55/B/7: no scheme in project -> TRANSFERRED/INFERRED, labelled · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
-- Y2026 S7 derive + year workbook · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
 - Y2025 S5 papers with no scheme (2025C-55S2, 2025C-55S3): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 S7 derive + year workbook · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2024 S7 derive + year workbook · DEFERRED to the closing sweep (her decision 2026-10-02)
+- Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - 1 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -146,6 +146,12 @@ Optional (yours)
 - [PHY-CLAUDE-CODE-TRIAL.md](reports/PHY-CLAUDE-CODE-TRIAL.md)
 - [PHY-USAGE-B11.md](reports/PHY-USAGE-B11.md)
 - [PHY-USAGE-BASELINE.md](reports/PHY-USAGE-BASELINE.md)
+- [PHY-YEAR-2022.xlsx](reports/PHY-YEAR-2022.xlsx)
+- [PHY-YEAR-2023.xlsx](reports/PHY-YEAR-2023.xlsx)
+- [PHY-YEAR-2024.xlsx](reports/PHY-YEAR-2024.xlsx)
+- [PHY-YEAR-2025.xlsx](reports/PHY-YEAR-2025.xlsx)
+- [PHY-YEAR-2026.xlsx](reports/PHY-YEAR-2026.xlsx)
+- [PHY-YEAR-2027.xlsx](reports/PHY-YEAR-2027.xlsx)
 - [PHY-YEARCHECK-2024-2024-5531.md](reports/PHY-YEARCHECK-2024-2024-5531.md)
 - [PHY-YEARCHECK-2024.md](reports/PHY-YEARCHECK-2024.md)
 
@@ -161,3 +167,4 @@ Optional (yours)
 - [GATE-LOG-B10.md](logs/GATE-LOG-B10.md)
 - [GATE-LOG-B11.md](logs/GATE-LOG-B11.md)
 - [GATE-LOG-B12.md](logs/GATE-LOG-B12.md)
+- [GATE-LOG-B13.md](logs/GATE-LOG-B13.md)
