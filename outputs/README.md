@@ -1,15 +1,15 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:07:06Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:44:10Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1307-34836r.json](vault/PHY-VAULT-B13-20261211-1307-34836r.json) · 34836 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1344-34845r.json](vault/PHY-VAULT-B13-20261211-1344-34845r.json) · 34845 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027
 
 Done
 - 2027: 4 file(s) fully mined
-- 2026: 53 file(s) fully mined
+- 2026: 54 file(s) fully mined
 - 2025: 34 file(s) fully mined
 - 2024: 32 file(s) fully mined
 - 2023: 30 file(s) fully mined
@@ -109,7 +109,7 @@ Optional (yours)
 | 2026C-55B7 | 55/B/7 | COMPT | 66 | 66 | 0 | 0 | 41 | 141 |
 | SQP2324-042 |  | SQP | 63 | 63 | 0 | 18 | 94 | 108 |
 | SQP2425-042 |  | SQP | 81 | 81 | 0 | 26 | 89 | 152 |
-| SQP2526-042 |  | SQP | 78 | 78 | 0 | 29 | 62 | 106 |
+| SQP2526-042 |  | SQP | 78 | 78 | 0 | 35 | 64 | 106 |
 | SQP2627-042 |  | SQP | 71 | 71 | 0 | 5 | 75 | 115 |
 | T1-2022-SQP |  | SQP | 55 | 55 | 0 | 13 | 73 | 55 |
 | T2-2022-5511 | 55/1/1 | T2 | 29 | 29 | 0 | 6 | 33 | 66 |

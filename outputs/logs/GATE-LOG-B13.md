@@ -257,3 +257,12 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T13:07:05Z | checkpoint | Final audit B13: 2026 and 2027 blind tier settled (FIX-19, FIX-20), derive, workbooks, year-closes, audit report
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-1307-34836r.json
+
+## 2026-12-11T13:44:09Z | FIX-21 | OTHER | GATE PASS
+- part files: FIGURES 6, FORMULAE 2, ERRATA 1
+- merged 6 row(s) into l1/FIGURES.csv · now 1416
+- merged 2 row(s) into l1/FORMULAE.csv · now 7061
+- merged 1 row(s) into l1/ERRATA.csv · now 2037
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-1344-34845r.json
