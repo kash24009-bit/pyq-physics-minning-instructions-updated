@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T11:23:14Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T11:33:55Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1123-34462r.json](vault/PHY-VAULT-B13-20261211-1123-34462r.json) · 34462 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1133-34632r.json](vault/PHY-VAULT-B13-20261211-1133-34632r.json) · 34632 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
@@ -10,7 +10,7 @@ Status - batch 13 · 6978 question rows saved · years closed: none yet · worki
 Done
 - 2027: 3 file(s) fully mined
 - 2026: 33 file(s) fully mined
-- 2025: 9 file(s) fully mined
+- 2025: 10 file(s) fully mined
 - 2024: 11 file(s) fully mined
 - 2023: 10 file(s) fully mined
 - 2022: 12 file(s) fully mined
@@ -22,8 +22,6 @@ Next (my work, in order)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2022 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2025 S5 scheme SQP2425-042 (FL-cab79baad0, the 2024-25 sample-paper scheme; in no repository: waits for her upload)
-- 1 received file(s) waiting to be mined.
 
 Optional (yours)
 - Nothing needed right now.
@@ -115,7 +113,7 @@ Optional (yours)
 | 2026C-5573 | 55/7/3 | COMPT | 67 | 15 | 52 | 18 | 36 | 36 |
 | 2026C-55B7 | 55/B/7 | COMPT | 66 | 66 | 0 | 0 | 41 | 141 |
 | SQP2324-042 |  | SQP | 63 | 63 | 0 | 18 | 94 | 108 |
-| SQP2425-042 |  | SQP | 81 | 81 | 0 | 26 | 72 | 0 |
+| SQP2425-042 |  | SQP | 81 | 81 | 0 | 26 | 89 | 152 |
 | SQP2526-042 |  | SQP | 78 | 78 | 0 | 29 | 62 | 106 |
 | SQP2627-042 |  | SQP | 71 | 71 | 0 | 5 | 75 | 115 |
 | T1-2022-SQP |  | SQP | 55 | 55 | 0 | 13 | 73 | 55 |

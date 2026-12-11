@@ -150,3 +150,13 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T11:23:13Z | checkpoint | B13 queue: FIX-17 and S6-FIX17 items closed (Q-227..Q-249); Q-256 added; addendum B13-6, B13-7
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-1123-34462r.json
+
+## 2026-12-11T11:33:55Z | SQP2425-042 | S5 | GATE PASS
+- part files: FORMULAE 17, STEP-AWARDS 152, ERRATA 1
+- merged 17 row(s) into l1/FORMULAE.csv · now 7059
+- merged 152 row(s) into l1/STEP-AWARDS.csv · now 7559
+- merged 1 row(s) into l1/ERRATA.csv · now 1832
+- validate after merge: 16/16 checks pass
+- double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-1133-34632r.json
