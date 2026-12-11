@@ -1,30 +1,22 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T10:06:24Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:45:32Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1006-34372r.json](vault/PHY-VAULT-B13-20261211-1006-34372r.json) · 34372 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1345-34845r.json](vault/PHY-VAULT-B13-20261211-1345-34845r.json) · 34845 rows in all
 - Checks: 16/16 pass
 
-Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
+Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027, 2026
 
 Done
-- 2027: 3 file(s) fully mined
-- 2026: 33 file(s) fully mined
-- 2025: 9 file(s) fully mined
-- 2024: 11 file(s) fully mined
-- 2023: 10 file(s) fully mined
-- 2022: 12 file(s) fully mined
+- 2027: 4 file(s) fully mined
+- 2026: 54 file(s) fully mined
+- 2025: 34 file(s) fully mined
+- 2024: 32 file(s) fully mined
+- 2023: 30 file(s) fully mined
+- 2022: 34 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
-- Y2025 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
-- Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2023 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2022 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
-- Y2022 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2025 S5 scheme SQP2425-042 (FL-cab79baad0, the 2024-25 sample-paper scheme; in no repository: waits for her upload)
-- 1 received file(s) waiting to be mined.
+- Waiting for the next year's files.
 
 Optional (yours)
 - Nothing needed right now.
@@ -116,8 +108,8 @@ Optional (yours)
 | 2026C-5573 | 55/7/3 | COMPT | 67 | 15 | 52 | 18 | 36 | 36 |
 | 2026C-55B7 | 55/B/7 | COMPT | 66 | 66 | 0 | 0 | 41 | 141 |
 | SQP2324-042 |  | SQP | 63 | 63 | 0 | 18 | 94 | 108 |
-| SQP2425-042 |  | SQP | 81 | 81 | 0 | 26 | 72 | 0 |
-| SQP2526-042 |  | SQP | 78 | 78 | 0 | 29 | 62 | 106 |
+| SQP2425-042 |  | SQP | 81 | 81 | 0 | 26 | 89 | 152 |
+| SQP2526-042 |  | SQP | 78 | 78 | 0 | 35 | 64 | 106 |
 | SQP2627-042 |  | SQP | 71 | 71 | 0 | 5 | 75 | 115 |
 | T1-2022-SQP |  | SQP | 55 | 55 | 0 | 13 | 73 | 55 |
 | T2-2022-5511 | 55/1/1 | T2 | 29 | 29 | 0 | 6 | 33 | 66 |
@@ -143,18 +135,31 @@ Optional (yours)
 | T2-2022C-55B6 | 55/B/6 | COMPT | 32 | 32 | 0 | 0 | 30 | 65 |
 
 ## Reports
+- [PHY-AUDIT-2026-12-11.md](reports/PHY-AUDIT-2026-12-11.md)
 - [PHY-CLAUDE-CODE-TRIAL.md](reports/PHY-CLAUDE-CODE-TRIAL.md)
+- [PHY-OPTIONAL-LIST.md](reports/PHY-OPTIONAL-LIST.md)
 - [PHY-USAGE-B11.md](reports/PHY-USAGE-B11.md)
 - [PHY-USAGE-BASELINE.md](reports/PHY-USAGE-BASELINE.md)
+- [PHY-YEAR-2022-REPORT.md](reports/PHY-YEAR-2022-REPORT.md)
 - [PHY-YEAR-2022.xlsx](reports/PHY-YEAR-2022.xlsx)
+- [PHY-YEAR-2023-REPORT.md](reports/PHY-YEAR-2023-REPORT.md)
 - [PHY-YEAR-2023.xlsx](reports/PHY-YEAR-2023.xlsx)
+- [PHY-YEAR-2024-REPORT.md](reports/PHY-YEAR-2024-REPORT.md)
 - [PHY-YEAR-2024.xlsx](reports/PHY-YEAR-2024.xlsx)
+- [PHY-YEAR-2025-REPORT.md](reports/PHY-YEAR-2025-REPORT.md)
 - [PHY-YEAR-2025.xlsx](reports/PHY-YEAR-2025.xlsx)
+- [PHY-YEAR-2026-REPORT.md](reports/PHY-YEAR-2026-REPORT.md)
 - [PHY-YEAR-2026.xlsx](reports/PHY-YEAR-2026.xlsx)
+- [PHY-YEAR-2027-REPORT.md](reports/PHY-YEAR-2027-REPORT.md)
 - [PHY-YEAR-2027.xlsx](reports/PHY-YEAR-2027.xlsx)
+- [PHY-YEARCHECK-2022.md](reports/PHY-YEARCHECK-2022.md)
 - [PHY-YEARCHECK-2023.md](reports/PHY-YEARCHECK-2023.md)
 - [PHY-YEARCHECK-2024-2024-5531.md](reports/PHY-YEARCHECK-2024-2024-5531.md)
 - [PHY-YEARCHECK-2024.md](reports/PHY-YEARCHECK-2024.md)
+- [PHY-YEARCHECK-2025-2025C-55BS.md](reports/PHY-YEARCHECK-2025-2025C-55BS.md)
+- [PHY-YEARCHECK-2025.md](reports/PHY-YEARCHECK-2025.md)
+- [PHY-YEARCHECK-2026.md](reports/PHY-YEARCHECK-2026.md)
+- [PHY-YEARCHECK-2027.md](reports/PHY-YEARCHECK-2027.md)
 
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)

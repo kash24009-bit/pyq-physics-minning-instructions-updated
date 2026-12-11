@@ -1,0 +1,33 @@
+instance_id,step_marks,key,numbers,note
+2026-5512-Q18-a,0.5 | 0.5,,lambda_a/lambda_p = 1/4,scheme p5 (2 of 17); 1/2 beside lambda_a/lambda_p = m_p/m_a; 1/2 beside lambda_a/lambda_p = 1/4; box (a) Same velocity 1
+2026-5512-Q27-a,0.5,,,scheme p11 (8 of 17); 1/2 beside '(a) p type semiconductor'; box (a) Identifying the semiconductor 1/2
+2026-5513-Q28-b-i,0.5 | 0.5,,,"scheme p12 (9 of 17); For Telescope: 1/2 beside 'Lense L_2 is suitable as objective Lens', 1/2 beside 'Lense L_3 is suitable as eyepiece'; box (b)(i) Telescope 1; a separate Reason line (both telescope and microscope) carries one shared 1/2 (box 'reason 1/2'), not counted here"
+2026-5513-Q26-a,0.5 | 0.5,,C = 0.9 C_0,"scheme p10-p11 (7-8 of 17): the answer runs onto PDF page 11, which the skeleton does not list; 1/2 beside C = K*eps_0*A/(2d) (p10, K = 1.8); 1/2 beside C = 0.9 C_0 'New capacitance decreases' (p11 top); box (a) 1"
+2026-5522-Q19,0.5 | 0.5 | 0.5 | 0.5,,i = sin^-1(0.366),scheme p5-p6 (2-3 of 15); 1/2 beside sin i_c = 1/sqrt(2) (i_c = 45 deg); 1/2 beside r_1 = A - i_c; 1/2 beside = 60 deg - 45 deg = 15 deg; 1/2 (printed 1/2 in a smaller font) beside i = sin^-1[sqrt(2) sin15 deg] = sin^-1(0.366); box 2; ray figure on prism ABC
+2026-5522-Q05,1,C,,scheme p4 (1 of 15); option text (C) nu/5
+2026-5523-Q26-a,1 | 1,,,scheme p10-p11 (7-8 of 15); 1 beside electric field lines figure for two equal positive charges (p10); 1 beside equipotential surfaces figure (p11); note printed: award full credit (2 marks) if both drawn in the same diagram; box (a) 1 + 1
+2026-5523-Q20-a-d1,0.5,,,scheme p6 (3 of 15); 1/2 beside 'Manganin (an alloy) exhibit a very weak dependence of resistivity with temperature'; box 'Giving cause of using manganin as wire-wound standard resistors 1/2'; the second 1/2 of (a) (t_2 = 90 deg C) belongs to the calculation demand
+2026-5532-Q23-d2,0.5 | 0.5 | 0.5 | 0.5,,,"scheme p7 (4 of 13); box 'Obtaining expression for radius r of the surface 2'; 1/2 beside figure (tank, i_c, H); 1/2 beside sin i_c = 1/mu = r/sqrt(r^2+H^2); 1/2 beside mu^2 r^2 = r^2 + H^2; 1/2 beside r = H/sqrt(mu^2-1); the 1 for the critical-angle definition belongs to d1"
+2026-5532-Q05,1,C,160 cm,scheme p4 (1 of 13); (C) 160 cm
+2026-5533-Q09,1,C,,scheme p4 (1 of 12); (C) Total internal reflection occurs for both green and blue lights.
+2026-5533-Q28-b,0.5 | 0.5 | 0.5,,d_deutron : d_alpha = 1 : 4,"scheme p10 (7 of 12); 1/2 beside p^2/2m = kq_1q_2/d; 1/2 beside (e x 2m)/(2e x 4m); 1/2 beside = 1/4; printed 'deutron' (sic) and 'momemtum' (sic); the (b) box line is on scheme page 9, not read"
+2026-5542-Q27-c,0.5 | 0.5,,720 T,scheme p12 (9 of 18); 1/2 beside B = delta phi/A = 0.36/5e-4; 1/2 beside = 720 T; box (c) 1
+2026-5542-Q24-a,0.5 | 0.5 | 0.5,,r = 5.3e-11 m,scheme p9-p10 (6-7 of 18); 1/2 beside r = -e^2/(8 pi eps_0 E) (p9); 1/2 beside r = -9e9 x (1.6e-19)^2 / (2(-2.2e-18)) (p10); 1/2 beside = 5.3e-11 m; E_1 = -13.6 eV = -2.2e-18 J; an Alternatively block (r_1 = 0.529e-10 m) has no marks printed; box (a) 1 1/2
+2026-5543-Q10,1,B,,scheme p4 (1 of 18); (B) Mobility decreases with increase in temperature.
+2026-5543-Q12,1,B,3/4,scheme p4 (1 of 18); (B) 3/4
+2026-5551-Q26B-ii,1,,,scheme p13 (10 of 21); OR (b)(ii): 1 beside the Bohr quantisation explanation (L = mvr = nh/2pi; n very large; quantization fails); box (ii) 1
+2026-5551-Q31A-ii,0.5 | 0.5 | 0.5 | 0.5 | 0.5,,I_2 = 12/821 A | 0.014 A,"scheme p17 (14 of 21), box on p16 (13 of 21): (ii) Determining the current in 3 ohm branch 2 1/2; 1/2 beside circuit figure (20 ohm, 2 ohm, 3 ohm, 12 ohm, 1 ohm, cell E); 1/2 beside eq (i) -20I_1 -3I_2 +12(I-I_1) = 0; 1/2 beside eq (ii) -2(I_1-I_2) + 1(I-I_1+I_2) + 3I_2 = 0 (printed slightly below that line); 1/2 beside eq (iii) -12(I-I_1) - 1(I-I_1+I_2) = -6; 1/2 beside I_2 = 12/821 approx 0.014 A; note: full marks for another appropriate current distribution"
+2026-5551-Q14,1,A,,scheme p4 (1 of 21)
+2026-5551-Q01,1,B,,scheme p4 (1 of 21); (B) repel with a force F/2
+2026-5551-Q17B,0.5 | 0.5 | 0.5 | 0.5,,5e-7 ohm m,scheme p5 (2 of 21); 1/2 beside rho = RA/l; 1/2 beside R = V/I = 2/4 = 1/2 ohm; 1/2 beside rho = 1e-6/(2x1); 1/2 beside = 5e-7 ohm m; box 'Calculating the resistivity of the wire 2'
+2026-5551-Q30-iii,1,B,7.2e-7 m,scheme p15 (12 of 21); (B) 7.2 x10^-7 m
+2026-5552-Q08,1,B,,scheme p4 (1 of 18); (B) 2KB^2/E^2
+2026-5552-Q20,0.5 | 1 | 0.5,,e = 4pi x 1e-3 sin 2pi t V | 12.56e-3 sin 2pi t V,scheme p7 (4 of 18); 1/2 beside e = BA omega sin omega t; 1 beside e = 0.2 x 100 x 1e-4 x 2pi x sin 2pi t; 1/2 beside e = 4pi x 1e-3 sin 2pi t V; note printed: full marks if sin 2pi t not mentioned in final answer; box 2
+2026-5553-Q17,0.5 | 0.5 | 0.5 | 0.5,,,"scheme p5 (2 of 18); 1/2 Current is induced in the ring; 1/2 Reason: electromagnetic induction; 1/2 The ring will be repelled; 1/2 Reason: Lenz law, anticlockwise current, north polarity; note: award 1 mark for diagram showing anticlockwise current; box 1+1"
+2026-5553-Q22-d2,0.5 | 0.5 | 0.5 | 0.5,,,scheme p8 (5 of 18); box 'Justifying continuity and constancy of current 2'; 1/2 beside Ampere-Maxwell law; 1/2 beside outside I_d = 0 (I = I_c); 1/2 beside inside I_c = 0; 1/2 beside 'Hence I_c + I_d has the same value'; the 1 for defining displacement current belongs to d1
+2026-55B-Q28-a,2,,,scheme p9 (6 of 11); single line of 2 for the half-wave rectifier working; box (a) 2
+2026-55B-Q29-i,1,B,,scheme p9 (6 of 11); (B) 2aq and is along -x-axis
+2026-55B-Q13,1,D,,scheme p4 (1 of 11)
+2026-55B-Q26,1 | 1 | 1,,,scheme p8 (5 of 11); 1 definition of coherent sources; 1 reason; 1 example
+2026-55B-Q29-ii,1,B,2,scheme p9 (6 of 11); (B) 2
+2026-55B-Q32A-a,1 | 1 | 0.5 | 0.5,,,"scheme p11 (8 of 11); the scheme labels this part (a)(i) (paper: 32 option A part (a), mapped by content); 1 definition of mutual inductance; 1 S.I. unit henry (H); 1/2 + 1/2 for any two factors (box '1/2 x2=1')"
