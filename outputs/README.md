@@ -1,11 +1,11 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T11:40:33Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T11:41:21Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1140-34829r.json](vault/PHY-VAULT-B13-20261211-1140-34829r.json) · 34829 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1141-34829r.json](vault/PHY-VAULT-B13-20261211-1141-34829r.json) · 34829 rows in all
 - Checks: 16/16 pass
 
-Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
+Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027
 
 Done
 - 2027: 4 file(s) fully mined
@@ -21,7 +21,6 @@ Next (my work, in order)
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2022 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 
 Optional (yours)
 - Nothing needed right now.
@@ -144,11 +143,16 @@ Optional (yours)
 - [PHY-OPTIONAL-LIST.md](reports/PHY-OPTIONAL-LIST.md)
 - [PHY-USAGE-B11.md](reports/PHY-USAGE-B11.md)
 - [PHY-USAGE-BASELINE.md](reports/PHY-USAGE-BASELINE.md)
+- [PHY-YEAR-2022-REPORT.md](reports/PHY-YEAR-2022-REPORT.md)
 - [PHY-YEAR-2022.xlsx](reports/PHY-YEAR-2022.xlsx)
+- [PHY-YEAR-2023-REPORT.md](reports/PHY-YEAR-2023-REPORT.md)
 - [PHY-YEAR-2023.xlsx](reports/PHY-YEAR-2023.xlsx)
+- [PHY-YEAR-2024-REPORT.md](reports/PHY-YEAR-2024-REPORT.md)
 - [PHY-YEAR-2024.xlsx](reports/PHY-YEAR-2024.xlsx)
+- [PHY-YEAR-2025-REPORT.md](reports/PHY-YEAR-2025-REPORT.md)
 - [PHY-YEAR-2025.xlsx](reports/PHY-YEAR-2025.xlsx)
 - [PHY-YEAR-2026.xlsx](reports/PHY-YEAR-2026.xlsx)
+- [PHY-YEAR-2027-REPORT.md](reports/PHY-YEAR-2027-REPORT.md)
 - [PHY-YEAR-2027.xlsx](reports/PHY-YEAR-2027.xlsx)
 - [PHY-YEARCHECK-2022.md](reports/PHY-YEARCHECK-2022.md)
 - [PHY-YEARCHECK-2023.md](reports/PHY-YEARCHECK-2023.md)
