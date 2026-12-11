@@ -113,3 +113,10 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T10:58:24Z | checkpoint | Queue closing (PHY-09 5.1), part 1: 144 items closed (89 recorded in their lines, 25 conventions the vault already follows, 8 to her optional list with 8 more optional and 14 tooling and files); optional list in outputs/reports/PHY-OPTIONAL-LIST.md; 52 left for FIX units, page checks and missing files
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-1058-34372r.json
+
+## 2026-12-11T11:01:13Z | FIX-15 | OTHER | GATE PASS
+- part files: ERRATA 19
+- merged 19 row(s) into l1/ERRATA.csv · now 1763
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-1101-34391r.json
