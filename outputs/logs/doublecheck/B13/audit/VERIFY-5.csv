@@ -1,0 +1,44 @@
+instance_id,marks_part,q_marks_printed,numbers,options,figure_values,note
+2026-55B-Q01,1,1,1 nC,A) 1.60e+28 | B) 1.60e+10 | C) 3.1e9 | D) 6.25e9,,"powers printed with explicit plus sign 10^+28, 10^+10 (crop 400 dpi)"
+2026-55B-Q02,1,1,1e20 electrons | 2 minutes,A) 8.0 A | B) 1.96e-2 A | C) 4.0 A | D) 1.33e-1 A,,printed 10^20 with no leading coefficient
+2026-55B-Q05,1,1,phi_0 = hc/550 nm,A) emitted electrons will be more energetic. | B) emitted electrons will be less energetic. | C) no electrons are emitted. | D) less number of electrons are emitted.,,
+2026-55B-Q19,2,2,n = 1.5 | 20 cm | 50 cm,,,
+2026-55B-Q21,2,2,,,,no numbers in the text
+2026-55B-Q28-a,,3,,,,no numbers; 3 printed once for Q28 at the end of (b); no mark beside (a)
+2026-55B-Q29-ii,,4,,A) 1/2 | B) 2 | C) 1/4 | D) 4,,"ratio asked is (E_1/E_2); case Q29 printed 4 x 1 = 4 beside the passage, no mark beside the sub-part; passage has no numbers"
+2026-55B-Q29A-iii,,4,4e-9 Cm | 5e4 N/C | 30 deg,A) 3.23e-4 J | B) 1.0e-5 J | C) 1.73e-4 J | D) 5e4 J,,"(iii)(a) of case Q29 (OR with (b) dimensional formula); 4 x 1 = 4 for the case, no mark beside the sub-part"
+2026-55B-Q30B-iii,,4,1 microC | 5e6 ms^-1 | 1 T | 30 deg,A) 25 N | B) 5 N | C) 2.5 N | D) 1.2 N,,"(iii)(b) of case Q30; 4 x 1 = 4 printed beside the Q30 passage, no mark beside the sub-part; Q30 passage has no numbers"
+2026-55B-Q31B-b,,5,A/2,,,"dielectrics K_1 and K_2 each of area A/2, plate area A, separation d; 5 printed once for the OR side at the end of (b), no separate mark for (b)"
+2026C-5573-Q01,,,0.53 angstrom,A) 3.5 angstrom | B) 4.77 angstrom | C) 0.747 angstrom | D) 0.43 angstrom,,no marks printed beside any Section A question on this page; decimals printed as raised dots
+2026C-5573-Q09,,,1 electron charge/m^2 | 6400 km,A) -0.12 V | B) -0.21 V | C) +2.1 V | D) +1.2 V,,"no marks printed beside Section A questions; signs on options printed with a space (- 0.12 V, + 2.1 V)"
+2026C-5573-Q17,2,2,,,,no numbers in the text
+2026C-5573-Q21,2,2,1.72e-8 ohm m | 8.5e28 (per m^3),,,number per unit volume (m^3) of free electrons; copper resistivity
+2026C-5573-Q25A,3,3,"-12 microC/m | +12 microC/m | (-1 m, 0, 0) | (1 m, 0, 0) | P_1 (-2 m, 0, 0) | O (0, 0, 0) | P_2 (2 m, 0, 0)",,-12 microC/m (wire AB) | 12 microC/m (wire CD) | 1 m | 1 m | 2 m,"figure: AB left, CD right, both vertical (parallel to y-axis); CD label printed 12 microC/m with no + sign; P_1 1 m left of AB (double arrow), P_2 1 m right of CD (double arrow), B to D 2 m (double arrow); axes at O: i^ solid arrow pointing right (to CD), j^ dashed arrow pointing up, k^ dashed arrow pointing down-left (out of page)"
+2026C-5573-Q25B-i,,3,"8 microC | -4 microC | (-18 cm, 0, 0) | (18 cm, 0, 0)",,,"lead-in numbers shared with (ii); 3 printed once for the (b) side at the end of (ii), no separate mark for (i)"
+2026C-5573-Q25B-ii,,3,"8 microC | -4 microC | (-18 cm, 0, 0) | (18 cm, 0, 0) | V(r) = A/r | A = 9e4 V.m",,,"lead-in numbers included; 3 printed once for the (b) side at the end of (ii), no separate mark for (ii)"
+2026C-5573-Q26-i,,3,5 cm x 10 cm | 1.0 A | 2.0 A,,2 A | 1 A | 5 cm | 10 cm | 1 cm,"3 printed once beside the lead-in, no mark beside (i); figure: long straight wire on the left with current arrow 2 A pointing up; loop M (top-left) N (top-right) O (bottom-right) P (bottom-left); 1 A arrow on side PM pointing up (P to M); 5 cm along MN; 10 cm double arrow beside NO; 1 cm double arrow from wire to P"
+2026C-5573-Q28-b,2,,,,15 V | 5 ohm | 10 ohm | 10 ohm,"no total printed for Q28 (parts 1 and 2 printed separately); figure: 15 V cell on left branch with longer plate on top (toward top wire); 5 ohm between top wire and A, 10 ohm between A and B; diode D from A points right (anode at A) in series with right 10 ohm to bottom wire at B"
+2026C-5573-Q29-i,1,,6e6 m/s (i^) | 0.5 G (j^),A) (120 N/C) k^ | B) -(300 N/C) k^ | C) (600 N/C) j^ | D) -(150 N/C) i^,,"v = (6e6 m/s) i^, B = (0.5 G) j^; no case total printed, 1 per sub-part; case passage (p19) has no numbers"
+2026C-5573-Q29A-iv,1,,3.14e-4 T,A) 0.11 micros | B) 0.28 micros | C) 0.014 micros | D) 0.024 micros,,(iv)(a); no case total printed
+2026C-5573-Q29B-iv,1,,6.4e-27 kg | 6.28e5 m/s | 3.14e-3 T,A) 1.00 m | B) 2.00 m | C) 3.00 m | D) 4.00 m,,(iv)(b) alpha particle; no case total printed
+2026C-5573-Q30-ii,1,,0.40 V | 500 nm,A) 1.20 eV | B) 1.48 eV | C) 2.08 eV | D) 6.48 eV,,no case total printed; Q30 passage has no numbers
+2026C-5573-Q30A-iv,1,,3.8 eV | 1.8 eV,A) 3.2e-19 J | B) 1.6e-19 J | C) 1.25e-19 J | D) 2.4e-18 J,,(iv)(a); no case total printed
+2026C-5573-Q30B-iv,1,,2.21 eV,A) 4.8e14 Hz | B) 5.3e14 Hz | C) 1.9e15 Hz | D) 1.2e15 Hz,,(iv)(b); no case total printed
+2026C-5573-Q31B-b,2,,5 cm | 0.03 mm | 1 mm,,,OR side of Q31: (a) 3 + (b) 2 printed separately; no question total printed
+2026C-5573-Q33B-a-I,,,500 turns | 25 cm x 100 cm | 60 rad/s | B = 0.4 T | 250 ohm,,,"lead-in of (a) shared with (II); 3 printed for (a) at the end of (II), no separate mark for (I); OR side (a) 3 + (b) 2, no question total printed"
+2026C-5573-Q33B-a-II,,,500 turns | 25 cm x 100 cm | 60 rad/s | B = 0.4 T | 250 ohm,,,lead-in of (a) shared with (I); the 3 printed at the end of (II) is the mark for (a) as a whole; no question total printed
+2026C-55B7-Q01,1,1,-1e-12 C,A) 1.6e4 | B) 1e8 | C) 6.25e6 | D) 8e9,,option B printed as 10^8 with no coefficient
+2026C-55B7-Q05,1,1,,A) Visible light has higher frequencies and shorter wavelengths than that of X-rays. | B) Visible light has lower frequencies and shorter wavelengths than that of X-rays. | C) Visible light has higher frequencies and longer wavelengths than that of X-rays. | D) Visible light has lower frequencies and longer wavelengths than that of X-rays.,,no numbers
+2026C-55B7-Q08,1,1,5.3e-11 m | 2.2e6 ms^-1,A) 6.6e15 Hz | B) 5.2e13 Hz | C) 4.3e12 Hz | D) 3.9e10 Hz,,
+2026C-55B7-Q11,1,1,2.0 microm | 0.4 V,A) 5e6 Vm^-1 | B) 5e-6 Vm^-1 | C) 0.8e6 Vm^-1 | D) 2.0e5 Vm^-1,,depletion region 2.0 micrometre wide
+2026C-55B7-Q19,2,2,1 : 81,,,intensity ratio of the two sources
+2026C-55B7-Q21,2,2,,,,no numbers in the text
+2026C-55B7-Q28-d2,,3,,,,Q28: Explain the working of a full-wave rectifier. Differentiate between a half-wave rectifier and a full-wave rectifier; read d2 as the second sentence (differentiate); no numbers; 3 printed once for Q28
+2026C-55B7-Q29-ii,1,,k = 1/(4pi epsilon_0),A) k[q_1/r_1 + q_2/r_2] | B) k(q_1 + q_2)/r_12 | C) k(q_1 - q_2)/r_12 | D) k(q_1 q_2)/r_12,,"position vectors vec(r_1), vec(r_2); no case total printed, 1 per sub-part; Q29 passage (p17) has no numbers"
+2026C-55B7-Q29-iv,1,,1e-10 m,A) 1.15e-18 J | B) 2.29e-18 J | C) 3.16e-18 J | D) 4.05e-18 J,,printed 10^-10 with no coefficient; no case total printed
+2026C-55B7-Q29B-iii,1,,4 microC | -2 microC | 1 m | 4 microC,A) 1/3 m | B) 2/3 m | C) 1/2 m | D) 1 m,,(iii)(b); no case total printed
+2026C-55B7-Q30-ii,1,,,A) Number of turns in the coil | B) Area of the coil | C) Strength of the magnetic field | D) Resistance of the coil,,no numbers; no case total printed; Q30 passage has no numbers
+2026C-55B7-Q30-iv,1,,N = 125 turns | I = 20 mA | B = 0.5 T | A = 400 mm^2,A) 20 Nm | B) 0.1 Nm | C) 5e-4 Nm | D) 3e-6 Nm,,1 printed at the end of the data sentence; no case total printed
+2026C-55B7-Q31A-ii,,5,8.0e28 m^-3 | 2.5e-8 ohm-m | m_e = 9e-31 kg | q_e = 1.6e-19 C,,,"5 printed once for the (a) side at the end of (ii), no separate mark for (ii)"
+2026C-55B7-Q32B-ii,,5,2 A | 0.1 m | 3e6 ms^-1,,,"proton moving along +y, to the right of the wire; 5 printed once for the (b) side at the end of (ii)"
+2026C-55B7-Q33B-i-I,,5,,,,(b)(i)(I) one slit is closed; lead-in (YDSE interference pattern) has no numbers; 5 printed once for the (b) side at the end of (ii) on the same page
