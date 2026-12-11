@@ -1,5 +1,5 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:30:40Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:30:46Z · batch B13.*
 
 ## Where things stand
 - Newest vault: [PHY-VAULT-B13-20261211-0730-33897r.json](vault/PHY-VAULT-B13-20261211-0730-33897r.json) · 33897 rows in all
@@ -19,11 +19,11 @@ Next (my work, in order)
 - Y2026 S5 compartment 55/7 and 55/B/7: no scheme in project -> TRANSFERRED/INFERRED, labelled · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
 - Y2025 S5 papers with no scheme (2025C-55S2, 2025C-55S3): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2025 S7 derive + year workbook · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2024 S7 derive + year workbook · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
+- Y2023 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - 1 received file(s) waiting to be mined.
 
 Optional (yours)
