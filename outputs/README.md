@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:50:08Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:55:45Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-0750-34162r.json](vault/PHY-VAULT-B13-20261211-0750-34162r.json) · 34162 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-0755-34303r.json](vault/PHY-VAULT-B13-20261211-0755-34303r.json) · 34303 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
@@ -16,7 +16,7 @@ Done
 - 2022: 12 file(s) fully mined
 
 Next (my work, in order)
-- Y2026 S5 compartment 55/7 and 55/B/7: no scheme in project -> TRANSFERRED/INFERRED, labelled · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
+- Y2026 S5 compartment 55/7 and 55/B/7: no scheme in project -> TRANSFERRED/INFERRED, labelled · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first) - done (B13)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
 - Y2025 S5 papers with no scheme (2025C-55S2, 2025C-55S3): TRANSFERRED/INFERRED after S6, labelled · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
@@ -114,7 +114,7 @@ Optional (yours)
 | 2026C-5571 | 55/7/1 | COMPT | 66 | 66 | 0 | 18 | 27 | 138 |
 | 2026C-5572 | 55/7/2 | COMPT | 65 | 13 | 52 | 16 | 34 | 52 |
 | 2026C-5573 | 55/7/3 | COMPT | 67 | 15 | 52 | 18 | 36 | 36 |
-| 2026C-55B7 | 55/B/7 | COMPT | 66 | 66 | 0 | 0 | 41 | 0 |
+| 2026C-55B7 | 55/B/7 | COMPT | 66 | 66 | 0 | 0 | 41 | 141 |
 | SQP2324-042 |  | SQP | 63 | 63 | 0 | 18 | 94 | 108 |
 | SQP2425-042 |  | SQP | 81 | 81 | 0 | 26 | 72 | 0 |
 | SQP2526-042 |  | SQP | 78 | 78 | 0 | 29 | 62 | 106 |
