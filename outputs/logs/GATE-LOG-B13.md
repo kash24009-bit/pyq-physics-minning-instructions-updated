@@ -230,3 +230,7 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T12:17:06Z | checkpoint | Audit: YC-2026 blind run 6 saved
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-1217-34829r.json
+
+## 2026-12-11T12:20:11Z | checkpoint | Audit: YC-2027 blind check saved; compare 7 to settle
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261211-1220-34829r.json
