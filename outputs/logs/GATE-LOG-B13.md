@@ -79,3 +79,8 @@ Every line below was written by phy_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: PHY-VAULT-B13-20261211-0759-34371r.json
+
+## 2026-12-11T08:00:01Z | checkpoint | Y2025 S5 no-scheme lines done (TR-2025C-55S2, -55S3)
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-0800-34371r.json
