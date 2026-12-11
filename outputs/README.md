@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T09:11:32Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T10:06:24Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-0911-34372r.json](vault/PHY-VAULT-B13-20261211-0911-34372r.json) · 34372 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1006-34372r.json](vault/PHY-VAULT-B13-20261211-1006-34372r.json) · 34372 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
@@ -20,10 +20,10 @@ Next (my work, in order)
 - Y2025 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
-- Y2023 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2023 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2022 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2022 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
+- Y2025 S5 scheme SQP2425-042 (FL-cab79baad0, the 2024-25 sample-paper scheme; in no repository: waits for her upload)
 - 1 received file(s) waiting to be mined.
 
 Optional (yours)
@@ -152,6 +152,7 @@ Optional (yours)
 - [PHY-YEAR-2025.xlsx](reports/PHY-YEAR-2025.xlsx)
 - [PHY-YEAR-2026.xlsx](reports/PHY-YEAR-2026.xlsx)
 - [PHY-YEAR-2027.xlsx](reports/PHY-YEAR-2027.xlsx)
+- [PHY-YEARCHECK-2023.md](reports/PHY-YEARCHECK-2023.md)
 - [PHY-YEARCHECK-2024-2024-5531.md](reports/PHY-YEARCHECK-2024-2024-5531.md)
 - [PHY-YEARCHECK-2024.md](reports/PHY-YEARCHECK-2024.md)
 

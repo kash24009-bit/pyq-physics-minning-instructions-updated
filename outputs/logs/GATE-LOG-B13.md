@@ -99,3 +99,8 @@ Every line below was written by phy_gate.py from the data, never typed.
 ## 2026-12-11T09:11:32Z | checkpoint | YC-2025 step 6: FIX-13 vault right (Q-073, Q-085, Q-088); 2025 single-reading items closed; scheme items re-addressed; Q-254 two missing schemes; addendum B13-2..4. YC line stays open until the two schemes are uploaded
 - validate: 16/16 checks pass
 - pack: PHY-VAULT-B13-20261211-0911-34372r.json
+
+## 2026-12-11T10:06:23Z | checkpoint | Y2023 year check done: 272 question rows and 88 scheme parts re-read blind, 24 mismatches all vault right on crops; Q-210 settled by FIX-14 (vault right); addendum B13-5
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-1006-34372r.json
