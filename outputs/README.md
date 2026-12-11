@@ -1,19 +1,19 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T11:40:12Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T11:40:20Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1140-34639r.json](vault/PHY-VAULT-B13-20261211-1140-34639r.json) · 34639 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1140-34829r.json](vault/PHY-VAULT-B13-20261211-1140-34829r.json) · 34829 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: none yet · working on 2026
 
 Done
-- 2027: 3 file(s) fully mined
-- 2026: 33 file(s) fully mined
-- 2025: 10 file(s) fully mined
-- 2024: 11 file(s) fully mined
-- 2023: 10 file(s) fully mined
-- 2022: 12 file(s) fully mined
+- 2027: 4 file(s) fully mined
+- 2026: 53 file(s) fully mined
+- 2025: 34 file(s) fully mined
+- 2024: 32 file(s) fully mined
+- 2023: 30 file(s) fully mined
+- 2022: 34 file(s) fully mined
 
 Next (my work, in order)
 - Y2026 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02: printed documents of 2025-2022 first)
