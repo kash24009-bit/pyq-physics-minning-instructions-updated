@@ -1,5 +1,5 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:30:48Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T07:30:50Z · batch B13.*
 
 ## Where things stand
 - Newest vault: [PHY-VAULT-B13-20261211-0730-33897r.json](vault/PHY-VAULT-B13-20261211-0730-33897r.json) · 33897 rows in all
@@ -23,7 +23,7 @@ Next (my work, in order)
 - Y2025 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
 - Y2024 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - Y2023 YC year check: every row checked by script, then a blind re-reading of the suspects, the figure directions and a sample (PHY-08 Y§11)
-- Y2023 S7 derive + year workbook · DEFERRED to the closing sweep (her decision 2026-10-02)
+- Y2023 S8 validate + year-close + vault · DEFERRED to the closing sweep (her decision 2026-10-02)
 - 1 received file(s) waiting to be mined.
 
 Optional (yours)
