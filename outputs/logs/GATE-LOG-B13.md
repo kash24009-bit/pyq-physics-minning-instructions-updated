@@ -160,3 +160,7 @@ Every line below was written by phy_gate.py from the data, never typed.
 - double-read: SINGLE READ (her decision 2026-10-03; the year check covers it)
 - PROGRESS: line ticked
 - pack: PHY-VAULT-B13-20261211-1133-34632r.json
+
+## 2026-12-11T11:34:21Z | checkpoint | B13: SQP2425-042 scheme notes and queue (Q-062, Q-257..Q-259); addendum B13-8
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261211-1134-34632r.json
