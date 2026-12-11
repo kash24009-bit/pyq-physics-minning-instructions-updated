@@ -16,6 +16,7 @@ Nothing here blocks the vault. Each line is something only you can do or decide;
 
 ## Decisions only you can make (the vault keeps its present form until you do)
 - Case questions printed once as "4 x 1 = 4": 2024 and 2025 write marks_part 1 on each sub-part, the 2022 Term 2 papers leave it blank with the printed split (rule card D4). Pick one form for all years (Q-097, Q-129, Q-135, Q-136); the same choice for a non-case split printed once (Q-132).
+- The 2026 case-study rows of 55/1, 55/2 and 55(B) take their 4 marks from the instructions page but carry no note saying so (the other 2026 papers do). The values are right; adding the note to every such row is optional (Q-261).
 - 2023C-55B prints its code as "55(B)"; the other compartment VI papers carry 55/B/x. Keep as printed, or write 55/B/C (Q-118).
 - Twelve 2023 ids keep an "A" though their side is blank, and T2-2022-5533-Q03 uses -i/-ii/-d2 where 13 others use -d1-i/-d1-ii/-d2. Ids are never renamed in the vault; say if you want them re-keyed (Q-220, Q-138).
 - T2-2022C-55B6-Q07(b): the scheme takes a concavo-convex lens (-4 D), the formula row a biconcave one (-8 D). Follow the scheme, or keep both readings (Q-184).

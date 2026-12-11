@@ -246,3 +246,10 @@ Every line below was written by phy_gate.py from the data, never typed.
 - validate after merge: 16/16 checks pass
 - PROGRESS: not touched (stage OTHER)
 - pack: PHY-VAULT-B13-20261211-1303-34831r.json
+
+## 2026-12-11T13:05:15Z | FIX-20 | OTHER | GATE PASS
+- part files: ERRATA 5
+- merged 5 row(s) into l1/ERRATA.csv · now 2036
+- validate after merge: 16/16 checks pass
+- PROGRESS: not touched (stage OTHER)
+- pack: PHY-VAULT-B13-20261211-1305-34836r.json

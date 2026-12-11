@@ -1,0 +1,4 @@
+instance_id,paper_id,file_id,source_page,check,detail
+SQP2627-042-Q04,SQP2627-042,FL-ab406f5a98,2,text-layer,numbers not found in the page text: 0.6
+SQP2627-042-Q24,SQP2627-042,FL-ab406f5a98,7,text-layer,numbers not found in the page text: 16 8
+SQP2627-042-Q25-II,SQP2627-042,FL-ab406f5a98,7,scheme,"lines add up to 0, printed 1"

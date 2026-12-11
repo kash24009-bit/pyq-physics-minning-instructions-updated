@@ -1,0 +1,115 @@
+instance_id,field,part_value,check_value,detail,resolved
+2026-5531-Q01,q_marks_printed,1,,marks differ,vault right
+2026-5531-Q03,q_marks_printed,1,,marks differ,vault right
+2026-5531-Q03,numbers,150 3e+10 5e-08,-150 3e+10 5e-08,only in the checker's reading: ['-150']; only in the vault: ['150'],vault right
+2026-5531-Q04,q_marks_printed,1,,marks differ,vault right
+2026-5531-Q29-i,q_marks_printed,4,,marks differ,vault right
+2026-5531-Q29-i,numbers,3 6,1 2 3 6,"only in the checker's reading: ['1', '2']; only in the vault: -",vault right
+2026-5531-Q29-ii,q_marks_printed,4,,marks differ,vault right
+2026-5531-Q29A-iv,q_marks_printed,4,,marks differ,vault right
+2026-5531-Q31A-ii,numbers,-2 -30 0 2 30 5 900000,-2 -30 0 30 5 900000,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5531-Q31B-ii-I-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5531-Q31B-ii-II-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5531-Q31B-ii-III-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026C-5572-Q11,q_marks_printed,1,,marks differ,vault right
+2026C-5572-Q22A,numbers,-1 -12 0 1 12 2,-1 -12 -2 0 1 12 2,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2026C-5572-Q22B-i,numbers,-18 -4 0 18 4 8,-18 -4 0 18 8,only in the checker's reading: -; only in the vault: ['4'],vault right
+2026C-5572-Q22B-ii,numbers,-18 0 18 4 8 90000,-18 -4 0 18 8 90000,only in the checker's reading: ['-4']; only in the vault: ['4'],vault right
+2026C-5572-Q29A-i,options,A) 0.11 microsecond | B) 0.28 microsecond | C) 0.014 microsecond | D) 0.024 microsecond,A) 0.11 microsec | B) 0.28 microsec | C) 0.014 microsec | D) 0.024 microsec,"options differ at A, B, C, D",vault right
+2026-5553-Q07,numbers,-3.4 3.4,-3.4,only in the checker's reading: -; only in the vault: ['3.4'],vault right
+2026-5553-Q11,numbers,-2 2,-2,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5553-Q11,options,A) Zero | B) -Q/(4*pi*eps0*d) | C) Q/(4*pi*eps0*d) | D) 3Q/(4*pi*eps0*d),A) Zero | B) -Q/(4pi epsilon_0 d) | C) Q/(4pi epsilon_0 d) | D) 3Q/(4pi epsilon_0 d),"options differ at B, C, D",vault right
+2026-5553-Q25-b,marks_part,,3,marks differ,vault right
+2026-5553-Q30-iii,figure_values,,-0.5 -1 -1.5 -2 -2.5 -3 0 0.5 1 1.5 2 2.5 3 4 5,"only in the checker's reading: ['-0.5', '-1', '-1.5', '-2', '-2.5', '-3', '0', '0.5', '1', '1.5', '2', '2.5', '3', '4', '5']; only in the vault: -",vault right
+2026-5553-Q32A-ii,marks_part,,5,marks differ,vault right
+2026-5553-Q33B-ii,marks_part,,5,marks differ,vault right
+2026-5553-Q33B-ii,numbers,0.5 2 20 50 90,-0.5 2 90,only in the checker's reading: ['-0.5']; only in the vault: ['0.5'],vault right
+2026-5523-Q29-ii,q_marks_printed,4,,marks differ,vault right
+2026-5542-Q28-b,marks_part,,3,marks differ,vault right
+2026-5542-Q31A-ii,marks_part,,5,marks differ,vault right
+2026-5542-Q31A-ii,numbers,-4 2 4,-4 2,only in the checker's reading: -; only in the vault: ['4'],vault right
+2026-55B-Q29-ii,marks_part,1,,marks differ,vault right
+2026-55B-Q29A-iii,marks_part,1,,marks differ,vault right
+2026-55B-Q30B-iii,marks_part,1,,marks differ,vault right
+2026-5522-Q23,numbers,-13.6 13.6 3 6.6e-34 9e-31,-13.6 6.6e-34 9e-31,only in the checker's reading: -; only in the vault: ['13.6'],vault right
+2026-5522-Q30-ii,q_marks_printed,4,,marks differ,vault right
+2026C-5571-Q01,q_marks_printed,1,,marks differ,vault right
+2026C-5571-Q08,q_marks_printed,1,,marks differ,vault right
+2026C-5571-Q08,numbers,-3.4 3.4,-3.4,only in the checker's reading: -; only in the vault: ['3.4'],vault right
+2026C-5571-Q09,q_marks_printed,1,,marks differ,vault right
+2026C-5571-Q12,q_marks_printed,1,,marks differ,vault right
+2026C-5571-Q12,figure_values,1 2 4 6,1 2 4,only in the checker's reading: -; only in the vault: ['6'],vault right
+2026C-5571-Q28A,numbers,-1 -12 0 1 12 2,-1 -12 -2 0 1 12 2,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2026C-5571-Q28B-i,numbers,-18 -4 0 18 4 8,-18 -4 0 18 8,only in the checker's reading: -; only in the vault: ['4'],vault right
+2026C-5571-Q28B-ii,numbers,-18 0 18 4 8 90000,-18 -4 0 18 8 90000,only in the checker's reading: ['-4']; only in the vault: ['4'],vault right
+2026C-5571-Q29A-ii,options,A) 0.11 microsecond | B) 0.28 microsecond | C) 0.014 microsecond | D) 0.024 microsecond,A) 0.11 microsec | B) 0.28 microsec | C) 0.014 microsec | D) 0.024 microsec,"options differ at A, B, C, D",vault right
+2026-5521-Q29-ii,q_marks_printed,4,,marks differ,vault right
+2026-5521-Q30A-iv,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q01,q_marks_printed,1,,marks differ,vault right
+2026C-5573-Q09,q_marks_printed,1,,marks differ,vault right
+2026C-5573-Q21,numbers,1.72e-08 8.5 8.5e+28,1.72e-08 8.5e+28,only in the checker's reading: -; only in the vault: ['8.5'],vault right
+2026C-5573-Q25A,numbers,-1 -12 0 1 12 2,-1 -12 -2 0 1 12 2,only in the checker's reading: ['-2']; only in the vault: -,vault right
+2026C-5573-Q25B-i,numbers,-18 -4 0 18 4 8,-18 -4 0 18 8,only in the checker's reading: -; only in the vault: ['4'],vault right
+2026C-5573-Q25B-ii,numbers,-18 0 18 4 8 90000,-18 -4 0 18 8 90000,only in the checker's reading: ['-4']; only in the vault: ['4'],vault right
+2026C-5573-Q28-b,q_marks_printed,3,,marks differ,vault right
+2026C-5573-Q29-i,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q29A-iv,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q29A-iv,options,A) 0.11 microsecond | B) 0.28 microsecond | C) 0.014 microsecond | D) 0.024 microsecond,A) 0.11 micros | B) 0.28 micros | C) 0.014 micros | D) 0.024 micros,"options differ at A, B, C, D",vault right
+2026C-5573-Q29B-iv,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q30-ii,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q30A-iv,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q30B-iv,q_marks_printed,4,,marks differ,vault right
+2026C-5573-Q31B-b,q_marks_printed,5,,marks differ,vault right
+2026C-5573-Q33B-a-I,q_marks_printed,5,,marks differ,vault right
+2026C-5573-Q33B-a-II,q_marks_printed,5,,marks differ,vault right
+2026C-55B7-Q01,numbers,-1e-12 1e-12,-1e-12,only in the checker's reading: -; only in the vault: ['1e-12'],vault right
+2026C-55B7-Q11,options,A) 5e6 V/m | B) 5e-6 V/m | C) 0.8e6 V/m | D) 2.0e5 V/m,A) 5e6 Vm^-1 | B) 5e-6 Vm^-1 | C) 0.8e6 Vm^-1 | D) 2.0e5 Vm^-1,"options differ at A, B, C, D",vault right
+2026C-55B7-Q29-ii,q_marks_printed,4,,marks differ,vault right
+2026C-55B7-Q29-iv,q_marks_printed,4,,marks differ,vault right
+2026C-55B7-Q29B-iii,q_marks_printed,4,,marks differ,vault right
+2026C-55B7-Q29B-iii,numbers,-2 1 2 4,-2 1 4,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026C-55B7-Q30-ii,q_marks_printed,4,,marks differ,vault right
+2026C-55B7-Q30-iv,q_marks_printed,4,,marks differ,vault right
+2026-5541-Q05,numbers,1 2,,"only in the checker's reading: -; only in the vault: ['1', '2']",vault right
+2026-5541-Q23A-i,numbers,1 2 3,2 3,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5541-Q29-i,options,"A) straight line through the origin | B) rises, levels off and dips | C) straight at first, then bends below the dotted straight-line extension | D) straight at first, then curves upward above the dotted extension","A) graph I vs V: straight line through origin | B) graph: rises from origin, peaks, dips then levels | C) graph: linear from origin then bends below the dotted straight extension | D) graph: linear from origin then curves up above the dotted straight extension","options differ at A, B, C, D",vault right
+2026-5541-Q32A-ii-I,numbers,1.4 100 140 2 400 5 50,100 140 400 5 50,"only in the checker's reading: -; only in the vault: ['1.4', '2']",vault right
+2026-5541-Q33A-ii,marks_part,,5,marks differ,vault right
+2026-5541-Q33A-ii,numbers,-4 2 4,-4 2,only in the checker's reading: -; only in the vault: ['4'],vault right
+2026-5541-Q33B-ii,marks_part,,5,marks differ,vault right
+2026-5533-Q01,q_marks_printed,1,,marks differ,vault right
+2026-5533-Q01,numbers,150 3e+10 5e-08,-150 3e+10 5e-08,only in the checker's reading: ['-150']; only in the vault: ['150'],vault right
+2026-5533-Q05,q_marks_printed,1,,marks differ,vault right
+2026-5533-Q06,q_marks_printed,1,,marks differ,vault right
+2026-5533-Q07,q_marks_printed,1,,marks differ,vault right
+2026-5533-Q09,q_marks_printed,1,,marks differ,vault right
+2026-5533-Q29-ii,q_marks_printed,4,,marks differ,vault right
+2026-5533-Q29-ii,figure_values,2026 4 5531,10 3 5 6,only in the checker's reading: ['6']; only in the vault: -,vault right
+2026-5533-Q32A-ii,numbers,-2 -30 0 2 30 5 900000,-2 -30 0 30 5 900000,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5533-Q32B-ii-I-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5533-Q32B-ii-II-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5533-Q32B-ii-III-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5551-Q10,numbers,-3.4 3.4,-3.4,only in the checker's reading: -; only in the vault: ['3.4'],vault right
+2026-5551-Q30-iii,figure_values,,-0.5 -1 -1.5 -2 -2.5 -3 0 0.5 1 1.5 2 2.5 3 4 5,"only in the checker's reading: ['-0.5', '-1', '-1.5', '-2', '-2.5', '-3', '0', '0.5', '1', '1.5', '2', '2.5', '3', '4', '5']; only in the vault: -",vault right
+2026-5551-Q31A-ii,marks_part,,5,marks differ,vault right
+2026-5551-Q32A-ii-II,marks_part,,5,marks differ,vault right
+2026-5551-Q32B-ii,marks_part,,5,marks differ,vault right
+2026-5551-Q33B-ii-II,marks_part,,5,marks differ,vault right
+2026-5552-Q01,numbers,-3.4 3.4,-3.4,only in the checker's reading: -; only in the vault: ['3.4'],vault right
+2026-5552-Q29-iii,figure_values,,-0.5 -1 -1.5 -2 -2.5 -3 0 0.5 1 1.5 2 2.5 3 4 5,"only in the checker's reading: ['-0.5', '-1', '-1.5', '-2', '-2.5', '-3', '0', '0.5', '1', '1.5', '2', '2.5', '3', '4', '5']; only in the vault: -",vault right
+2026-5552-Q31B-ii,marks_part,,5,marks differ,vault right
+2026-5552-Q33A-ii,marks_part,,5,marks differ,vault right
+2026-5532-Q08,options,"A) +5 V (left), +10 V (right) | B) -1.0 V (left), -1.5 V (right) | C) 0 V (left), 1 V (right) | D) -2 V (left), 0 V (right)","A) diode with +5 V on the left terminal, +10 V on the right | B) diode with -1.0 V on the left terminal, -1.5 V on the right | C) diode with 0 V on the left terminal, 1 V on the right | D) diode with -2 V on the left terminal, 0 V on the right","options differ at A, B, C, D",vault right
+2026-5532-Q10,numbers,150 3e+10 5e-08,-150 3e+10 5e-08,only in the checker's reading: ['-150']; only in the vault: ['150'],vault right
+2026-5532-Q24B-ii,marks_part,,3,marks differ,vault right
+2026-5532-Q32B-ii-III,marks_part,,5,marks differ,vault right
+2026-5532-Q33A-ii,marks_part,,5,marks differ,vault right
+2026-5532-Q33A-ii,numbers,-2 -30 0 2 30 5 900000,-2 -30 0 30 5 900000,only in the checker's reading: -; only in the vault: ['2'],vault right
+2026-5532-Q33B-ii-I-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5532-Q33B-ii-II-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5532-Q33B-ii-III-1,numbers,-3 1 2,-3 2,only in the checker's reading: -; only in the vault: ['1'],vault right
+2026-5532-Q33B-ii-III-2,marks_part,,5,marks differ,vault right
+2026-5543-Q27-b,marks_part,,3,marks differ,vault right
+2026-5543-Q28-b,marks_part,,3,marks differ,vault right
+2026-5543-Q32A-ii,marks_part,,5,marks differ,vault right
+2026-5543-Q32A-ii,numbers,-4 2 4,-4 2,only in the checker's reading: -; only in the vault: ['4'],vault right

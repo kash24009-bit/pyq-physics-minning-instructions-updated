@@ -1,8 +1,8 @@
 # Physics (042) PYQ mining · dashboard
-*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:03:23Z · batch B13.*
+*Rewritten by phy_gate.py at every save, from the vault itself. Updated 2026-12-11T13:05:17Z · batch B13.*
 
 ## Where things stand
-- Newest vault: [PHY-VAULT-B13-20261211-1303-34831r.json](vault/PHY-VAULT-B13-20261211-1303-34831r.json) · 34831 rows in all
+- Newest vault: [PHY-VAULT-B13-20261211-1305-34836r.json](vault/PHY-VAULT-B13-20261211-1305-34836r.json) · 34836 rows in all
 - Checks: 16/16 pass
 
 Status - batch 13 · 6978 question rows saved · years closed: 2022, 2023, 2024, 2025, 2027
@@ -156,6 +156,8 @@ Optional (yours)
 - [PHY-YEARCHECK-2024.md](reports/PHY-YEARCHECK-2024.md)
 - [PHY-YEARCHECK-2025-2025C-55BS.md](reports/PHY-YEARCHECK-2025-2025C-55BS.md)
 - [PHY-YEARCHECK-2025.md](reports/PHY-YEARCHECK-2025.md)
+- [PHY-YEARCHECK-2026.md](reports/PHY-YEARCHECK-2026.md)
+- [PHY-YEARCHECK-2027.md](reports/PHY-YEARCHECK-2027.md)
 
 ## Gate logs (every save, every double-read decision)
 - [GATE-LOG-B02.md](logs/GATE-LOG-B02.md)

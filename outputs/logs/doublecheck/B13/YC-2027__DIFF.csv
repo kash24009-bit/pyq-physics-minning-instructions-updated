@@ -1,0 +1,8 @@
+instance_id,field,part_value,check_value,detail,resolved
+SQP2627-042-Q04,numbers,0.0001 0.2 0.6 10000 30,-0.6 0.0001 0.2 10000 30,only in the checker's reading: ['-0.6']; only in the vault: ['0.6'],vault right
+SQP2627-042-Q31A-I,marks_part,2,,marks differ,vault right
+SQP2627-042-Q31A-I,q_marks_printed,5,,marks differ,vault right
+SQP2627-042-Q33B-II-d2,q_marks_printed,5,,marks differ,vault right
+SQP2627-042-Q25-II,step_marks,0,1,scoring-line marks differ,vault right
+SQP2627-042-Q32A-II,step_marks,2,,scoring-line marks differ,vault right
+SQP2627-042-Q09-VI,step_marks,1,,scoring-line marks differ,vault right

@@ -1,0 +1,9 @@
+instance_id,step_marks,key,numbers,note
+SQP2627-042-Q25-II,1,,,"p7; Q25 prints only two marks: 1 beside ""For diamond, refractive index mu=2.42"" and 1 printed between the last line of part I (""Hence, the ray will undergo Total Internal Reflection (TIR) inside the diamond."") and the start of II, slightly nearer the TIR line; no mark printed beside II's own text; scheme total 2 against the paper's 2+1; critical angle printed only as ""theta_c < 30 deg"" (exact 24.4 deg)"
+SQP2627-042-Q22-d1,1 | 1,,,"p6; 1 beside ""Metals: Overlapping bands ... Insulators: Large band gap ... poor conductivity""; 1 beside ""Semiconductors: Moderate band gap ...""; the third 1 is beside ""Diamond vs tin"" (part II, ~5.4 eV); no separate line or mark printed for part I (""Conclusion"" line has no mark)"
+SQP2627-042-Q18-b,1,,,"p4; 1 beside ""b. In the absence of an electric field"" block (random motion, no net drift)"
+SQP2627-042-Q01,1,C,,"p1; ""C. remain the same""; Phi = Q/eps0, flux unchanged"
+SQP2627-042-Q15,1,C,,"p3; ""C. Assertion is true but Reason is false"""
+SQP2627-042-Q32A-II,,,"50 (magnifying power, no unit)","p11-p12; no mark printed beside any line of 32(A); only ""2+2+1"" at the head of 32(A) on p11; II heading on p11, working on p12: M = (22/2.2)(25/5) = 10 x 5 = 50, D = 25 cm, v_o = 22 cm from part I; checked: 50"
+SQP2627-042-Q09-VI,,B,,"p2; VI answer ""B. R"", R_eq = (2R x 2R)/(2R+2R) = R; no mark of its own (Q9's single 1 is printed beside the main answer ""B. 5 A""); scheme text says ""the resistance R of the galvanometer is ineffective"" while the paper gives the galvanometer arm as 2R"
+SQP2627-042-Q18-a,1,,,"p4; 1 beside ""a. In the presence of an electric field"" block (drift opposite to field, zigzag with net drift)"
