@@ -1,0 +1,201 @@
+family,chapter,years,n_years,eligible_years,chance,patterns,keep,in_last_year,in_2027_sample_paper
+FAM-02-02 Field and potential relation,02,2023 2024 2025 2026,4,4,0.98,5,5,1,1
+"FAM-03-03 Cells, emf and internal resistance",03,2023 2024 2025 2026,4,4,0.98,11,9,1,1
+FAM-03-04 Circuit laws and bridges,03,2023 2024 2025 2026,4,4,0.98,9,9,1,1
+FAM-04-05 Current loops as dipoles,04,2023 2024 2025 2026,4,4,0.98,13,12,1,1
+FAM-04-06 Galvanometer and meters,04,2023 2024 2025 2026,4,4,0.98,12,12,1,1
+FAM-06-02 Faraday's law and emf from a changing flux,06,2023 2024 2025 2026,4,4,0.98,9,8,1,1
+FAM-08-10 Bands of the EM spectrum and their uses,08,2022 2023 2024 2025 2026,5,5,0.98,6,6,1,0
+FAM-09-19 Compound and simple microscopes,09,2022 2023 2024 2025 2026,5,5,0.98,10,10,1,1
+FAM-09-20 Refracting telescopes,09,2022 2023 2024 2025 2026,5,5,0.98,7,7,1,1
+FAM-10-07 Fringe width and positions in Young's experiment,10,2022 2023 2024 2025 2026,5,5,0.98,8,6,1,1
+FAM-11-03 Einstein's equation numericals,11,2022 2023 2024 2025 2026,5,5,0.98,2,2,1,1
+FAM-14-02 Doping and carriers,14,2022 2023 2024 2025 2026,5,5,0.98,11,9,1,1
+FAM-01-03 Electric dipole,01,2023 2024 2025 2026,4,4,0.96,17,13,1,0
+FAM-02-14 Parallel plate capacitance with dielectrics,02,2023 2024 2025 2026,4,4,0.96,7,5,1,0
+FAM-03-01 Current and drift,03,2023 2024 2025 2026,4,4,0.96,9,7,1,0
+FAM-04-08 Field at the centre of loops and coils,04,2023 2024 2025 2026,4,4,0.96,11,7,1,1
+FAM-06-11 Forces from induced currents,06,2023 2024 2025 2026,4,4,0.96,3,3,1,1
+FAM-07-03 Series LCR impedance and phase,07,2023 2024 2025 2026,4,4,0.96,4,4,1,0
+FAM-08-08 Reading a plane wave equation,08,2023 2024 2026,3,5,0.96,4,3,1,1
+FAM-09-02 Refraction and total internal reflection,09,2022 2023 2024 2025 2026,5,5,0.96,4,4,1,1
+FAM-09-04 Prism,09,2022 2023 2024 2025 2026,5,5,0.96,10,9,1,0
+FAM-09-12 Ray paths through prisms and blocks,09,2022 2023 2024 2025 2026,5,5,0.96,5,5,1,0
+FAM-09-18 Power of a lens and thin lenses in contact,09,2022 2023 2024 2025 2026,5,5,0.96,7,6,1,0
+FAM-10-03 Diffraction,10,2022 2023 2024 2025 2026,5,5,0.96,6,5,1,0
+FAM-10-09 Positions and widths in single-slit diffraction,10,2022 2023 2024 2025 2026,5,5,0.96,4,2,1,0
+FAM-11-09 Comparing de Broglie wavelengths,11,2022 2023 2024 2025 2026,5,5,0.96,2,2,1,0
+FAM-12-02 Photon energy and wavelength of hydrogen transitions,12,2022 2023 2024 2025 2026,5,5,0.96,5,3,1,1
+FAM-12-07 Bohr's postulates,12,2022 2023 2024 2025 2026,5,5,0.96,3,3,1,1
+FAM-12-11 Energy of the orbiting electron,12,2022 2023 2024 2025 2026,5,5,0.96,10,7,1,0
+FAM-13-09 Binding energy curve and nuclear stability,13,2023 2024 2025 2026,4,5,0.96,5,4,1,1
+FAM-14-05 Carrier concentrations,14,2023 2024 2025 2026,4,5,0.96,4,4,1,0
+FAM-01-05 Gauss's law applications,01,2023 2024 2025 2026,4,4,0.95,16,15,1,0
+FAM-02-01 Potential of point charges and charge systems,02,2023 2024 2025 2026,4,4,0.95,7,6,1,1
+FAM-02-07 Potential energy of a system of charges,02,2023 2024 2025 2026,4,4,0.95,4,4,1,0
+FAM-02-09 Energy and work of a dipole in a uniform field,02,2023 2024 2025 2026,4,4,0.95,5,5,1,0
+FAM-02-11 Potential of charged spheres and joined conductors,02,2023 2024 2025 2026,4,4,0.95,5,5,1,1
+FAM-02-13 Capacitance and charging,02,2025 2026,2,4,0.95,7,3,1,1
+FAM-02-15 Capacitor changes with a slab or gap,02,2023 2024 2025 2026,4,4,0.95,4,4,1,0
+FAM-02-16 Capacitor combinations,02,2023 2024 2025 2026,4,4,0.95,6,6,1,1
+FAM-03-02 Resistance and resistivity,03,2023 2024 2025 2026,4,4,0.95,11,11,1,0
+FAM-03-05 Electrical power and energy,03,2023 2024 2025 2026,4,4,0.95,11,8,1,1
+FAM-03-07 Random motion and drift of electrons,03,2023 2024 2025 2026,4,4,0.95,6,5,1,1
+"FAM-03-08 How drift, field and current density vary",03,2023 2024 2025 2026,4,4,0.95,6,4,1,0
+FAM-03-11 Temperature dependence of resistance,03,2023 2024 2025 2026,4,4,0.95,9,9,1,0
+FAM-03-12 Combinations of cells,03,2023 2024 2025 2026,4,4,0.95,4,4,1,0
+FAM-04-09 Field of long straight wires,04,2023 2024 2025 2026,4,4,0.95,7,4,1,0
+FAM-04-12 Circular and helical paths in a magnetic field,04,2023 2024 2025 2026,4,4,0.95,12,10,1,0
+FAM-04-17 Force between parallel currents,04,2023 2024 2025 2026,4,4,0.95,10,9,1,0
+FAM-04-18 Torque on a current loop,04,2023 2024 2025 2026,4,4,0.95,8,8,1,0
+FAM-05-02 Magnetic materials,05,2023 2024 2025 2026,4,4,0.95,7,7,1,1
+FAM-06-10 Lenz's law and energy conservation,06,2023 2024 2025 2026,4,4,0.95,4,4,1,0
+FAM-06-12 Self-inductance of a solenoid,06,2023 2024 2025 2026,4,4,0.95,4,4,1,1
+FAM-07-10 Resonance condition and resonant frequency,07,2023 2024 2025 2026,4,4,0.95,4,4,1,1
+FAM-07-15 Transformer principle and turns ratio,07,2023 2024 2025 2026,4,4,0.95,5,5,1,1
+FAM-09-01 Mirrors,09,2022 2023 2024 2025 2026,5,5,0.95,8,8,1,0
+FAM-09-03 Lenses,09,2022 2023 2024 2025 2026,5,5,0.95,5,4,1,1
+FAM-09-07 Speed and wavelength of light in a medium,09,2022 2023 2024 2025 2026,5,5,0.95,6,5,1,0
+FAM-09-10 Total internal reflection and optical fibres,09,2022 2023 2024 2025 2026,5,5,0.95,5,5,1,1
+FAM-09-13 Refraction at a spherical surface,09,2022 2023 2024 2025 2026,5,5,0.95,4,3,1,0
+FAM-09-16 Lens maker's formula,09,2022 2023 2024 2025 2026,5,5,0.95,8,7,1,0
+FAM-09-17 Lenses and mirrors in another medium,09,2022 2023 2024 2025 2026,5,5,0.95,4,4,1,1
+FAM-10-01 Wavefronts and Huygens' principle,10,2022 2023 2024 2025 2026,5,5,0.95,6,6,1,1
+FAM-10-02 Interference,10,2022 2023 2024 2025 2026,5,5,0.95,6,6,1,0
+FAM-10-06 Intensity of interfering waves,10,2022 2023 2024 2025 2026,5,5,0.95,4,4,1,0
+FAM-11-01 Photoelectric effect,11,2022 2023 2024 2025 2026,5,5,0.95,5,5,1,1
+FAM-11-04 Explaining photoelectric observations,11,2022 2023 2024 2025 2026,5,5,0.95,6,5,1,1
+FAM-11-05 Photon energy and momentum,11,2022 2023 2024 2025 2026,5,5,0.95,3,3,1,0
+FAM-11-07 Photocurrent experiment,11,2022 2023 2024 2025 2026,5,5,0.95,4,4,1,0
+FAM-11-08 Stopping potential against frequency graph,11,2022 2023 2024 2025 2026,5,5,0.95,5,5,1,0
+FAM-12-01 Alpha-scattering observations and conclusions,12,2022 2023 2024 2025 2026,5,5,0.95,8,5,1,1
+FAM-12-03 Distance of closest approach,12,2022 2023 2024 2025 2026,5,5,0.95,8,7,1,0
+FAM-12-08 Quantisation of angular momentum,12,2022 2023 2024 2025 2026,5,5,0.95,4,4,1,1
+FAM-12-09 Radius of Bohr orbits,12,2022 2023 2024 2025 2026,5,5,0.95,5,5,1,0
+FAM-12-13 Hydrogen spectral series,12,2022 2023 2024 2025 2026,5,5,0.95,9,8,1,1
+FAM-13-01 Nuclear size and density,13,2022 2023 2024 2025 2026,5,5,0.95,7,6,1,0
+FAM-13-02 Mass defect and binding energy,13,2023 2024 2025 2026,4,5,0.95,6,6,1,1
+FAM-13-03 Fission and fusion,13,2022 2023 2024 2025 2026,5,5,0.95,5,5,1,0
+FAM-14-03 p-n junction formation,14,2022 2023 2024 2025 2026,5,5,0.95,7,6,1,0
+FAM-14-06 Donor and acceptor levels,14,2022 2023 2024 2025 2026,5,5,0.95,4,4,1,0
+FAM-14-08 Effect of bias on a junction,14,2022 2023 2024 2025 2026,5,5,0.95,3,3,1,0
+FAM-14-09 Diode characteristics,14,2022 2023 2024 2025 2026,5,5,0.95,12,11,1,0
+FAM-14-11 Rectifiers,14,2022 2023 2024 2025 2026,5,5,0.95,9,8,1,0
+FAM-01-02 Electric field and field lines,01,2023 2024 2025 2026,4,4,0.93,12,7,1,0
+FAM-01-04 Electric flux,01,2023 2024 2025 2026,4,4,0.93,7,7,1,0
+FAM-02-10 Charge and field of conductors,02,2024 2025 2026,3,4,0.93,4,3,1,1
+FAM-03-10 Ohm's law and its limits,03,2024 2025 2026,3,4,0.93,6,4,1,1
+FAM-03-13 Resistor combinations and meters,03,2023 2024 2025 2026,4,4,0.93,4,4,1,0
+FAM-04-04 Force on conductors,04,2023 2024 2025 2026,4,4,0.93,8,7,1,0
+FAM-04-07 Field of a current element,04,2023 2024 2025 2026,4,4,0.93,3,3,1,0
+"FAM-07-04 Average power, power factor and wattless current",07,2023 2024 2025 2026,4,4,0.93,4,4,1,0
+FAM-07-08 Frequency dependence of reactance,07,2023 2024 2025 2026,4,4,0.93,6,6,1,0
+FAM-08-02 EM wave properties,08,2022 2023 2024 2025 2026,5,5,0.93,6,5,1,0
+FAM-13-10 Energy released in nuclear reactions,13,2022 2023 2024 2025 2026,5,5,0.93,5,5,1,0
+FAM-02-18 Energy stored in a capacitor,02,2023 2024 2025 2026,4,4,0.88,4,3,1,0
+FAM-03-09 Mobility and relaxation time,03,2023 2024 2025 2026,4,4,0.88,6,6,1,0
+FAM-04-02 Ampere's law applications,04,2023 2024 2025 2026,4,4,0.88,4,2,1,0
+FAM-04-03 Force on moving charges,04,2023 2024 2025 2026,4,4,0.88,6,5,1,0
+FAM-04-13 Energy of a charge in a magnetic field,04,2023 2024 2025 2026,4,4,0.88,5,4,1,0
+FAM-04-16 Forces on a current loop in a uniform field,04,2023 2024 2025 2026,4,4,0.88,4,3,1,0
+FAM-06-06 Emf of a rotating rod,06,2023 2024 2025 2026,4,4,0.88,3,3,1,0
+FAM-06-13 Self-induced emf and flux linkage,06,2023 2024 2025 2026,4,4,0.88,5,5,1,0
+FAM-06-15 Mutual inductance definition and factors,06,2023 2024 2025 2026,4,4,0.88,6,4,1,0
+FAM-06-16 Mutual inductance of a solenoid and a coil,06,2023 2024 2025 2026,4,4,0.88,4,3,1,0
+"FAM-07-01 Peak, rms and average values",07,2023 2024 2025 2026,4,4,0.88,7,6,1,0
+FAM-07-02 Phase between current and voltage in one element,07,2023 2024 2025 2026,4,4,0.88,5,5,1,0
+FAM-07-05 AC generator principle and parts,07,2023 2024 2025 2026,4,4,0.88,3,2,1,0
+FAM-07-11 Resonance curve and behaviour near resonance,07,2023 2024 2025 2026,4,4,0.88,3,3,1,0
+FAM-07-13 Instantaneous emf of a rotating coil,07,2023 2024 2025 2026,4,4,0.88,4,3,1,0
+FAM-07-16 Transformer calculations,07,2023 2024 2025 2026,4,4,0.88,2,2,1,0
+FAM-08-01 Displacement current,08,2023 2024 2025 2026,4,5,0.88,6,4,1,0
+FAM-08-03 EM spectrum,08,2022 2023 2024 2025 2026,5,5,0.88,4,3,1,0
+FAM-08-05 Production of EM waves,08,2022 2023 2024 2025 2026,5,5,0.88,5,2,1,0
+FAM-08-09 Field directions and phase in an EM wave,08,2022 2023 2024 2025 2026,5,5,0.88,4,4,1,0
+FAM-09-11 Light escaping from a source under a liquid,09,2022 2023 2024 2025 2026,5,5,0.88,2,2,1,0
+FAM-09-14 Combinations of separated lenses and mirrors,09,2022 2023 2024 2025 2026,5,5,0.88,3,2,1,0
+FAM-09-21 Reflecting telescopes,09,2022 2023 2025 2026,4,5,0.88,3,3,1,0
+FAM-13-04 Composition of the nucleus,13,2022 2023 2024 2025 2026,5,5,0.88,5,4,1,0
+FAM-13-07 Potential energy curve of a nucleon pair,13,2022 2023 2024 2025 2026,5,5,0.88,3,3,1,0
+FAM-14-01 Energy bands,14,2022 2023 2024 2025,4,5,0.88,8,7,0,1
+FAM-01-01 Coulomb's law and superposition,01,2023 2024 2025 2026,4,4,0.81,4,4,1,0
+FAM-02-03 Potential of a dipole,02,2023 2024 2025 2026,4,4,0.81,3,2,1,0
+FAM-02-04 Equipotential surfaces,02,2024 2025 2026,3,4,0.81,6,5,1,0
+FAM-02-12 Dielectrics and polarisation,02,2023 2024 2025 2026,4,4,0.81,5,4,1,0
+FAM-02-17 Charge sharing between capacitors,02,2023 2024 2025 2026,4,4,0.81,2,2,1,0
+FAM-04-01 Biot-Savart applications,04,2023 2024 2025 2026,4,4,0.81,3,2,1,0
+FAM-04-10 Field of a solenoid,04,2023 2024 2025 2026,4,4,0.81,5,4,1,0
+FAM-04-14 Crossed fields and balanced forces,04,2023 2024 2025 2026,4,4,0.81,4,4,1,0
+FAM-06-09 Direction of induced current by Lenz's law,06,2023 2024 2025 2026,4,4,0.81,2,2,1,0
+FAM-06-17 Mutual inductance of concentric loops,06,2023 2024 2025 2026,4,4,0.81,3,3,1,0
+FAM-07-06 Nature and equation of an alternating current,07,2023 2024 2025 2026,4,4,0.81,4,3,1,0
+FAM-07-07 Reactance of an inductor or capacitor,07,2023 2024 2025 2026,4,4,0.81,3,3,1,0
+FAM-07-09 Voltages across the elements of a series ac circuit,07,2023 2024 2025 2026,4,4,0.81,2,2,1,0
+FAM-08-07 Speed of EM waves in a medium,08,2023 2024 2025 2026,4,5,0.81,3,3,1,0
+FAM-09-06 Real and virtual images,09,2022 2023 2024 2025 2026,5,5,0.81,5,4,1,0
+FAM-01-06 Charge properties,01,2023 2024 2025 2026,4,4,0.70,2,1,1,0
+FAM-02-08 Potential energy of charges in an external field,02,2024 2025 2026,3,4,0.70,2,2,1,0
+FAM-03-06 Charge and current,03,2023 2025 2026,3,4,0.70,4,3,1,0
+FAM-05-07 Effect of temperature on magnetic materials,05,2023 2024 2026,3,4,0.70,3,1,1,0
+FAM-05-08 Field lines and motion of materials in a field,05,2023 2024 2025,3,4,0.70,4,2,0,1
+FAM-06-01 Magnetic flux,06,2024 2025 2026,3,4,0.70,4,3,1,0
+FAM-06-08 Loop crossing a field region,06,2023 2024 2025 2026,4,4,0.70,3,1,1,0
+FAM-06-19 Units and dimensions in induction,06,2025 2026,2,4,0.70,2,2,1,0
+FAM-07-14 Peak emf of an ac generator,07,2023 2024 2025 2026,4,4,0.70,3,2,1,0
+FAM-07-17 Transformer energy losses,07,2023 2024,2,4,0.70,1,1,0,1
+FAM-09-08 Real and apparent depth,09,2022 2023 2024 2025 2026,5,5,0.70,5,3,1,0
+FAM-09-09 Snell's law at plane surfaces,09,2022 2024 2025 2026,4,5,0.70,6,2,1,0
+FAM-10-04 Wavefronts at lenses and mirrors,10,2023 2025 2026,3,5,0.70,2,1,1,0
+FAM-10-05 Light entering another medium,10,2022 2025 2026,3,5,0.70,2,2,1,1
+FAM-10-08 Conditions for noticeable diffraction,10,2022 2023 2024 2025 2026,5,5,0.70,2,1,1,0
+FAM-11-02 Matter waves,11,2022 2023 2025 2026,4,5,0.70,2,1,1,0
+FAM-11-11 Meaning of matter waves,11,2022 2024 2026,3,5,0.70,3,2,1,0
+FAM-11-12 Photon and particle wavelengths,11,2023 2024 2026,3,5,0.70,2,2,1,0
+FAM-12-04 Impact parameter and scattering angle,12,2022 2023 2024 2026,4,5,0.70,3,3,1,0
+FAM-12-10 Speed and period of revolution,12,2024 2025 2026,3,5,0.70,6,3,1,0
+FAM-13-06 Properties of the nuclear force,13,2023 2024 2025 2026,4,5,0.70,3,3,1,0
+FAM-14-04 Temperature and intrinsic carriers,14,2022 2023 2024 2025 2026,5,5,0.70,5,3,1,0
+FAM-14-10 Diode circuits,14,2023 2024 2025 2026,4,5,0.70,3,3,1,0
+FAM-01-08 Coulomb force between two charges,01,2023 2024 2025,3,4,0.64,8,3,0,0
+FAM-01-14 Meaning of Gauss's law,01,2023 2025,2,4,0.64,3,3,0,1
+FAM-04-15 Charge in a uniform electric field,04,2025 2026,2,4,0.64,2,2,1,0
+FAM-06-03 Induced emf against induced current,06,2023 2025 2026,3,4,0.64,4,1,1,0
+FAM-06-04 Induced charge,06,2024 2025 2026,3,4,0.64,3,1,1,0
+FAM-06-07 Coil rotating in a field,06,2023 2026,2,4,0.64,4,3,1,0
+FAM-06-14 Energy stored in an inductor,06,2025 2026,2,4,0.64,3,2,1,0
+FAM-06-18 Mutually induced emf,06,2023 2024 2025,3,4,0.64,3,3,0,0
+FAM-07-18 Transformer and energy conservation,07,2024 2025 2026,3,4,0.64,2,2,1,0
+FAM-07-19 Long-distance power transmission,07,2025 2026,2,4,0.64,2,1,1,0
+FAM-08-04 Continuity of current through a capacitor,08,2024 2025 2026,3,5,0.64,2,2,1,0
+FAM-09-05 Optical instruments,09,2023 2024 2026,3,5,0.64,4,2,1,0
+FAM-09-15 Displacement method and least object-image distance,09,2023 2026,2,5,0.64,1,1,1,0
+FAM-11-10 de Broglie wavelength of accelerated particles,11,2023 2024 2025 2026,4,5,0.64,3,2,1,0
+FAM-12-12 Level spacing for high orbits,12,2024 2026,2,5,0.64,2,1,1,0
+FAM-12-14 Counting spectral lines,12,2022 2024 2026,3,5,0.64,2,1,1,0
+FAM-13-08 Mass-energy equivalence and the atomic mass unit,13,2023 2024 2025 2026,4,5,0.64,4,2,1,0
+FAM-14-07 Neutrality of doped semiconductors,14,2022 2023 2024 2025,4,5,0.64,2,2,0,0
+FAM-01-07 Charge sharing on contact,01,2023 2024,2,4,0.44,3,0,0,0
+FAM-01-09 Field of a charged ring,01,2024,1,4,0.44,2,0,0,0
+FAM-01-10 Point of zero net field,01,2023 2025,2,4,0.44,2,1,0,0
+FAM-01-11 Charge in a uniform field,01,2023 2024 2025,3,4,0.44,6,3,0,0
+FAM-01-13 Flux through one face of a cube,01,2023 2025,2,4,0.44,2,0,0,0
+FAM-02-05 Conservative field and path independence,02,2023 2025,2,4,0.44,1,1,0,0
+FAM-02-06 Work and energy of a charge in a potential difference,02,2024 2025,2,4,0.44,2,2,0,0
+FAM-04-11 Nature of the magnetic field,04,2025,1,4,0.44,1,0,0,0
+FAM-05-01 Bar magnet and field lines,05,2023 2025,2,4,0.44,2,0,0,0
+FAM-05-03 Pole strength and moment of a bar magnet,05,2023,1,4,0.44,2,0,0,1
+FAM-05-04 Energy and work of a magnet in a uniform field,05,2023 2024 2025,3,4,0.44,4,0,0,0
+FAM-05-05 Torque and equilibrium of a magnet in a uniform field,05,2023 2024 2025,3,4,0.44,4,1,0,0
+"FAM-05-06 Magnetisation, intensity and susceptibility",05,2024,1,4,0.44,3,0,0,0
+FAM-05-10 Gauss's law for magnetism,05,2023,1,4,0.44,1,0,0,1
+FAM-06-05 Motional emf of a sliding or falling rod,06,2023 2024 2025,3,4,0.44,5,1,0,0
+FAM-07-12 Uses of electrical resonance,07,2023,1,4,0.44,2,0,0,1
+FAM-08-06 Momentum and pressure of EM waves,08,2025,1,5,0.44,1,0,0,0
+FAM-10-10 Double-slit fringes within the diffraction envelope,10,2023 2024,2,5,0.44,2,0,0,0
+FAM-11-06 Photons per second in a beam,11,2024 2025,2,5,0.44,3,1,0,0
+FAM-12-05 Limitations of Rutherford's model,12,2022 2023 2024,3,5,0.44,2,0,0,0
+FAM-12-06 Sizes of the nucleus and the atom,12,2022,1,5,0.44,2,0,0,1
+FAM-13-05 Balancing nuclear reactions,13,2023 2026,2,5,0.44,2,1,1,0
+FAM-14-12 Light emitting diode,14,2022,1,5,0.44,2,0,0,0
+FAM-14-13 Photodiode,14,2022,1,5,0.44,3,0,0,0
+FAM-14-14 Solar cell,14,2022,1,5,0.44,4,0,0,0

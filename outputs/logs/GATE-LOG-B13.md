@@ -271,3 +271,17 @@ Every line below was written by phy_gate.py from the data, never typed.
 - validate: 16/16 checks pass
 - PROGRESS: line ticked
 - pack: PHY-VAULT-B13-20261211-1345-34845r.json
+
+## 2026-12-11T13:54:11Z | checkpoint | Instructor I-1 analysed
+- validate: 16/16 checks pass
+- PROGRESS: open line added
+- pack: PHY-VAULT-B13-20261211-1354-34845r.json
+
+## 2026-12-11T13:56:29Z | checkpoint | Instructor I-1 done
+- validate: 16/16 checks pass
+- PROGRESS: line ticked
+- pack: PHY-VAULT-B13-20261211-1356-34845r.json
+
+## 2026-12-12T06:39:48Z | checkpoint | Instructor teacher edition (outputs/instructor/PHY/teacher, outputs/tools/phy_teacher_edition.py)
+- validate: 16/16 checks pass
+- pack: PHY-VAULT-B13-20261212-0639-34845r.json
