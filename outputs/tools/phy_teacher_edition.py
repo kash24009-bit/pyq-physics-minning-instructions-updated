@@ -366,12 +366,11 @@ def check():
         ok = False
         msg.append('a pattern listed twice')
     res.append(('counts match the I-1 files (patterns per chapter, learn and returned, each once)', ok, f'{tot} patterns of {len(tiers)}; {msg}'))
-    # years: every difference traces to an ERRATA correction
-    yv, yi1 = years_of(D, D['codes']), years_of(D, D['codes_i1'])
-    unexpl = [r['code'] for r in tiers if ' '.join(sorted(yi1.get(r['code'], ()))) != r['years']]
+    # years: since the rebuild of 2026-12-23 the I-1 files read the vault's corrections (ERRATA) too, so none may differ
+    yv = years_of(D, D['codes'])
     changed = [r['code'] for r in tiers if ' '.join(sorted(yv.get(r['code'], ()))) != r['years']]
-    res.append(('years match I-1, except where a vault correction applies', not unexpl,
-                f'{len(changed)} patterns differ, all from {len(D["corrected"])} corrected questions; unexplained {len(unexpl)}'))
+    res.append(('years match I-1 exactly, vault corrections included', not changed,
+                f'{len(tiers)} patterns compared, {len(changed)} differ {changed[:3]}'))
     # 3 sizes
     big = [(p.name, p.stat().st_size) for p in OUT.glob('CH*.md') if p.stat().st_size >= CH_CAP]
     ov = (OUT / 'PHYSICS-2027-OVERVIEW.md').stat().st_size
