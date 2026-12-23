@@ -2,7 +2,7 @@
 _Built by outputs/tools/phy_teacher_edition.py from the vault and the I-1 files; never edit by hand._
 
 ## How far to trust the order
-The top group of patterns (group 10, 221 patterns) came back 67% of the time in the backtests and held 20% of the marks. Against simply studying what came last year, with the same number of patterns, the ranking covered (ranking vs last year): 2024 57% vs 57%; 2025 63% vs 60%; 2026 64% vs 63%. So the ranking is about as good as "what came last year": use it as a study order, not a forecast.
+The top group of patterns (group 10, 223 patterns) came back 66% of the time in the backtests and held 20% of the marks. Against simply studying what came last year, with the same number of patterns, the ranking covered (ranking vs last year): 2024 57% vs 57%; 2025 63% vs 61%; 2026 64% vs 63%. So the ranking is about as good as "what came last year": use it as a study order, not a forecast.
 
 ## How to read a chapter file
 Every pattern once, numbered in the learning order: what it asks, the kind of question, "asked N of 5, last in <year>", the marks it came as, the difficulty, and PROOF: up to 3 real board questions, newest first, written as year · paper code · question. The code in brackets ends each line.
@@ -11,23 +11,21 @@ Every pattern once, numbered in the learning order: what it asks, the kind of qu
 
 | chapter | patterns | learn | returned | asked every year |
 |---|---|---|---|---|
-| [1 Electric Charges and Fields](CH01.md) | 84 | 57 | 27 | 2 |
-| [2 Electrostatic Potential and Capacitance](CH02.md) | 79 | 67 | 12 | 5 |
-| [3 Current Electricity](CH03.md) | 96 | 83 | 13 | 6 |
-| [4 Moving Charges and Magnetism](CH04.md) | 118 | 98 | 20 | 7 |
+| [1 Electric Charges and Fields](CH01.md) | 83 | 57 | 26 | 2 |
+| [2 Electrostatic Potential and Capacitance](CH02.md) | 80 | 68 | 12 | 5 |
+| [3 Current Electricity](CH03.md) | 99 | 83 | 16 | 7 |
+| [4 Moving Charges and Magnetism](CH04.md) | 117 | 98 | 19 | 7 |
 | [5 Magnetism and Matter](CH05.md) | 30 | 11 | 19 | 1 |
-| [6 Electromagnetic Induction](CH06.md) | 74 | 56 | 18 | 7 |
+| [6 Electromagnetic Induction](CH06.md) | 73 | 55 | 18 | 7 |
 | [7 Alternating Current](CH07.md) | 66 | 58 | 8 | 8 |
 | [8 Electromagnetic Waves](CH08.md) | 41 | 32 | 9 | 1 |
 | [9 Ray Optics and Optical Instruments](CH09.md) | 112 | 96 | 16 | 11 |
-| [10 Wave Optics](CH10.md) | 42 | 33 | 9 | 8 |
+| [10 Wave Optics](CH10.md) | 44 | 35 | 9 | 9 |
 | [11 Dual Nature of Radiation and Matter](CH11.md) | 40 | 34 | 6 | 2 |
-| [12 Atoms](CH12.md) | 69 | 50 | 19 | 3 |
+| [12 Atoms](CH12.md) | 71 | 50 | 21 | 3 |
 | [13 Nuclei](CH13.md) | 45 | 39 | 6 | 2 |
 | [14 Semiconductor Electronics: Materials, Devices and Simple Circuits](CH14.md) | 77 | 60 | 17 | 4 |
-| all | 973 | 774 | 199 | 67 |
-
-Note: 9 patterns show different years from the I-1 run, because vault corrections (ERRATA) moved 76 question parts to another pattern and the I-1 tool read the pattern table without them; the chapter files show the corrected years and say so.
+| all | 978 | 776 | 202 | 69 |
 
 ## Section D · case-study passages by chapter and year
 
